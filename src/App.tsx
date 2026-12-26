@@ -16,8 +16,15 @@ import { DailyTour } from './screens/DailyTour'
 import { ReleaseNotes } from './screens/ReleaseNotes'
 import { ContinentTrainingScreen } from './screens/ContinentTraining'
 import { useContinentTraining } from './game/useContinentTraining'
+import { CapitalDebugPage } from './screens/CapitalDebug'
+import { CapitalCountries } from './screens/CapitalCountries'
 
 export function App() {
+  if (/(?:^|\/)debug\/capital\/?$/.test(window.location.pathname)) return <CapitalDebugPage />
+  return <MainApp />
+}
+
+function MainApp() {
   const game = useGame()
   const training = useContinentTraining()
   const { t } = useTranslation()
@@ -43,6 +50,8 @@ export function App() {
         <DailyTour game={game} />
       ) : screen === 'training' ? (
         <ContinentTrainingScreen game={game} training={training} />
+      ) : screen === 'capital' ? (
+        <main className="app-main screen-in"><CapitalCountries game={game} /><InfoFooter /></main>
       ) : screen === 'expedition' ? (
         <Expedition game={game} />
       ) : (

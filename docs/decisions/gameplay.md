@@ -2,7 +2,7 @@
 
 [Decision index](../DECISIONS.md) | [Product overview](../PLAN.md)
 
-**Decision:** Use a country-learning collection loop with two-stage mastery and cosmetic rewards.
+**Decision:** Use two country-encounter stages, an optional capital Expert stage and cosmetic rewards.
 
 **Rationale:** Repeat encounters build geographic knowledge; rarity adds variety without replacing mastery.
 
@@ -35,6 +35,11 @@
 - **Two-stage mastery:** the first correct first-attempt continent + country encounter earns the
   silver **Visitor / Besucher** stamp (I); the second earns gold **Explorer / Entdecker** (II) and unlocks
   the card. Both passport stamps remain visible with localized names and earned/empty states.
+- **Expert / Experte (III):** supported capital countries show a third stamp,
+  earned by finding the capital after Explorer. It is derived from the saved
+  capital discovery, not from the legacy encounter-stamp count. Expert is not
+  required to collect a card, remove it from draws or complete existing
+  achievements; Home's stamp total counts Visitor and Explorer only.
 - **Collected countries** (at least 2 stamps) are removed from the random pool. When the pool is empty, show "Atlas complete".
 - **Debug targeting:** the optional two-letter code beside "add a pack" queues one playable country
   for the next debug pack. Codes are case-insensitive; invalid/excluded entries show an error.
@@ -43,7 +48,8 @@
   recent or collected countries without resetting stamps or replaying card unlocks. Normal mode
   ignores the target and keeps ordinary draw rules. Completed debug encounters still count as new activity.
 - **Existing saves:** retain the v1 storage key/schema, raw stamp counts, encounters, discovery and unlock
-  dates. One stamp stays one; legacy two/three-stamp countries count as collected and display 2/2.
+  dates. One stamp stays one; legacy two/three-stamp countries count as collected.
+  A historical third encounter stamp is not evidence of Expert.
   No invented historical unlock dates or automatic unlock replay on load. Already-active challenges
   still resume without reducing historical counts or awarding duplicate unlocks.
 

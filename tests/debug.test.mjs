@@ -1,11 +1,28 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { addDebugPack } from '../src/domain/debug.ts'
+import { addDebugPack, refillDebugCapitalAttempts } from '../src/domain/debug.ts'
 import { createInitialState, openPack, answerContinent, answerCountry, dismissChallenge } from '../src/domain/challenge.ts'
 import { DEFAULT_CONFIG } from '../src/domain/config.ts'
 import { COUNTRIES } from '../src/data/countries.ts'
 import { parseGameState } from '../src/persistence/validate.ts'
 import { trackAchievements, emptyAchievements } from '../src/domain/achievements.ts'
+
+test('debug capital refill preserves saved searches and unknown fields and invalidates stale confirmations', () => {
+  const initial = createInitialState(DEFAULT_CONFIG)
+  assert.strictEqual(refillDebugCapitalAttempts(initial), initial)
+  for (const version of [1, 2]) {
+    const capitals = { version, day: '2026-11-08', used: 5, revision: 3,
+      found: { de: 42 }, searches: { fr: { pin: [2, 48], lastMiss: [2, 48], confirmed: true, extra: 'keep' } }, extra: 'keep' }
+    const state = { ...initial, capitals }
+    const refilled = refillDebugCapitalAttempts(state)
+    assert.deepEqual(refilled.capitals, { ...capitals, used: 0, revision: 4 })
+    assert.strictEqual(refillDebugCapitalAttempts(refilled), refilled)
+    assert.deepEqual(state.capitals, capitals)
+  }
+  const unsupported = { ...initial, capitals: { version: 99, extra: 'preserve' } }
+  assert.throws(() => refillDebugCapitalAttempts(unsupported), /preserved/)
+  assert.deepEqual(unsupported.capitals, { version: 99, extra: 'preserve' })
+})
 
 test('debug pack targets normalize valid codes, cap stock, preserve active challenges and survive reload', () => {
   const state = { ...createInitialState(DEFAULT_CONFIG), packs: 2, refillAt: 9000 }

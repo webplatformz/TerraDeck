@@ -20,8 +20,8 @@ TerraDeck's goal is learning geography rather than collecting by rarity.
    each answer.
 3. Both answers correct on the first attempt earn one mastery stamp. A mistake
    reveals the answer without removing existing stamps.
-4. Silver Visitor and gold Explorer are the two mastery stages; Explorer unlocks
-   the collectible card and removes that country from normal draws.
+4. Silver Visitor and gold Explorer unlock the collectible card and remove that
+   country from normal draws. Supported capitals offer a third Expert stamp.
 5. Progress and unfinished challenges resume after reload.
 
 Current pacing is a 15-minute refill with capacity 10, defined in
@@ -40,6 +40,13 @@ draw rules, knowledge stages and compatibility with earlier pacing/mastery.
   packs, stamps or achievements.
 - **Daily World Tour:** one numbered five-stop tour per UTC day, shared ordered
   targets, distance-based results and once-only perfect-tour stamp rewards.
+- **Capital discovery:** 111 supported collected cards across all six playable
+  continents unlock coordinate
+  searches with five shared daily misses; finding the capital reveals a photo,
+  locator map and bilingual city facts. `/debug/capital` provides an isolated,
+  unlimited-attempt test page for the same finder UI without loading or changing
+  game progress. The Home entry opens the available Explorer countries and shows
+  the current counter and availability.
 - **Achievements:** 27 cosmetic badges across five categories, exact progress,
   earned dates and grouped quiet feedback.
 - **Help, releases and project information:** bilingual rules, scope, limitations,
@@ -81,7 +88,7 @@ phases remain game state. `src/game/navigation.ts` is the route reference.
 - Geometry-first picking, small-country assistance and hold-to-magnify selection;
   map selection still requires confirmation. No artificial country-location markers.
 - A premium collectible-atlas look: midnight-blue oceans, warm paper, Fraunces/Inter
-  fonts, Visitor/Explorer stamps and card reveals. Phone first, then larger screens.
+  fonts, Visitor/Explorer/Expert stamps and card reveals. Phone first, then larger screens.
 - CSS motion respects reduced-motion preferences. No sound or video.
 
 See [maps and content](decisions/maps-and-content.md) and

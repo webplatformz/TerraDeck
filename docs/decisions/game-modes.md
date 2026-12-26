@@ -27,7 +27,8 @@
   no map controls or label preferences are added to saved data.
 - One continent is active at a time. Players choose countries by flag/name and
   use the shared select-and-confirm map flow, with unlimited attempts and optional
-  geographic hints. Correct placements turn green and leave the remaining list;
+  geographic hints. The remaining list sorts alphabetically by the displayed name
+  in the selected language. Correct placements turn green and leave the remaining list;
   mistakes show one of eight arrows toward the target from the selected country's
   mainland center in the continent projection, without revealing its exact location.
 - Completion remains visible until an explicit close or replay. Cancel/close
@@ -45,6 +46,82 @@
   Badges and wrong-country colors fade during the final 35% of their existing
   lifetime, unless reduced motion is requested. Wrong colors return to the
   country's previous state; correctly placed countries remain green.
+
+## Capital discovery pilot
+
+- The Home entry shows the daily counter and explains exhausted attempts,
+  unavailable countries or incompatible data. It opens a list of supported,
+  undiscovered capitals for collected Explorer countries; existing card access
+  remains available. Reading the counter or list does not modify capital data.
+- Bern, Berlin, Paris, Vienna, Rome, Madrid, Lisbon, Prague, Bratislava, Budapest,
+  Warsaw, Amsterdam, Brussels, Copenhagen, Stockholm, Oslo, Helsinki, Dublin,
+  London, Reykjavík, Tallinn, Riga, Vilnius, Athens, Ljubljana, Zagreb, Sarajevo,
+  Belgrade, Bucharest, Sofia, Kyiv, Rabat, Algiers, Tunis, Kampala, Nouakchott,
+  Kigali, Lusaka, Harare, Bamako, Ouagadougou, Niamey, N'Djamena, Abuja, Accra,
+  Lomé, Addis Ababa, Nairobi, Yerevan, Tbilisi, Gaborone, Luxembourg City,
+  Skopje, Tirana, Podgorica, Chișinău, Minsk, Kabul, Islamabad, New Delhi,
+  Kathmandu, Thimphu, Dhaka, Beijing, Ulaanbaatar, Seoul, Hanoi, Vientiane,
+  Phnom Penh, Bangkok, Naypyidaw, Tehran, Baghdad, Amman, Ankara, Riyadh,
+  Muscat, Doha, Abu Dhabi, Baku, Tashkent, Moscow, Ottawa, Washington, Brasília,
+  Canberra, Buenos Aires, Astana, Kinshasa, Mexico City, Khartoum, Tripoli, Lima,
+  Bogotá, Dodoma, Caracas, Windhoek, Maputo, Santiago, Bangui, Juba, Antananarivo,
+  Ashgabat, Yaoundé, Port Moresby, Asunción, Tokyo, Manila, Brazzaville, Quito and
+  Wellington are location challenges available for collected Explorer cards.
+  Eligibility uses the existing
+  `stamps >= config.stampsToUnlock` rule, not discovery at pack opening.
+- Five confirmed misses are shared across countries per UTC day.
+  Hits, pin placement and navigation spend none. At zero, guesses are disabled.
+  There is no carryover, event refill, new achievement or change to rarity.
+  A backwards device clock does not refill an already recorded day.
+- A great-circle distance of at most 25 km counts, independent of zoom, borders
+  and screen size. Country hit testing and ocean snapping are not used.
+  Misses retain their pin and show an eight-way direction in the displayed map
+  projection. A red top-right arrow pulses gently, with a localized accessible label
+  and no animation for reduced motion. Zoom/pan and keyboard pin adjustment
+  support precise placement.
+- `/debug/capital` provides a country selector and the same finder presentation
+  for testing any pilot country, with unlimited attempts and transient in-memory
+  results. It must not mount or read/write the main game save.
+- Debug Home (`?debug` or `/debug`) offers a manual capital-attempt refill. It
+  changes the shared saved counter only, preserving discoveries and searches.
+- The finder keeps its city heading and remaining attempts together above the
+  map, without a refill timer or visible instructional text. When attempts are
+  exhausted, the counter is highlighted and the disabled confirmation shows the
+  next UTC refill date. Keyboard controls remain described in the map's accessible label.
+- A flag pin's pole tip marks the selected coordinate; its flag changes to the
+  existing wrong-answer red or correct-answer green after confirmation. A miss
+  adds a pulsing red marker at the selected point until the pin is moved. On
+  success the search retains its map and selected position, adds a distinct
+  pulsing marker at the actual capital and shows city information below the map.
+  Reduced-motion settings disable the pulse; unsuccessful guesses do not reveal
+  the target.
+- An Explorer card's back includes a compact city row among its details:
+  “Find [city]” opens the finder and, after success, “[city] · View city” opens
+  the postcard. Photos, locator markers and facts remain hidden until success.
+  Success earns the Expert stamp on supported country cards and in the city
+  postcard; existing discoveries also show it.
+- Found cities use a compact postcard with a city population snapshot and year,
+  coordinates, an optional external Google Maps link to the capital, and brief
+  bilingual facts. Photos have short scene captions and open in a fullscreen dialog;
+  its expandable attribution preserves the required photo provenance and licence.
+- Discoveries, daily usage and per-country draft/last-miss pins persist together.
+  Each pin placement can be confirmed once, preventing double-click consumption.
+  Storage must succeed before the UI confirms a spend or unlock; no memory-only
+  capital success is allowed. See the
+  [versioned optional extension and locking policy](saved-data.md#cross-tab-persistence).
+  Ordinary challenges, tours and isolated continent training remain independent.
+- Geographic/photo assets are bundled offline with source and licence records.
+  The finder and locator use the corrected card mainland geometry except for
+  Portugal, Denmark and Sweden, which use more detailed Natural Earth 10m
+  coastlines, and Norway, which uses a mainland-focused 50m shape. Algeria has
+  additional top padding so the coastal capital's flag is not clipped.
+  Context land is drawn across continents, including neighboring countries.
+  Selected major rivers and lakes are learning aids, not navigation data.
+  Selected capital-area rivers use detailed OpenStreetMap geometry, with attribution on
+  both map views; source snapshots, transformations and licences are distributed
+  with the bundled notices. See [water provenance](../../scripts/capitals/README.md#water-geometry).
+  Capital-map code and water data load on demand; projected paths are reused while
+  interacting with a given map, retaining the complete transboundary water collection.
 
 ## Daily World Tour
 

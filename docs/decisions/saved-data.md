@@ -46,6 +46,8 @@
   including archives, recent IDs and retired-challenge discovery evidence. Other continents remain
   untouched; all-country reset also clears unknown legacy progress. Draws still use the whole playable
   roster. Counters continue with repeated activity, but discovery/collection tracking IDs stay unique.
+  Collection's Learn again panel offers all six continent actions and the all-country action
+  independently of the card filter; each action requires confirmation.
   Optional `completionCollected` IDs preserve actually mastered cards for locked continent/atlas badge
   progress only; they do not reveal cards or count toward the reset Collection. No dates or awards are
   invented. Completion awards still require a genuinely new card unlock.
@@ -54,6 +56,31 @@
   Repeated resets cannot refund twice. Tabs showing a cancelled encounter return Home.
 
 ## Cross-tab persistence
+
+- **Capital discovery compatibility:** the optional main-save `capitals` extension
+  uses version 2 for the miss-only counter; main schema 1 remains unchanged.
+  Absent data initializes lazily. Under the durable capital transaction, valid v1
+  data migrates once to v2 and retains the original extension as `legacyV1`,
+  including its unknown fields and in-progress searches. A v1 field already
+  named `legacyV1` prevents migration and remains untouched. V1 usage included
+  hits and cannot be reliably separated: preserve its daily count conservatively
+  until the normal UTC refill, without guessing refunds. New v2 hits cost nothing.
+  Repeated migration is a no-op; invalid/unsupported data remain untouched and
+  only capital actions are blocked. Older clients must not interpret v2 as v1.
+  Expert is derived from a valid found-capital record and current Explorer
+  eligibility, with no new persisted field or migration. Existing discoveries
+  earn it automatically, while legacy three-stamp encounter counts do not. Learning
+  resets retain discoveries but relock Expert until the card is recollected.
+  Unlike ordinary in-memory play, capital transactions require Web Locks and a
+  successful storage write before reporting a spent attempt or discovery.
+  Daily usage, discoveries and resumable pins are committed atomically with a
+  revision guard against stale confirmations. Learning resets retain this
+  extension; reset cards must be recollected to access it. See the
+  [pilot rules](game-modes.md#capital-discovery-pilot).
+  Adding supported capital IDs is additive: existing unknown records and
+  in-progress searches are retained under the same extension version.
+  The debug-only manual refill uses the same durable transaction, resets usage
+  and advances the revision without changing the extension version or other fields.
 
 - **Cross-tab persistence:** game mutations read the latest save and commit under an origin-scoped
   Web Lock, with a per-instance queue. This replaces render-effect writeback, prevents duplicate

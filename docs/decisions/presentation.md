@@ -41,6 +41,10 @@ Eligibility, thresholds and stable IDs live in [gameplay](gameplay.md#achievemen
 
 ## Shared UI constraints
 
+- Collection provides independent continent and illustrated knowledge-stage filters. Stamp counts
+  reflect the two displayed mastery stages plus an earned Expert stamp, not legacy
+  raw third stamps. The stamp filter also applies to the separate archive, whose
+  existing independence from the playable-continent filter is retained.
 - Use CSS transitions/keyframes and respect `prefers-reduced-motion`. No sound, video or operating-system notifications; achievement feedback is in-app and never requests browser permission.
 - Fullscreen card/unlock overlays render through a portal to `document.body`, because screen-entry transforms would otherwise trap `position: fixed`.
 - Map keyboard navigation is part of accessibility; a list-based alternative remains deferred.
@@ -48,8 +52,10 @@ Eligibility, thresholds and stable IDs live in [gameplay](gameplay.md#achievemen
   fit-to-view icon rather than a refresh arrow. Localized tooltips/accessibility
   labels distinguish showing the whole continent from showing the whole world.
 - Flippable Explorer cards show only a two-arrow circular icon in the bottom-right
-  corner on both faces. The whole card remains clickable/keyboard-operable with
-  localized accessible flip labels; the decorative icon replaces the visible tap instruction.
+  corner on both faces. Clicking the card or using its localized keyboard-operable
+  flip control turns it; the decorative icon replaces the visible tap instruction.
+  The flag on the Field notes side opens a fullscreen flag view without flipping;
+  closing it returns focus to the flag.
 - Front/Field-notes card headers place the localized continent and country code
   at top left, using the continent typography, opposite the rarity badge. Header
   side edges align with the map window, without extra header padding; the
@@ -61,6 +67,8 @@ Eligibility, thresholds and stable IDs live in [gameplay](gameplay.md#achievemen
   Each topic has one home: play/mastery and roster/deferrals are combined,
   data limitations live under accuracy, inspiration under Project, storage details under Privacy,
   and Sources is an attribution list. The first-visit notice stays self-contained.
+  Included places also explains the incomplete Capital Finder coverage and its playability
+  and capital-status limitations.
   Native `details`/`summary` support independent expanded entries and keyboard interaction.
   The first gameplay answer starts open; other answers stay closed until opened or linked.
   Footer links reach the project, privacy, sources and Impressum sections, including from expeditions.
@@ -99,8 +107,8 @@ Eligibility, thresholds and stable IDs live in [gameplay](gameplay.md#achievemen
   responsibility, and applicable rights. Do not invent hosting log-retention periods
   or treat public GitHub Issues as a private data-rights contact.
 - **Sources:** link Natural Earth public-domain data, world-atlas ISC packaging, flag-icons MIT,
-  REST Countries, Wikidata CC0 and Fraunces/Inter SIL OFL fonts. There are no portraits requiring
-  a photo-credit inventory. Current source/license links are in `src/data/project.ts`; EN/DE
+  REST Countries, Wikidata CC0   and Fraunces/Inter SIL OFL fonts. Capital photo credits and licences are
+  available in each photo dialog and in the bundled notices. Current source/license links are in `src/data/project.ts`; EN/DE
   descriptive copy is in the locale files.
 - **Bundled notices:** generate complete installed production-dependency licence/copyright
   texts and font OFL notices with `scripts/prepare-notices.mjs`, including supporting
@@ -109,6 +117,8 @@ Eligibility, thresholds and stable IDs live in [gameplay](gameplay.md#achievemen
   REST Countries is MPL-2.0; preserve its upstream licence and source availability
   for derived material without relicensing independent app code. Regenerate offline
   before dev/web/Android web builds; no new runtime dependency or network request.
+  Capital photographs remain separately available as local site assets rather than
+  duplicated in the archive; their metadata and licence information remain bundled.
 - **Provenance limits:** structured collectors use REST Countries fields and Wikidata
   sitelinks, not Wikipedia article prose. Country-story drafts are separately edited,
   but have not received exhaustive source-by-source wording/rights clearance.

@@ -50,14 +50,22 @@ export class LocalStorageRepository implements ProgressRepository {
     }
   }
 
-  update(fallback: () => GameState, change: (state: GameState) => GameState): Promise<GameState> {
+  update(fallback: () => GameState, change: (state: GameState) => GameState, options?: { durable: boolean }): Promise<GameState> {
     const apply = async () => {
-      const saved = await this.load()
+      let saved: GameState | null
+      if (options?.durable) {
+        const raw = this.getStorage().getItem(this.key)
+        saved = raw === null ? null : this.parse(raw)
+        if (raw !== null && !saved) throw new Error('Saved progress is unreadable and has been preserved.')
+      } else saved = await this.load()
       const before = saved ?? fallback()
       const next = change(before)
       // Recovery is produced while reading. Commit it under the same transaction
       // even when the game mutation is a no-op, so its UTC reward bound cannot drift.
-      if (!saved || next !== before || saved.dailyTours?.recoveryNotice || saved.dailyTours?.blocked) await this.save(next)
+      if (!saved || next !== before || saved.dailyTours?.recoveryNotice || saved.dailyTours?.blocked) {
+        if (options?.durable) this.getStorage().setItem(this.key, JSON.stringify(next))
+        else await this.save(next)
+      }
       this.memory = next
       return next
     }
@@ -65,6 +73,7 @@ export class LocalStorageRepository implements ProgressRepository {
       if (typeof navigator !== 'undefined' && navigator.locks) {
         return await navigator.locks.request(`${this.key}:mutation`, apply)
       }
+      if (options?.durable) throw new Error('Capital searches require Web Locks for safe saved progress. Use a supported browser.')
       if (!this.warnedAboutLocks) {
         console.warn('TerraDeck: Web Locks unavailable; use only one tab to avoid concurrent save changes')
         this.warnedAboutLocks = true

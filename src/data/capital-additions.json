@@ -1,0 +1,4002 @@
+[
+  {
+    "countryId": "nl",
+    "name": {
+      "en": "Amsterdam",
+      "de": "Amsterdam"
+    },
+    "coordinates": [
+      4.883333333333333,
+      52.36666666666667
+    ],
+    "photo": "/capitals/amsterdam.jpg",
+    "photoAlt": {
+      "en": "Amsterdam's canal ring from above.",
+      "de": "Amsterdams Grachtengürtel von oben."
+    },
+    "photoCaption": {
+      "en": "Amsterdam's canal ring from above",
+      "de": "Amsterdams Grachtengürtel von oben"
+    },
+    "photographer": "Andrés Barrios",
+    "attribution": "Imagen de los canales concéntricos en Ámsterdam — Andrés Barrios / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 921468,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "River · Amstel",
+        "Capital of the Netherlands."
+      ],
+      "de": [
+        "Fluss · Amstel",
+        "Hauptstadt der Niederlande."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q727#P625"
+  },
+  {
+    "countryId": "be",
+    "name": {
+      "en": "Brussels",
+      "de": "Brüssel"
+    },
+    "coordinates": [
+      4.351666666666667,
+      50.846666666666664
+    ],
+    "photo": "/capitals/brussels.jpg",
+    "photoAlt": {
+      "en": "Brussels from Mont des Arts.",
+      "de": "Brüssel vom Mont des Arts."
+    },
+    "photoCaption": {
+      "en": "Brussels from Mont des Arts",
+      "de": "Brüssel vom Mont des Arts"
+    },
+    "photographer": "Ank Kumar",
+    "attribution": "Brussels view from Mont des Arts, Brussels, Belgium (cropped) — Ank Kumar / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts,_Brussels,_Belgium_(cropped).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 195546,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "River · Senne",
+        "Capital of Belgium."
+      ],
+      "de": [
+        "Fluss · Senne",
+        "Hauptstadt Belgiens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q239#P625"
+  },
+  {
+    "countryId": "dk",
+    "name": {
+      "en": "Copenhagen",
+      "de": "Kopenhagen"
+    },
+    "coordinates": [
+      12.568888888889,
+      55.676111111111
+    ],
+    "photo": "/capitals/copenhagen.jpg",
+    "photoAlt": {
+      "en": "Copenhagen from Christiansborg Palace.",
+      "de": "Kopenhagen von Schloss Christiansborg."
+    },
+    "photoCaption": {
+      "en": "Copenhagen from Christiansborg Palace",
+      "de": "Kopenhagen von Schloss Christiansborg"
+    },
+    "photographer": "Pudelek",
+    "attribution": "Copenhagen - view from Christiansborg castle — Pudelek / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_view_from_Christiansborg_castle.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 667099,
+      "year": 2025
+    },
+    "facts": {
+      "en": [
+        "Copenhagen lies on the islands of Zealand and Amager.",
+        "Capital of Denmark."
+      ],
+      "de": [
+        "Kopenhagen liegt auf den Inseln Seeland und Amager.",
+        "Hauptstadt Dänemarks."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1748#P625"
+  },
+  {
+    "countryId": "se",
+    "name": {
+      "en": "Stockholm",
+      "de": "Stockholm"
+    },
+    "coordinates": [
+      18.068611111111,
+      59.329444444444
+    ],
+    "photo": "/capitals/stockholm.jpg",
+    "photoAlt": {
+      "en": "Stockholm's old town and waterfront.",
+      "de": "Stockholms Altstadt und Ufer."
+    },
+    "photoCaption": {
+      "en": "Stockholm's old town and waterfront",
+      "de": "Stockholms Altstadt und Ufer"
+    },
+    "photographer": "JZ",
+    "attribution": "Stockholm gamlastan etc — JZ / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Stockholm_gamlastan_etc.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 984748,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "Stockholm lies between Lake Mälaren and the Baltic Sea.",
+        "Capital of Sweden."
+      ],
+      "de": [
+        "Stockholm liegt zwischen Mälarsee und Ostsee.",
+        "Hauptstadt Schwedens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1754#P625"
+  },
+  {
+    "countryId": "no",
+    "name": {
+      "en": "Oslo",
+      "de": "Oslo"
+    },
+    "coordinates": [
+      10.738888888888889,
+      59.913333333333334
+    ],
+    "photo": "/capitals/oslo.jpg",
+    "photoAlt": {
+      "en": "Oslo's Grünerløkka neighbourhood.",
+      "de": "Oslos Stadtteil Grünerløkka."
+    },
+    "photoCaption": {
+      "en": "Oslo's Grünerløkka neighbourhood",
+      "de": "Oslos Stadtteil Grünerløkka"
+    },
+    "photographer": "Sean Hayford O'Leary",
+    "attribution": "View from siloen — Sean Hayford O'Leary / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_siloen.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 717710,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "Oslo lies at the head of the Oslofjord.",
+        "Capital of Norway."
+      ],
+      "de": [
+        "Oslo liegt am Ende des Oslofjords.",
+        "Hauptstadt Norwegens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q585#P625"
+  },
+  {
+    "countryId": "fi",
+    "name": {
+      "en": "Helsinki",
+      "de": "Helsinki"
+    },
+    "coordinates": [
+      24.9375,
+      60.170833333333334
+    ],
+    "photo": "/capitals/helsinki.jpg",
+    "photoAlt": {
+      "en": "Helsinki Cathedral and the waterfront.",
+      "de": "Dom von Helsinki und Ufer."
+    },
+    "photoCaption": {
+      "en": "Helsinki Cathedral and the waterfront",
+      "de": "Dom von Helsinki und Ufer"
+    },
+    "photographer": "Old Pionear",
+    "attribution": "Helsinki Lutheran Cathedral (panoraamanäköala)-2 (säätö) — Old Pionear / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Helsinki_Lutheran_Cathedral_(panoraaman%C3%A4k%C3%B6ala)-2_(s%C3%A4%C3%A4t%C3%B6).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 694392,
+      "year": 2025
+    },
+    "facts": {
+      "en": [
+        "Helsinki lies on the Gulf of Finland.",
+        "Capital of Finland."
+      ],
+      "de": [
+        "Helsinki liegt am Finnischen Meerbusen.",
+        "Hauptstadt Finnlands."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1757#P625"
+  },
+  {
+    "countryId": "ie",
+    "name": {
+      "en": "Dublin",
+      "de": "Dublin"
+    },
+    "coordinates": [
+      -6.260277777777778,
+      53.34972222222222
+    ],
+    "photo": "/capitals/dublin.jpg",
+    "photoAlt": {
+      "en": "Dublin and the River Liffey.",
+      "de": "Dublin und der Fluss Liffey."
+    },
+    "photoCaption": {
+      "en": "Dublin and the River Liffey",
+      "de": "Dublin und der Fluss Liffey"
+    },
+    "photographer": "瑞丽江的河水",
+    "attribution": "Dublin - aerial - 2025-07-07 01 — 瑞丽江的河水 / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 592713,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "River · Liffey",
+        "Capital of Ireland."
+      ],
+      "de": [
+        "Fluss · Liffey",
+        "Hauptstadt Irlands."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1761#P625"
+  },
+  {
+    "countryId": "gb",
+    "name": {
+      "en": "London",
+      "de": "London"
+    },
+    "coordinates": [
+      -0.1275,
+      51.507222222222
+    ],
+    "photo": "/capitals/london.jpg",
+    "photoAlt": {
+      "en": "London skyline and the Thames.",
+      "de": "Londoner Skyline und Themse."
+    },
+    "photoCaption": {
+      "en": "London skyline and the Thames",
+      "de": "Londoner Skyline und Themse"
+    },
+    "photographer": "Ilya Grigorik",
+    "attribution": "London Skyline (125508655) — Ilya Grigorik / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 8799728,
+      "year": 2021
+    },
+    "facts": {
+      "en": [
+        "River · Thames",
+        "Capital of the United Kingdom."
+      ],
+      "de": [
+        "Fluss · Themse",
+        "Hauptstadt des Vereinigten Königreichs."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q84#P625"
+  },
+  {
+    "countryId": "is",
+    "name": {
+      "en": "Reykjavík",
+      "de": "Reykjavík"
+    },
+    "coordinates": [
+      -21.935,
+      64.1475
+    ],
+    "photo": "/capitals/reykjavik.jpg",
+    "photoAlt": {
+      "en": "Reykjavík and its waterfront.",
+      "de": "Reykjavík und sein Ufer."
+    },
+    "photoCaption": {
+      "en": "Reykjavík and its waterfront",
+      "de": "Reykjavík und sein Ufer"
+    },
+    "photographer": "Hedwig Storch",
+    "attribution": "Reykjavík 5545 (cropped) — Hedwig Storch / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_5545_(cropped).JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 138772,
+      "year": 2025
+    },
+    "facts": {
+      "en": [
+        "Reykjavík lies beside Faxaflói Bay.",
+        "Capital of Iceland."
+      ],
+      "de": [
+        "Reykjavík liegt an der Faxaflói-Bucht.",
+        "Hauptstadt Islands."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1764#P625"
+  },
+  {
+    "countryId": "ee",
+    "name": {
+      "en": "Tallinn",
+      "de": "Tallinn"
+    },
+    "coordinates": [
+      24.745,
+      59.437222222222
+    ],
+    "photo": "/capitals/tallinn.jpg",
+    "photoAlt": {
+      "en": "Tallinn's old town from above.",
+      "de": "Tallinns Altstadt von oben."
+    },
+    "photoCaption": {
+      "en": "Tallinn's old town from above",
+      "de": "Tallinns Altstadt von oben"
+    },
+    "photographer": "Hiiumaamudeliklubi",
+    "attribution": "Tallinna vanalinn 2015 — Hiiumaamudeliklubi / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Tallinna_vanalinn_2015.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 457572,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "Tallinn lies on the Gulf of Finland.",
+        "Capital of Estonia."
+      ],
+      "de": [
+        "Tallinn liegt am Finnischen Meerbusen.",
+        "Hauptstadt Estlands."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1770#P625"
+  },
+  {
+    "countryId": "lv",
+    "name": {
+      "en": "Riga",
+      "de": "Riga"
+    },
+    "coordinates": [
+      24.106944444444,
+      56.9475
+    ],
+    "photo": "/capitals/riga.jpg",
+    "photoAlt": {
+      "en": "Riga from St Peter's Church.",
+      "de": "Riga von der Petrikirche."
+    },
+    "photoCaption": {
+      "en": "Riga from St Peter's Church",
+      "de": "Riga von der Petrikirche"
+    },
+    "photographer": "Diego Delso",
+    "attribution": "Vistas desde la iglesia de San Pedro, Riga, Letonia, 2012-08-07, DD 12 — Diego Delso / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_12.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 588911,
+      "year": 2026
+    },
+    "facts": {
+      "en": [
+        "River · Daugava",
+        "Capital of Latvia."
+      ],
+      "de": [
+        "Fluss · Düna",
+        "Hauptstadt Lettlands."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1773#P625"
+  },
+  {
+    "countryId": "lt",
+    "name": {
+      "en": "Vilnius",
+      "de": "Vilnius"
+    },
+    "coordinates": [
+      25.28,
+      54.687222222222225
+    ],
+    "photo": "/capitals/vilnius.jpg",
+    "photoAlt": {
+      "en": "Gediminas Tower in Vilnius.",
+      "de": "Gediminas-Turm in Vilnius."
+    },
+    "photoCaption": {
+      "en": "Gediminas Tower in Vilnius",
+      "de": "Gediminas-Turm in Vilnius"
+    },
+    "photographer": "BigHead",
+    "attribution": "Gedimino pilis by Augustas Didzgalvis — BigHead / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Gedimino_pilis_by_Augustas_Didzgalvis.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 619405,
+      "year": 2026
+    },
+    "facts": {
+      "en": [
+        "River · Neris",
+        "Capital of Lithuania."
+      ],
+      "de": [
+        "Fluss · Neris",
+        "Hauptstadt Litauens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q216#P625"
+  },
+  {
+    "countryId": "gr",
+    "name": {
+      "en": "Athens",
+      "de": "Athen"
+    },
+    "coordinates": [
+      23.728055555555557,
+      37.98416666666667
+    ],
+    "photo": "/capitals/athens.jpg",
+    "photoAlt": {
+      "en": "The Acropolis in Athens.",
+      "de": "Die Akropolis in Athen."
+    },
+    "photoCaption": {
+      "en": "The Acropolis in Athens",
+      "de": "Die Akropolis in Athen"
+    },
+    "photographer": "Thomas Wolf, www.foto-tw.de",
+    "attribution": "Akropolis 2015 — Thomas Wolf, www.foto-tw.de / Wikimedia Commons — CC BY-SA 3.0 de. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Akropolis_2015.jpg",
+    "licence": "CC BY-SA 3.0 de",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "population": {
+      "value": 643452,
+      "year": 2021
+    },
+    "facts": {
+      "en": [
+        "The Acropolis rises above Athens.",
+        "Capital of Greece."
+      ],
+      "de": [
+        "Die Akropolis erhebt sich über Athen.",
+        "Hauptstadt Griechenlands."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1524#P625"
+  },
+  {
+    "countryId": "si",
+    "name": {
+      "en": "Ljubljana",
+      "de": "Ljubljana"
+    },
+    "coordinates": [
+      14.50611111111111,
+      46.05138888888889
+    ],
+    "photo": "/capitals/ljubljana.jpg",
+    "photoAlt": {
+      "en": "Ljubljana's old town and castle.",
+      "de": "Ljubljanas Altstadt und Burg."
+    },
+    "photoCaption": {
+      "en": "Ljubljana's old town and castle",
+      "de": "Ljubljanas Altstadt und Burg"
+    },
+    "photographer": "Sieglinde Hankele",
+    "attribution": "2021-07-28 Ljubljana-0881 — Sieglinde Hankele / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:2021-07-28_Ljubljana-0881.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 284293,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "River · Ljubljanica",
+        "Capital of Slovenia."
+      ],
+      "de": [
+        "Fluss · Ljubljanica",
+        "Hauptstadt Sloweniens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q437#P625"
+  },
+  {
+    "countryId": "hr",
+    "name": {
+      "en": "Zagreb",
+      "de": "Zagreb"
+    },
+    "coordinates": [
+      15.977222222222222,
+      45.81305555555556
+    ],
+    "photo": "/capitals/zagreb.jpg",
+    "photoAlt": {
+      "en": "Central Zagreb and its cathedral.",
+      "de": "Zagrebs Zentrum und Kathedrale."
+    },
+    "photoCaption": {
+      "en": "Central Zagreb and its cathedral",
+      "de": "Zagrebs Zentrum und Kathedrale"
+    },
+    "photographer": "Nick Savchenko",
+    "attribution": "Zagreb (29255640143) — Nick Savchenko / Wikimedia Commons — CC BY-SA 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Zagreb_(29255640143).jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "population": {
+      "value": 767131,
+      "year": 2021
+    },
+    "facts": {
+      "en": [
+        "River · Sava",
+        "Capital of Croatia."
+      ],
+      "de": [
+        "Fluss · Save",
+        "Hauptstadt Kroatiens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1435#P625"
+  },
+  {
+    "countryId": "ba",
+    "name": {
+      "en": "Sarajevo",
+      "de": "Sarajevo"
+    },
+    "coordinates": [
+      18.413055555555555,
+      43.85638888888889
+    ],
+    "photo": "/capitals/sarajevo.jpg",
+    "photoAlt": {
+      "en": "Panorama of Sarajevo.",
+      "de": "Panorama von Sarajevo."
+    },
+    "photoCaption": {
+      "en": "Panorama of Sarajevo",
+      "de": "Panorama von Sarajevo"
+    },
+    "photographer": "Julian Nyča",
+    "attribution": "Sarajevo City Panorama — Julian Nyča / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Sarajevo_City_Panorama.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 275524,
+      "year": 2013
+    },
+    "facts": {
+      "en": [
+        "River · Miljacka",
+        "Capital of Bosnia and Herzegovina."
+      ],
+      "de": [
+        "Fluss · Miljacka",
+        "Hauptstadt Bosnien und Herzegowinas."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q11194#P625"
+  },
+  {
+    "countryId": "rs",
+    "name": {
+      "en": "Belgrade",
+      "de": "Belgrad"
+    },
+    "coordinates": [
+      20.456944444444446,
+      44.81777777777778
+    ],
+    "photo": "/capitals/belgrade.jpg",
+    "photoAlt": {
+      "en": "Serbia's National Assembly in Belgrade.",
+      "de": "Serbiens Nationalversammlung in Belgrad."
+    },
+    "photoCaption": {
+      "en": "Serbia's National Assembly in Belgrade",
+      "de": "Serbiens Nationalversammlung in Belgrad"
+    },
+    "photographer": "Bestalex",
+    "attribution": "Belgrade. National Assembly of Serbia building — Bestalex / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Belgrade._National_Assembly_of_Serbia_building.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 1197714,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "The Sava meets the Danube in Belgrade.",
+        "Capital of Serbia."
+      ],
+      "de": [
+        "In Belgrad mündet die Save in die Donau.",
+        "Hauptstadt Serbiens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3711#P625"
+  },
+  {
+    "countryId": "ro",
+    "name": {
+      "en": "Bucharest",
+      "de": "Bukarest"
+    },
+    "coordinates": [
+      26.09777777777778,
+      44.41336111111111
+    ],
+    "photo": "/capitals/bucharest.jpg",
+    "photoAlt": {
+      "en": "Central Bucharest from above.",
+      "de": "Bukarests Zentrum von oben."
+    },
+    "photoCaption": {
+      "en": "Central Bucharest from above",
+      "de": "Bukarests Zentrum von oben"
+    },
+    "photographer": "seisdeagosto",
+    "attribution": "Bucharest-Skyline-01 — seisdeagosto / Wikimedia Commons — CC BY-SA 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Bucharest-Skyline-01.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "population": {
+      "value": 1716961,
+      "year": 2021
+    },
+    "facts": {
+      "en": [
+        "River · Dâmbovița",
+        "Capital of Romania."
+      ],
+      "de": [
+        "Fluss · Dâmbovița",
+        "Hauptstadt Rumäniens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q19660#P625"
+  },
+  {
+    "countryId": "bg",
+    "name": {
+      "en": "Sofia",
+      "de": "Sofia"
+    },
+    "coordinates": [
+      23.321726,
+      42.697886
+    ],
+    "photo": "/capitals/sofia.jpg",
+    "photoAlt": {
+      "en": "Sofia and the Vitosha mountain.",
+      "de": "Sofia und das Witoscha-Gebirge."
+    },
+    "photoCaption": {
+      "en": "Sofia and the Vitosha mountain",
+      "de": "Sofia und das Witoscha-Gebirge"
+    },
+    "photographer": "Deensel",
+    "attribution": "Panoramic view over central Sofia and the Vitosha Mountain 2017-10-08 — Deensel / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_over_central_Sofia_and_the_Vitosha_Mountain_2017-10-08.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 1213134,
+      "year": 2025
+    },
+    "facts": {
+      "en": [
+        "The Vitosha mountain rises south of Sofia.",
+        "Capital of Bulgaria."
+      ],
+      "de": [
+        "Das Witoscha-Gebirge erhebt sich südlich von Sofia.",
+        "Hauptstadt Bulgariens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q472#P625"
+  },
+  {
+    "countryId": "ua",
+    "name": {
+      "en": "Kyiv",
+      "de": "Kiew"
+    },
+    "coordinates": [
+      30.523611111111,
+      50.45
+    ],
+    "photo": "/capitals/kyiv.jpg",
+    "photoAlt": {
+      "en": "Cathedral and cityscape in Kyiv.",
+      "de": "Kathedrale und Stadtbild in Kyjiw."
+    },
+    "photoCaption": {
+      "en": "Cathedral and cityscape in Kyiv",
+      "de": "Kathedrale und Stadtbild in Kyjiw"
+    },
+    "photographer": "Francisco Anzola",
+    "attribution": "Kyiv (234807751) — Francisco Anzola / Wikimedia Commons — CC BY 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Kyiv_(234807751).jpeg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "population": {
+      "value": 2952301,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "River · Dnipro",
+        "Capital of Ukraine."
+      ],
+      "de": [
+        "Fluss · Dnipro",
+        "Hauptstadt der Ukraine."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1899#P625"
+  },
+  {
+    "countryId": "ma",
+    "name": {
+      "en": "Rabat",
+      "de": "Rabat"
+    },
+    "coordinates": [
+      -6.841388888888889,
+      34.02111111111111
+    ],
+    "photo": "/capitals/rabat.jpg",
+    "photoAlt": {
+      "en": "Rabat and the Bou Regreg.",
+      "de": "Rabat und der Bou Regreg."
+    },
+    "photoCaption": {
+      "en": "Rabat and the Bou Regreg",
+      "de": "Rabat und der Bou Regreg"
+    },
+    "photographer": "Pline",
+    "attribution": "Kasbah des Oudaias P1060356 — Pline / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Kasbah_des_Oudaias_P1060356.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 515619,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "Rabat lies where the Bou Regreg reaches the Atlantic.",
+        "Capital of Morocco."
+      ],
+      "de": [
+        "Rabat liegt an der Mündung des Bou Regreg in den Atlantik.",
+        "Hauptstadt Marokkos."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3551#P625"
+  },
+  {
+    "countryId": "dz",
+    "name": {
+      "en": "Algiers",
+      "de": "Algier"
+    },
+    "coordinates": [
+      3.0586111111111,
+      36.776388888889
+    ],
+    "photo": "/capitals/algiers.jpg",
+    "photoAlt": {
+      "en": "Algiers and its bay.",
+      "de": "Algier und seine Bucht."
+    },
+    "photoCaption": {
+      "en": "Algiers and its bay",
+      "de": "Algier und seine Bucht"
+    },
+    "photographer": "LBM1948",
+    "attribution": "Argel 3 — LBM1948 / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Argel_3.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 2364230,
+      "year": 2008
+    },
+    "facts": {
+      "en": [
+        "Algiers overlooks the Mediterranean Sea.",
+        "Capital of Algeria."
+      ],
+      "de": [
+        "Algier liegt am Mittelmeer.",
+        "Hauptstadt Algeriens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3561#P625"
+  },
+  {
+    "countryId": "tn",
+    "name": {
+      "en": "Tunis",
+      "de": "Tunis"
+    },
+    "coordinates": [
+      10.18,
+      36.800833333333
+    ],
+    "photo": "/capitals/tunis.jpg",
+    "photoAlt": {
+      "en": "Tunis from above.",
+      "de": "Tunis von oben."
+    },
+    "photoCaption": {
+      "en": "Tunis from above",
+      "de": "Tunis von oben"
+    },
+    "photographer": "Citizen59",
+    "attribution": "Panoramique du centre de Tunis (3197369985) (cropped) — Citizen59 / Wikimedia Commons — CC BY-SA 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Panoramique_du_centre_de_Tunis_(3197369985)_(cropped).jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "population": {
+      "value": 602560,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "Tunis lies beside the Lake of Tunis.",
+        "Capital of Tunisia."
+      ],
+      "de": [
+        "Tunis liegt am See von Tunis.",
+        "Hauptstadt Tunesiens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3572#P625"
+  },
+  {
+    "countryId": "ug",
+    "name": {
+      "en": "Kampala",
+      "de": "Kampala"
+    },
+    "coordinates": [
+      32.581111111111,
+      0.31361111111111
+    ],
+    "photo": "/capitals/kampala.jpg",
+    "photoAlt": {
+      "en": "Kampala Road.",
+      "de": "Kampala Road."
+    },
+    "photoCaption": {
+      "en": "Kampala Road",
+      "de": "Kampala Road"
+    },
+    "photographer": "kousek_cz",
+    "attribution": "View from 7th floor on Crane Chambers at Kampala road - panoramio — kousek_cz / Wikimedia Commons — CC BY 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_7th_floor_on_Crane_Chambers_at_Kampala_road_-_panoramio.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "population": {
+      "value": 1680600,
+      "year": 2019
+    },
+    "facts": {
+      "en": [
+        "Kampala is near the northern shore of Lake Victoria.",
+        "Capital of Uganda."
+      ],
+      "de": [
+        "Kampala liegt nahe dem Nordufer des Victoriasees.",
+        "Hauptstadt Ugandas."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3894#P625"
+  },
+  {
+    "countryId": "mr",
+    "name": {
+      "en": "Nouakchott",
+      "de": "Nouakchott"
+    },
+    "coordinates": [
+      -15.9785,
+      18.08581
+    ],
+    "photo": "/capitals/nouakchott.jpg",
+    "photoAlt": {
+      "en": "Nouakchott from above.",
+      "de": "Nouakchott von oben."
+    },
+    "photoCaption": {
+      "en": "Nouakchott from above",
+      "de": "Nouakchott von oben"
+    },
+    "photographer": "Laminesall96",
+    "attribution": "15-Nouakchott-eH-R0058185 — Laminesall96 / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:15-Nouakchott-eH-R0058185.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 1446761,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "Nouakchott lies near the Atlantic coast.",
+        "Capital of Mauritania."
+      ],
+      "de": [
+        "Nouakchott liegt nahe der Atlantikküste.",
+        "Hauptstadt Mauretaniens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3688#P625"
+  },
+  {
+    "countryId": "rw",
+    "name": {
+      "en": "Kigali",
+      "de": "Kigali"
+    },
+    "coordinates": [
+      30.115,
+      -1.9525000000000001
+    ],
+    "photo": "/capitals/kigali.jpg",
+    "photoAlt": {
+      "en": "Kigali at dusk.",
+      "de": "Kigali in der Dämmerung."
+    },
+    "photoCaption": {
+      "en": "Kigali at dusk",
+      "de": "Kigali in der Dämmerung"
+    },
+    "photographer": "Adrien K",
+    "attribution": "Kigali2018Cropped — Adrien K / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Kigali2018Cropped.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 1745555,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "Kigali is built across several hills.",
+        "Capital of Rwanda."
+      ],
+      "de": [
+        "Kigali erstreckt sich über mehrere Hügel.",
+        "Hauptstadt Ruandas."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3859#P625"
+  },
+  {
+    "countryId": "zm",
+    "name": {
+      "en": "Lusaka",
+      "de": "Lusaka"
+    },
+    "coordinates": [
+      28.283333333333,
+      -15.416666666667
+    ],
+    "photo": "/capitals/lusaka.jpg",
+    "photoAlt": {
+      "en": "Central Lusaka.",
+      "de": "Lusakas Zentrum."
+    },
+    "photoCaption": {
+      "en": "Central Lusaka",
+      "de": "Lusakas Zentrum"
+    },
+    "photographer": "Matthew Grollnek",
+    "attribution": "Downtown Lusaka — Matthew Grollnek / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_Lusaka.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 2467563,
+      "year": 2017
+    },
+    "facts": {
+      "en": [
+        "Lusaka is situated on a plateau.",
+        "Capital of Zambia."
+      ],
+      "de": [
+        "Lusaka liegt auf einem Hochplateau.",
+        "Hauptstadt Sambias."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3881#P625"
+  },
+  {
+    "countryId": "zw",
+    "name": {
+      "en": "Harare",
+      "de": "Harare"
+    },
+    "coordinates": [
+      31.052222222222,
+      -17.829166666667
+    ],
+    "photo": "/capitals/harare.jpg",
+    "photoAlt": {
+      "en": "Harare from above.",
+      "de": "Harare von oben."
+    },
+    "photoCaption": {
+      "en": "Harare from above",
+      "de": "Harare von oben"
+    },
+    "photographer": "Radozw",
+    "attribution": "Harare skyline — Radozw / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Harare_skyline.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "population": {
+      "value": 2150000,
+      "year": 2012
+    },
+    "facts": {
+      "en": [
+        "Harare is situated on a plateau.",
+        "Capital of Zimbabwe."
+      ],
+      "de": [
+        "Harare liegt auf einem Hochplateau.",
+        "Hauptstadt Simbabwes."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3921#P625"
+  },
+  {
+    "countryId": "ml",
+    "name": {
+      "en": "Bamako",
+      "de": "Bamako"
+    },
+    "coordinates": [
+      -7.9922222222222,
+      12.645833333333
+    ],
+    "photo": "/capitals/bamako.jpg",
+    "photoAlt": {
+      "en": "Bamako from above.",
+      "de": "Bamako von oben."
+    },
+    "photoCaption": {
+      "en": "Bamako from above",
+      "de": "Bamako von oben"
+    },
+    "photographer": "Mark Fischer",
+    "attribution": "Bamako ACI 2000 Aeriel — Mark Fischer / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Bamako_ACI_2000_Aeriel.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 4227569,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "The Niger River flows through Bamako.",
+        "Capital of Mali."
+      ],
+      "de": [
+        "Der Niger fließt durch Bamako.",
+        "Hauptstadt Malis."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3703#P625"
+  },
+  {
+    "countryId": "bf",
+    "name": {
+      "en": "Ouagadougou",
+      "de": "Ouagadougou"
+    },
+    "coordinates": [
+      -1.5274999999999999,
+      12.368611111111111
+    ],
+    "photo": "/capitals/ouagadougou.jpg",
+    "photoAlt": {
+      "en": "Ouaga 2000 under clouds.",
+      "de": "Ouaga 2000 unter Wolken."
+    },
+    "photoCaption": {
+      "en": "Ouaga 2000 under clouds",
+      "de": "Ouaga 2000 unter Wolken"
+    },
+    "photographer": "Dramane BF",
+    "attribution": "Vue sur le ciel de Ouaga 2000 - Échangeur de Ouaga 2000 — Dramane BF / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Vue_sur_le_ciel_de_Ouaga_2000_-_%C3%89changeur_de_Ouaga_2000.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 2453496,
+      "year": 2019
+    },
+    "facts": {
+      "en": [
+        "Ouagadougou lies on the central plateau.",
+        "Capital of Burkina Faso."
+      ],
+      "de": [
+        "Ouagadougou liegt auf dem zentralen Hochplateau.",
+        "Hauptstadt Burkina Fasos."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3777#P625"
+  },
+  {
+    "countryId": "ne",
+    "name": {
+      "en": "Niamey",
+      "de": "Niamey"
+    },
+    "coordinates": [
+      2.1175,
+      13.515
+    ],
+    "photo": "/capitals/niamey.jpg",
+    "photoAlt": {
+      "en": "Niamey from the Grand Mosque.",
+      "de": "Niamey von der Großen Moschee."
+    },
+    "photoCaption": {
+      "en": "Niamey from the Grand Mosque",
+      "de": "Niamey von der Großen Moschee"
+    },
+    "photographer": "Roland Huziaker",
+    "attribution": "Niamey from grand mosque theatre 2006 — Roland Huziaker / Wikimedia Commons — CC BY-SA 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Niamey_from_grand_mosque_theatre_2006.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "population": {
+      "value": 1496260,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "The Niger River flows through Niamey.",
+        "Capital of Niger."
+      ],
+      "de": [
+        "Der Niger fließt durch Niamey.",
+        "Hauptstadt Nigers."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3674#P625"
+  },
+  {
+    "countryId": "td",
+    "name": {
+      "en": "N'Djamena",
+      "de": "N’Djamena"
+    },
+    "coordinates": [
+      15.05,
+      12.11
+    ],
+    "photo": "/capitals/ndjamena.jpg",
+    "photoAlt": {
+      "en": "Avenue Alifa Zezerty in N'Djamena.",
+      "de": "Avenue Alifa Zezerty in N’Djamena."
+    },
+    "photoCaption": {
+      "en": "Avenue Alifa Zezerty in N'Djamena",
+      "de": "Avenue Alifa Zezerty in N’Djamena"
+    },
+    "photographer": "Korom10",
+    "attribution": "Avenue Alifa Zezerty — Korom10 / Wikimedia Commons — CC BY 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Avenue_Alifa_Zezerty.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "population": {
+      "value": 1092066,
+      "year": 2012
+    },
+    "facts": {
+      "en": [
+        "N'Djamena lies near the confluence of the Chari and Logone.",
+        "Capital of Chad."
+      ],
+      "de": [
+        "N’Djamena liegt nahe dem Zusammenfluss von Schari und Logone.",
+        "Hauptstadt des Tschad."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3659#P625"
+  },
+  {
+    "countryId": "ng",
+    "name": {
+      "en": "Abuja",
+      "de": "Abuja"
+    },
+    "coordinates": [
+      7.4913888888889,
+      9.0555555555556
+    ],
+    "photo": "/capitals/abuja.jpg",
+    "photoAlt": {
+      "en": "Abuja from a hilltop.",
+      "de": "Abuja von einem Hügel aus."
+    },
+    "photoCaption": {
+      "en": "Abuja from a hilltop",
+      "de": "Abuja von einem Hügel aus"
+    },
+    "photographer": "Umasoyee",
+    "attribution": "Hilltop view of Abuja — Umasoyee / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Hilltop_view_of_Abuja.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 1693400,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "Abuja lies in Nigeria's Federal Capital Territory.",
+        "Capital of Nigeria."
+      ],
+      "de": [
+        "Abuja liegt im nigerianischen Bundeshauptstadtterritorium.",
+        "Hauptstadt Nigerias."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3787#P625"
+  },
+  {
+    "countryId": "gh",
+    "name": {
+      "en": "Accra",
+      "de": "Accra"
+    },
+    "coordinates": [
+      -0.1969,
+      5.55602
+    ],
+    "photo": "/capitals/accra.jpg",
+    "photoAlt": {
+      "en": "A view across Accra.",
+      "de": "Blick über Accra."
+    },
+    "photoCaption": {
+      "en": "A view across Accra",
+      "de": "Blick über Accra"
+    },
+    "photographer": "Goldenwabbit",
+    "attribution": "Accra town — Goldenwabbit / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Accra_town.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 1782150,
+      "year": 2021
+    },
+    "facts": {
+      "en": [
+        "Accra lies on the Gulf of Guinea.",
+        "Capital of Ghana."
+      ],
+      "de": [
+        "Accra liegt am Golf von Guinea.",
+        "Hauptstadt Ghanas."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3761#P625"
+  },
+  {
+    "countryId": "tg",
+    "name": {
+      "en": "Lomé",
+      "de": "Lomé"
+    },
+    "coordinates": [
+      1.2158333333333333,
+      6.13
+    ],
+    "photo": "/capitals/lome.jpg",
+    "photoAlt": {
+      "en": "Lomé and its Atlantic coast.",
+      "de": "Lomé und seine Atlantikküste."
+    },
+    "photoCaption": {
+      "en": "Lomé and its Atlantic coast",
+      "de": "Lomé und seine Atlantikküste"
+    },
+    "photographer": "SebEsteban",
+    "attribution": "Quartier des administrations (Lomé, Togo) — SebEsteban / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Quartier_des_administrations_(Lom%C3%A9,_Togo).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 2188376,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "Lomé lies on the Gulf of Guinea.",
+        "Capital of Togo."
+      ],
+      "de": [
+        "Lomé liegt am Golf von Guinea.",
+        "Hauptstadt Togos."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3792#P625"
+  },
+  {
+    "countryId": "et",
+    "name": {
+      "en": "Addis Ababa",
+      "de": "Addis Abeba"
+    },
+    "coordinates": [
+      38.7525,
+      9.035833333333333
+    ],
+    "photo": "/capitals/addis-ababa.jpg",
+    "photoAlt": {
+      "en": "Addis Ababa at dusk.",
+      "de": "Addis Abeba in der Dämmerung."
+    },
+    "photoCaption": {
+      "en": "Addis Ababa at dusk",
+      "de": "Addis Abeba in der Dämmerung"
+    },
+    "photographer": "DaneyWiki",
+    "attribution": "AddisView — DaneyWiki / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:AddisView.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 5704000,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "Addis Ababa lies in the Ethiopian Highlands.",
+        "Capital of Ethiopia."
+      ],
+      "de": [
+        "Addis Abeba liegt im äthiopischen Hochland.",
+        "Hauptstadt Äthiopiens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3624#P625"
+  },
+  {
+    "countryId": "ke",
+    "name": {
+      "en": "Nairobi",
+      "de": "Nairobi"
+    },
+    "coordinates": [
+      36.817222222222,
+      -1.2863888888889
+    ],
+    "photo": "/capitals/nairobi.jpg",
+    "photoAlt": {
+      "en": "Nairobi from the KICC.",
+      "de": "Nairobi vom KICC aus."
+    },
+    "photoCaption": {
+      "en": "Nairobi from the KICC",
+      "de": "Nairobi vom KICC aus"
+    },
+    "photographer": "Daryona",
+    "attribution": "Nairobi, view from KICC — Daryona / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Nairobi,_view_from_KICC.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 5545000,
+      "year": 2016
+    },
+    "facts": {
+      "en": [
+        "Nairobi National Park lies south of the city centre.",
+        "Capital of Kenya."
+      ],
+      "de": [
+        "Der Nairobi-Nationalpark liegt südlich des Stadtzentrums.",
+        "Hauptstadt Kenias."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3870#P625"
+  },
+  {
+    "countryId": "am",
+    "name": {
+      "en": "Yerevan",
+      "de": "Jerewan"
+    },
+    "coordinates": [
+      44.514444444444,
+      40.181388888889
+    ],
+    "photo": "/capitals/yerevan.jpg",
+    "photoAlt": {
+      "en": "Yerevan with Mount Ararat.",
+      "de": "Jerewan mit dem Ararat."
+    },
+    "photoCaption": {
+      "en": "Yerevan with Mount Ararat",
+      "de": "Jerewan mit dem Ararat"
+    },
+    "photographer": "Սէրուժ Ուրիշեան (Serouj Ourishian)",
+    "attribution": "Mount Ararat and the Yerevan skyline in spring (28mm) — Սէրուժ Ուրիշեան (Serouj Ourishian) / Wikimedia Commons — CC BY 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Ararat_and_the_Yerevan_skyline_in_spring_(28mm).jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "population": {
+      "value": 1106300,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "Yerevan lies on the Hrazdan River.",
+        "Capital of Armenia."
+      ],
+      "de": [
+        "Jerewan liegt am Fluss Hrasdan.",
+        "Hauptstadt Armeniens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1953#P625"
+  },
+  {
+    "countryId": "ge",
+    "name": {
+      "en": "Tbilisi",
+      "de": "Tiflis"
+    },
+    "coordinates": [
+      44.7925,
+      41.7225
+    ],
+    "photo": "/capitals/tbilisi.jpg",
+    "photoAlt": {
+      "en": "Tbilisi and the Mtkvari.",
+      "de": "Tiflis und die Kura."
+    },
+    "photoCaption": {
+      "en": "Tbilisi and the Mtkvari",
+      "de": "Tiflis und die Kura"
+    },
+    "photographer": "Alexey Komarov",
+    "attribution": "View of Tbilisi from Tabori Church 2023-10-08-2 — Alexey Komarov / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 1331485,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "The Mtkvari River flows through Tbilisi.",
+        "Capital of Georgia."
+      ],
+      "de": [
+        "Die Kura fließt durch Tiflis.",
+        "Hauptstadt Georgiens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q994#P625"
+  },
+  {
+    "countryId": "bw",
+    "name": {
+      "en": "Gaborone",
+      "de": "Gaborone"
+    },
+    "coordinates": [
+      25.908611111111,
+      -24.656944444444
+    ],
+    "photo": "/capitals/gaborone.jpg",
+    "photoAlt": {
+      "en": "Gaborone skyline.",
+      "de": "Skyline von Gaborone."
+    },
+    "photoCaption": {
+      "en": "Gaborone skyline",
+      "de": "Skyline von Gaborone"
+    },
+    "photographer": "Njengabenngugi",
+    "attribution": "Gaborone skyline — Njengabenngugi / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaborone_skyline.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 235884,
+      "year": 2013
+    },
+    "facts": {
+      "en": [
+        "Gaborone lies near the Notwane River.",
+        "Capital of Botswana."
+      ],
+      "de": [
+        "Gaborone liegt nahe dem Fluss Notwane.",
+        "Hauptstadt Botswanas."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3919#P625"
+  },
+  {
+    "countryId": "lu",
+    "name": {
+      "en": "Luxembourg",
+      "de": "Luxemburg"
+    },
+    "coordinates": [
+      6.13,
+      49.61138888888889
+    ],
+    "photo": "/capitals/luxembourg.jpg",
+    "photoAlt": {
+      "en": "Luxembourg City.",
+      "de": "Luxemburg-Stadt."
+    },
+    "photoCaption": {
+      "en": "Luxembourg City",
+      "de": "Luxemburg-Stadt"
+    },
+    "photographer": "Streppel",
+    "attribution": "Luxemburg — Streppel / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Luxemburg.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "population": {
+      "value": 137678,
+      "year": 2026
+    },
+    "facts": {
+      "en": [
+        "The Alzette flows through Luxembourg City.",
+        "Capital of Luxembourg."
+      ],
+      "de": [
+        "Die Alzette fließt durch Luxemburg-Stadt.",
+        "Hauptstadt Luxemburgs."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1842#P625"
+  },
+  {
+    "countryId": "mk",
+    "name": {
+      "en": "Skopje",
+      "de": "Skopje"
+    },
+    "coordinates": [
+      21.431666666666665,
+      41.99611111111111
+    ],
+    "photo": "/capitals/skopje.jpg",
+    "photoAlt": {
+      "en": "Macedonia Square in Skopje.",
+      "de": "Mazedonienplatz in Skopje."
+    },
+    "photoCaption": {
+      "en": "Macedonia Square in Skopje",
+      "de": "Mazedonienplatz in Skopje"
+    },
+    "photographer": "kallerna",
+    "attribution": "Stone Bridge Skopje 4 — kallerna / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Stone_Bridge_Skopje_4.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 422540,
+      "year": 2021
+    },
+    "facts": {
+      "en": [
+        "The Vardar flows through Skopje.",
+        "Capital of North Macedonia."
+      ],
+      "de": [
+        "Der Vardar fließt durch Skopje.",
+        "Hauptstadt Nordmazedoniens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q384#P625"
+  },
+  {
+    "countryId": "al",
+    "name": {
+      "en": "Tirana",
+      "de": "Tirana"
+    },
+    "coordinates": [
+      19.818055555555556,
+      41.32833333333333
+    ],
+    "photo": "/capitals/tirana.jpg",
+    "photoAlt": {
+      "en": "Tirana from the south.",
+      "de": "Tirana von Süden."
+    },
+    "photoCaption": {
+      "en": "Tirana from the south",
+      "de": "Tirana von Süden"
+    },
+    "photographer": "Albinfo",
+    "attribution": "Tirana from South — Albinfo / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Tirana_from_South.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 389323,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "Tirana lies west of Mount Dajti.",
+        "Capital of Albania."
+      ],
+      "de": [
+        "Tirana liegt westlich des Dajti.",
+        "Hauptstadt Albaniens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q19689#P625"
+  },
+  {
+    "countryId": "me",
+    "name": {
+      "en": "Podgorica",
+      "de": "Podgorica"
+    },
+    "coordinates": [
+      19.262777777777778,
+      42.44138888888889
+    ],
+    "photo": "/capitals/podgorica.jpg",
+    "photoAlt": {
+      "en": "Panorama of Podgorica.",
+      "de": "Panorama von Podgorica."
+    },
+    "photoCaption": {
+      "en": "Panorama of Podgorica",
+      "de": "Panorama von Podgorica"
+    },
+    "photographer": "Savo Prelevic",
+    "attribution": "P064720-426794 - Panoramic view of Podgorica — Savo Prelevic / Wikimedia Commons — CC BY 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:P064720-426794_-_Panoramic_view_of_Podgorica.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "population": {
+      "value": 150977,
+      "year": 2011
+    },
+    "facts": {
+      "en": [
+        "The Morača flows through Podgorica.",
+        "Capital of Montenegro."
+      ],
+      "de": [
+        "Die Morača fließt durch Podgorica.",
+        "Hauptstadt Montenegros."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q23564#P625"
+  },
+  {
+    "countryId": "md",
+    "name": {
+      "en": "Chișinău",
+      "de": "Kischinau"
+    },
+    "coordinates": [
+      28.835277777777776,
+      47.022777777777776
+    ],
+    "photo": "/capitals/chisinau.jpg",
+    "photoAlt": {
+      "en": "Triumphal arch in Chișinău.",
+      "de": "Triumphbogen in Kischinau."
+    },
+    "photoCaption": {
+      "en": "Triumphal arch in Chișinău",
+      "de": "Triumphbogen in Kischinau"
+    },
+    "photographer": "Photobank MD",
+    "attribution": "Arch of Triumph, Chisinau, Republic of Moldova (51160304626 cropped) — Photobank MD / Wikimedia Commons — CC0 1.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Arch_of_Triumph,_Chisinau,_Republic_of_Moldova_(51160304626_cropped).jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "population": {
+      "value": 567038,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "Chișinău lies on the Bîc River.",
+        "Capital of Moldova."
+      ],
+      "de": [
+        "Kischinau liegt am Fluss Bîc.",
+        "Hauptstadt Moldaus."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q21197#P625"
+  },
+  {
+    "countryId": "by",
+    "name": {
+      "en": "Minsk",
+      "de": "Minsk"
+    },
+    "coordinates": [
+      27.561837,
+      53.902246
+    ],
+    "photo": "/capitals/minsk.jpg",
+    "photoAlt": {
+      "en": "Independence Square in Minsk.",
+      "de": "Unabhängigkeitsplatz in Minsk."
+    },
+    "photoCaption": {
+      "en": "Independence Square in Minsk",
+      "de": "Unabhängigkeitsplatz in Minsk"
+    },
+    "photographer": "Zedlik",
+    "attribution": "Мінск. Сквер па плошчы Незалежнасці — Zedlik / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A1%D0%BA%D0%B2%D0%B5%D1%80_%D0%BF%D0%B0_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D1%8B_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 1995091,
+      "year": 2026
+    },
+    "facts": {
+      "en": [
+        "Minsk lies on the Svislach River.",
+        "Capital of Belarus."
+      ],
+      "de": [
+        "Minsk liegt am Fluss Swislatsch.",
+        "Hauptstadt von Belarus."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q2280#P625"
+  },
+  {
+    "countryId": "af",
+    "name": {
+      "en": "Kabul",
+      "de": "Kabul"
+    },
+    "coordinates": [
+      69.165833333333,
+      34.532777777778
+    ],
+    "photo": "/capitals/kabul.jpg",
+    "photoAlt": {
+      "en": "View across Kabul.",
+      "de": "Blick über Kabul."
+    },
+    "photoCaption": {
+      "en": "View across Kabul",
+      "de": "Blick über Kabul"
+    },
+    "photographer": "Sven Dirks, Wien",
+    "attribution": "Kabul TV Hill view — Sven Dirks, Wien / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Kabul_TV_Hill_view.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 5333284,
+      "year": 2025
+    },
+    "facts": {
+      "en": [
+        "Kabul lies in the Hindu Kush region.",
+        "Capital of Afghanistan."
+      ],
+      "de": [
+        "Kabul liegt in der Region des Hindukusch.",
+        "Hauptstadt Afghanistans."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q5838#P625"
+  },
+  {
+    "countryId": "pk",
+    "name": {
+      "en": "Islamabad",
+      "de": "Islamabad"
+    },
+    "coordinates": [
+      73.036944444444,
+      33.698888888889
+    ],
+    "photo": "/capitals/islamabad.jpg",
+    "photoAlt": {
+      "en": "Faisal Mosque in Islamabad.",
+      "de": "Faisal-Moschee in Islamabad."
+    },
+    "photoCaption": {
+      "en": "Faisal Mosque in Islamabad",
+      "de": "Faisal-Moschee in Islamabad"
+    },
+    "photographer": "Tahsin Shah",
+    "attribution": "King Faisal Mosque — Tahsin Shah / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:King_Faisal_Mosque.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 1014825,
+      "year": 2017
+    },
+    "facts": {
+      "en": [
+        "Islamabad lies near the Margalla Hills.",
+        "Capital of Pakistan."
+      ],
+      "de": [
+        "Islamabad liegt nahe den Margalla-Hügeln.",
+        "Hauptstadt Pakistans."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1362#P625"
+  },
+  {
+    "countryId": "in",
+    "name": {
+      "en": "New Delhi",
+      "de": "Neu-Delhi"
+    },
+    "coordinates": [
+      77.2088888888889,
+      28.613888888888887
+    ],
+    "photo": "/capitals/new-delhi.jpg",
+    "photoAlt": {
+      "en": "India Gate in New Delhi.",
+      "de": "India Gate in Neu-Delhi."
+    },
+    "photoCaption": {
+      "en": "India Gate in New Delhi",
+      "de": "India Gate in Neu-Delhi"
+    },
+    "photographer": "Navonildutta4",
+    "attribution": "India Gate Legendary Saga Of Supreme Sacrifice — Navonildutta4 / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:India_Gate_Legendary_Saga_Of_Supreme_Sacrifice.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 249998,
+      "year": 2011
+    },
+    "facts": {
+      "en": [
+        "New Delhi is part of the National Capital Territory of Delhi.",
+        "Capital of India."
+      ],
+      "de": [
+        "Neu-Delhi ist Teil des Nationalen Hauptstadtterritoriums Delhi.",
+        "Hauptstadt Indiens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q987#P625"
+  },
+  {
+    "countryId": "np",
+    "name": {
+      "en": "Kathmandu",
+      "de": "Kathmandu"
+    },
+    "coordinates": [
+      85.32,
+      27.71
+    ],
+    "photo": "/capitals/kathmandu.jpg",
+    "photoAlt": {
+      "en": "Kathmandu from above.",
+      "de": "Kathmandu von oben."
+    },
+    "photoCaption": {
+      "en": "Kathmandu from above",
+      "de": "Kathmandu von oben"
+    },
+    "photographer": "Royonx",
+    "attribution": "Kathmandu Avion 01 — Royonx / Wikimedia Commons — CC0 1.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Kathmandu_Avion_01.JPG",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "population": {
+      "value": 845767,
+      "year": 2021
+    },
+    "facts": {
+      "en": [
+        "Kathmandu lies in the Kathmandu Valley.",
+        "Capital of Nepal."
+      ],
+      "de": [
+        "Kathmandu liegt im Kathmandutal.",
+        "Hauptstadt Nepals."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3037#P625"
+  },
+  {
+    "countryId": "bt",
+    "name": {
+      "en": "Thimphu",
+      "de": "Thimphu"
+    },
+    "coordinates": [
+      89.63367,
+      27.47135
+    ],
+    "photo": "/capitals/thimphu.jpg",
+    "photoAlt": {
+      "en": "Thimphu from the south.",
+      "de": "Thimphu von Süden."
+    },
+    "photoCaption": {
+      "en": "Thimphu from the south",
+      "de": "Thimphu von Süden"
+    },
+    "photographer": "Christopher Fynn",
+    "attribution": "Thimphu from the south 080907 — Christopher Fynn / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Thimphu_from_the_south_080907.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 114551,
+      "year": 2017
+    },
+    "facts": {
+      "en": [
+        "Thimphu lies in a Himalayan valley.",
+        "Capital of Bhutan."
+      ],
+      "de": [
+        "Thimphu liegt in einem Tal des Himalaya.",
+        "Hauptstadt Bhutans."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q9270#P625"
+  },
+  {
+    "countryId": "bd",
+    "name": {
+      "en": "Dhaka",
+      "de": "Dhaka"
+    },
+    "coordinates": [
+      90.39444444444445,
+      23.72888888888889
+    ],
+    "photo": "/capitals/dhaka.jpg",
+    "photoAlt": {
+      "en": "Dhaka from above.",
+      "de": "Dhaka von oben."
+    },
+    "photoCaption": {
+      "en": "Dhaka from above",
+      "de": "Dhaka von oben"
+    },
+    "photographer": "Sifat777",
+    "attribution": "Drone view from Kamal Atatürk Avenue — Sifat777 / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 16800000,
+      "year": 2017
+    },
+    "facts": {
+      "en": [
+        "Dhaka lies on the Buriganga River.",
+        "Capital of Bangladesh."
+      ],
+      "de": [
+        "Dhaka liegt am Fluss Buriganga.",
+        "Hauptstadt Bangladeschs."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1354#P625"
+  },
+  {
+    "countryId": "cn",
+    "name": {
+      "en": "Beijing",
+      "de": "Peking"
+    },
+    "coordinates": [
+      116.407526,
+      39.90403
+    ],
+    "photo": "/capitals/beijing.jpg",
+    "photoAlt": {
+      "en": "Beijing skyline.",
+      "de": "Pekings Skyline."
+    },
+    "photoCaption": {
+      "en": "Beijing skyline",
+      "de": "Pekings Skyline"
+    },
+    "photographer": "N509FZ",
+    "attribution": "Skyline of Beijing CBD with B-5906 approaching (20211016171955) — N509FZ / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 21893095,
+      "year": 2020
+    },
+    "facts": {
+      "en": [
+        "Beijing lies near the northern edge of the North China Plain.",
+        "Capital of China."
+      ],
+      "de": [
+        "Peking liegt nahe dem Nordrand der Nordchinesischen Ebene.",
+        "Hauptstadt Chinas."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q956#P625"
+  },
+  {
+    "countryId": "mn",
+    "name": {
+      "en": "Ulaanbaatar",
+      "de": "Ulaanbaatar"
+    },
+    "coordinates": [
+      106.905515,
+      47.921357
+    ],
+    "photo": "/capitals/ulaanbaatar.jpg",
+    "photoAlt": {
+      "en": "Central Ulaanbaatar.",
+      "de": "Zentrum von Ulaanbaatar."
+    },
+    "photoCaption": {
+      "en": "Central Ulaanbaatar",
+      "de": "Zentrum von Ulaanbaatar"
+    },
+    "photographer": "Zazaa Mongolia",
+    "attribution": "UB downtown — Zazaa Mongolia / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:UB_downtown.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 1396288,
+      "year": 2015
+    },
+    "facts": {
+      "en": [
+        "Ulaanbaatar lies on the Tuul River.",
+        "Capital of Mongolia."
+      ],
+      "de": [
+        "Ulaanbaatar liegt am Fluss Tuul.",
+        "Hauptstadt der Mongolei."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q23430#P625"
+  },
+  {
+    "countryId": "kr",
+    "name": {
+      "en": "Seoul",
+      "de": "Seoul"
+    },
+    "coordinates": [
+      126.99,
+      37.56
+    ],
+    "photo": "/capitals/seoul.jpg",
+    "photoAlt": {
+      "en": "Deoksugung Palace in Seoul.",
+      "de": "Deoksugung-Palast in Seoul."
+    },
+    "photoCaption": {
+      "en": "Deoksugung Palace in Seoul",
+      "de": "Deoksugung-Palast in Seoul"
+    },
+    "photographer": "라성민",
+    "attribution": "덕수궁의 가을 — 라성민 / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%88%98%EA%B6%81%EC%9D%98_%EA%B0%80%EC%9D%84.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 9668465,
+      "year": 2020
+    },
+    "facts": {
+      "en": [
+        "The Han River flows through Seoul.",
+        "Capital of South Korea."
+      ],
+      "de": [
+        "Der Han fließt durch Seoul.",
+        "Hauptstadt Südkoreas."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q8684#P625"
+  },
+  {
+    "countryId": "vn",
+    "name": {
+      "en": "Hanoi",
+      "de": "Hanoi"
+    },
+    "coordinates": [
+      105.84117,
+      21.0245
+    ],
+    "photo": "/capitals/hanoi.jpg",
+    "photoAlt": {
+      "en": "Hanoi skyline.",
+      "de": "Hanois Skyline."
+    },
+    "photoCaption": {
+      "en": "Hanoi skyline",
+      "de": "Hanois Skyline"
+    },
+    "photographer": "NKSTTSSHNVN",
+    "attribution": "Hanoi Skyline - NKS — NKSTTSSHNVN / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_-_NKS.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 8717600,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "Hanoi lies on the Red River.",
+        "Capital of Vietnam."
+      ],
+      "de": [
+        "Hanoi liegt am Roten Fluss.",
+        "Hauptstadt Vietnams."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1858#P625"
+  },
+  {
+    "countryId": "la",
+    "name": {
+      "en": "Vientiane",
+      "de": "Vientiane"
+    },
+    "coordinates": [
+      102.63,
+      17.98
+    ],
+    "photo": "/capitals/vientiane.jpg",
+    "photoAlt": {
+      "en": "Vientiane.",
+      "de": "Vientiane."
+    },
+    "photoCaption": {
+      "en": "Vientiane",
+      "de": "Vientiane"
+    },
+    "photographer": "Jakub Hałun",
+    "attribution": "20171118 Vientiane 3220 DxO — Jakub Hałun / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:20171118_Vientiane_3220_DxO.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 948487,
+      "year": 2020
+    },
+    "facts": {
+      "en": [
+        "Vientiane lies beside the Mekong.",
+        "Capital of Laos."
+      ],
+      "de": [
+        "Vientiane liegt am Mekong.",
+        "Hauptstadt von Laos."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q9326#P625"
+  },
+  {
+    "countryId": "kh",
+    "name": {
+      "en": "Phnom Penh",
+      "de": "Phnom Penh"
+    },
+    "coordinates": [
+      104.92102777778,
+      11.569583333333
+    ],
+    "photo": "/capitals/phnom-penh.jpg",
+    "photoAlt": {
+      "en": "Phnom Penh from above.",
+      "de": "Phnom Penh von oben."
+    },
+    "photoCaption": {
+      "en": "Phnom Penh from above",
+      "de": "Phnom Penh von oben"
+    },
+    "photographer": "KY Geologist",
+    "attribution": "Phnom Penh aerial — KY Geologist / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Phnom_Penh_aerial.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 2129371,
+      "year": 2019
+    },
+    "facts": {
+      "en": [
+        "Phnom Penh lies where the Tonlé Sap meets the Mekong.",
+        "Capital of Cambodia."
+      ],
+      "de": [
+        "Phnom Penh liegt an der Mündung des Tonle Sap in den Mekong.",
+        "Hauptstadt Kambodschas."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1850#P625"
+  },
+  {
+    "countryId": "th",
+    "name": {
+      "en": "Bangkok",
+      "de": "Bangkok"
+    },
+    "coordinates": [
+      100.51666666667,
+      13.75
+    ],
+    "photo": "/capitals/bangkok.jpg",
+    "photoAlt": {
+      "en": "Wat Phra Kaew in Bangkok.",
+      "de": "Wat Phra Kaeo in Bangkok."
+    },
+    "photoCaption": {
+      "en": "Wat Phra Kaew in Bangkok",
+      "de": "Wat Phra Kaeo in Bangkok"
+    },
+    "photographer": "Preecha.MJ",
+    "attribution": "Temple of the Emerald of buddha or Wat Phra Kaew (cropped) — Preecha.MJ / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_of_the_Emerald_of_buddha_or_Wat_Phra_Kaew_(cropped).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 5676648,
+      "year": 2018
+    },
+    "facts": {
+      "en": [
+        "The Chao Phraya flows through Bangkok.",
+        "Capital of Thailand."
+      ],
+      "de": [
+        "Der Chao Phraya fließt durch Bangkok.",
+        "Hauptstadt Thailands."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1861#P625"
+  },
+  {
+    "countryId": "mm",
+    "name": {
+      "en": "Naypyidaw",
+      "de": "Naypyidaw"
+    },
+    "coordinates": [
+      96.115,
+      19.7475
+    ],
+    "photo": "/capitals/naypyidaw.jpg",
+    "photoAlt": {
+      "en": "Water Fountain Garden in Naypyidaw.",
+      "de": "Water Fountain Garden in Naypyidaw."
+    },
+    "photoCaption": {
+      "en": "Water Fountain Garden in Naypyidaw",
+      "de": "Water Fountain Garden in Naypyidaw"
+    },
+    "photographer": "Hybernator",
+    "attribution": "Naypyidaw -- Water Fountain Garden — Hybernator / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Naypyidaw_--_Water_Fountain_Garden.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 1160242,
+      "year": 2014
+    },
+    "facts": {
+      "en": [
+        "Naypyidaw is in central Myanmar.",
+        "Capital of Myanmar."
+      ],
+      "de": [
+        "Naypyidaw liegt im Zentrum Myanmars.",
+        "Hauptstadt Myanmars."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q37400#P625"
+  },
+  {
+    "countryId": "ir",
+    "name": {
+      "en": "Tehran",
+      "de": "Teheran"
+    },
+    "coordinates": [
+      51.389722222222225,
+      35.68888888888889
+    ],
+    "photo": "/capitals/tehran.jpg",
+    "photoAlt": {
+      "en": "Northern Tehran.",
+      "de": "Nordteheran."
+    },
+    "photoCaption": {
+      "en": "Northern Tehran",
+      "de": "Nordteheran"
+    },
+    "photographer": "Amir Pashaei",
+    "attribution": "North of tehran — Amir Pashaei / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:North_of_tehran.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 8693706,
+      "year": 2016
+    },
+    "facts": {
+      "en": [
+        "Tehran lies at the foot of the Alborz Mountains.",
+        "Capital of Iran."
+      ],
+      "de": [
+        "Teheran liegt am Fuß des Elbursgebirges.",
+        "Hauptstadt des Iran."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3616#P625"
+  },
+  {
+    "countryId": "iq",
+    "name": {
+      "en": "Baghdad",
+      "de": "Bagdad"
+    },
+    "coordinates": [
+      44.36611111111111,
+      33.31527777777778
+    ],
+    "photo": "/capitals/baghdad.jpg",
+    "photoAlt": {
+      "en": "View of Baghdad.",
+      "de": "Blick auf Bagdad."
+    },
+    "photoCaption": {
+      "en": "View of Baghdad",
+      "de": "Blick auf Bagdad"
+    },
+    "photographer": "MohammadHuzam",
+    "attribution": "View on Baghdad 2017 — MohammadHuzam / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:View_on_Baghdad_2017.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 8126755,
+      "year": 2018
+    },
+    "facts": {
+      "en": [
+        "The Tigris flows through Baghdad.",
+        "Capital of Iraq."
+      ],
+      "de": [
+        "Der Tigris fließt durch Bagdad.",
+        "Hauptstadt des Irak."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1530#P625"
+  },
+  {
+    "countryId": "jo",
+    "name": {
+      "en": "Amman",
+      "de": "Amman"
+    },
+    "coordinates": [
+      35.933333333333,
+      31.95
+    ],
+    "photo": "/capitals/amman.jpg",
+    "photoAlt": {
+      "en": "View of Amman.",
+      "de": "Blick auf Amman."
+    },
+    "photoCaption": {
+      "en": "View of Amman",
+      "de": "Blick auf Amman"
+    },
+    "photographer": "David Bjorgen",
+    "attribution": "Amman — David Bjorgen / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Amman.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "population": {
+      "value": 4007526,
+      "year": 2015
+    },
+    "facts": {
+      "en": [
+        "Amman is built across several hills.",
+        "Capital of Jordan."
+      ],
+      "de": [
+        "Amman erstreckt sich über mehrere Hügel.",
+        "Hauptstadt Jordaniens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3805#P625"
+  },
+  {
+    "countryId": "tr",
+    "name": {
+      "en": "Ankara",
+      "de": "Ankara"
+    },
+    "coordinates": [
+      32.83869,
+      39.93576
+    ],
+    "photo": "/capitals/ankara.jpg",
+    "photoAlt": {
+      "en": "View of Ankara.",
+      "de": "Blick auf Ankara."
+    },
+    "photoCaption": {
+      "en": "View of Ankara",
+      "de": "Blick auf Ankara"
+    },
+    "photographer": "Jorge Franganillo",
+    "attribution": "Ankara (16290014657) — Jorge Franganillo / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Ankara_(16290014657).jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 5803482,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "Ankara lies on the Anatolian plateau.",
+        "Capital of Turkey."
+      ],
+      "de": [
+        "Ankara liegt auf dem anatolischen Hochland.",
+        "Hauptstadt der Türkei."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3640#P625"
+  },
+  {
+    "countryId": "sa",
+    "name": {
+      "en": "Riyadh",
+      "de": "Riad"
+    },
+    "coordinates": [
+      46.715,
+      24.638333333333332
+    ],
+    "photo": "/capitals/riyadh.jpg",
+    "photoAlt": {
+      "en": "Riyadh skyline.",
+      "de": "Riads Skyline."
+    },
+    "photoCaption": {
+      "en": "Riyadh skyline",
+      "de": "Riads Skyline"
+    },
+    "photographer": "B.alotaby",
+    "attribution": "Riyadh Skyline — B.alotaby / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 7009100,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "Riyadh lies on the Najd plateau.",
+        "Capital of Saudi Arabia."
+      ],
+      "de": [
+        "Riad liegt auf dem Nadschd-Hochland.",
+        "Hauptstadt Saudi-Arabiens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3692#P625"
+  },
+  {
+    "countryId": "om",
+    "name": {
+      "en": "Muscat",
+      "de": "Maskat"
+    },
+    "coordinates": [
+      58.592222222222,
+      23.613888888889
+    ],
+    "photo": "/capitals/muscat.jpg",
+    "photoAlt": {
+      "en": "Old Muscat.",
+      "de": "Alt-Maskat."
+    },
+    "photoCaption": {
+      "en": "Old Muscat",
+      "de": "Alt-Maskat"
+    },
+    "photographer": "Leon petrosyan",
+    "attribution": "Old city of Maskat — Leon petrosyan / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_city_of_Maskat.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 1421409,
+      "year": 2019
+    },
+    "facts": {
+      "en": [
+        "Muscat lies on the Gulf of Oman.",
+        "Capital of Oman."
+      ],
+      "de": [
+        "Maskat liegt am Golf von Oman.",
+        "Hauptstadt Omans."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3826#P625"
+  },
+  {
+    "countryId": "qa",
+    "name": {
+      "en": "Doha",
+      "de": "Doha"
+    },
+    "coordinates": [
+      51.529444444444444,
+      25.28611111111111
+    ],
+    "photo": "/capitals/doha.jpg",
+    "photoAlt": {
+      "en": "Doha skyline.",
+      "de": "Dohas Skyline."
+    },
+    "photoCaption": {
+      "en": "Doha skyline",
+      "de": "Dohas Skyline"
+    },
+    "photographer": "Francisco Anzola",
+    "attribution": "Doha skyline in the morning (12544910974) — Francisco Anzola / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Doha_skyline_in_the_morning_(12544910974).jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 1186023,
+      "year": 2020
+    },
+    "facts": {
+      "en": [
+        "Doha lies on the Persian Gulf.",
+        "Capital of Qatar."
+      ],
+      "de": [
+        "Doha liegt am Persischen Golf.",
+        "Hauptstadt Katars."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3861#P625"
+  },
+  {
+    "countryId": "ae",
+    "name": {
+      "en": "Abu Dhabi",
+      "de": "Abu Dhabi"
+    },
+    "coordinates": [
+      54.39694444444444,
+      24.45111111111111
+    ],
+    "photo": "/capitals/abu-dhabi.jpg",
+    "photoAlt": {
+      "en": "View of Abu Dhabi.",
+      "de": "Blick auf Abu Dhabi."
+    },
+    "photoCaption": {
+      "en": "View of Abu Dhabi",
+      "de": "Blick auf Abu Dhabi"
+    },
+    "photographer": "Валерий Дед",
+    "attribution": "Абу-Даби (Abu Dhabi) - panoramio (1) — Валерий Дед / Wikimedia Commons — CC BY 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B1%D1%83-%D0%94%D0%B0%D0%B1%D0%B8_(Abu_Dhabi)_-_panoramio_(1).jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "population": {
+      "value": 1570000,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "Abu Dhabi lies on the Persian Gulf.",
+        "Capital of the United Arab Emirates."
+      ],
+      "de": [
+        "Abu Dhabi liegt am Persischen Golf.",
+        "Hauptstadt der Vereinigten Arabischen Emirate."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1519#P625"
+  },
+  {
+    "countryId": "az",
+    "name": {
+      "en": "Baku",
+      "de": "Baku"
+    },
+    "coordinates": [
+      49.835183333333,
+      40.366655555556
+    ],
+    "photo": "/capitals/baku.jpg",
+    "photoAlt": {
+      "en": "View of Baku.",
+      "de": "Blick auf Baku."
+    },
+    "photoCaption": {
+      "en": "View of Baku",
+      "de": "Blick auf Baku"
+    },
+    "photographer": "Ludvig14",
+    "attribution": "Baku 004 1953c — Ludvig14 / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Baku_004_1953c.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 2300500,
+      "year": 2021
+    },
+    "facts": {
+      "en": [
+        "Baku lies on the Caspian Sea.",
+        "Capital of Azerbaijan."
+      ],
+      "de": [
+        "Baku liegt am Kaspischen Meer.",
+        "Hauptstadt Aserbaidschans."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q9248#P625"
+  },
+  {
+    "countryId": "uz",
+    "name": {
+      "en": "Tashkent",
+      "de": "Taschkent"
+    },
+    "coordinates": [
+      69.27972222222222,
+      41.31111111111111
+    ],
+    "photo": "/capitals/tashkent.jpg",
+    "photoAlt": {
+      "en": "Tashkent skyline.",
+      "de": "Taschkents Skyline."
+    },
+    "photoCaption": {
+      "en": "Tashkent skyline",
+      "de": "Taschkents Skyline"
+    },
+    "photographer": "Guidecity",
+    "attribution": "Tashkent skyline 2019 — Guidecity / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Tashkent_skyline_2019.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 2956384,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "Tashkent lies near the Chirchiq River.",
+        "Capital of Uzbekistan."
+      ],
+      "de": [
+        "Taschkent liegt nahe dem Fluss Tschirtschik.",
+        "Hauptstadt Usbekistans."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q269#P625"
+  },
+  {
+    "countryId": "ru",
+    "name": {
+      "en": "Moscow",
+      "de": "Moskau"
+    },
+    "coordinates": [
+      37.6175,
+      55.75055555555556
+    ],
+    "photo": "/capitals/moscow.jpg",
+    "photoAlt": {
+      "en": "Moscow business district.",
+      "de": "Moskauer Geschäftsviertel."
+    },
+    "photoCaption": {
+      "en": "Moscow business district",
+      "de": "Moskauer Geschäftsviertel"
+    },
+    "photographer": "Pasquale Paolo Cardo",
+    "attribution": "Moscow Business Center Jun2017 — Pasquale Paolo Cardo / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_Business_Center_Jun2017.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 13274285,
+      "year": 2025
+    },
+    "facts": {
+      "en": [
+        "Moscow lies on the Moskva River.",
+        "Capital of Russia."
+      ],
+      "de": [
+        "Moskau liegt an der Moskwa.",
+        "Hauptstadt Russlands."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q649#P625"
+  },
+  {
+    "countryId": "ca",
+    "name": {
+      "en": "Ottawa",
+      "de": "Ottawa"
+    },
+    "coordinates": [
+      -75.695,
+      45.424722222222
+    ],
+    "photo": "/capitals/ottawa.jpg",
+    "photoAlt": {
+      "en": "Ottawa skyline.",
+      "de": "Ottawas Skyline."
+    },
+    "photoCaption": {
+      "en": "Ottawa skyline",
+      "de": "Ottawas Skyline"
+    },
+    "photographer": "Scoutguy5427",
+    "attribution": "Ottawa Skyline June 2019 — Scoutguy5427 / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Ottawa_Skyline_June_2019.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 1017449,
+      "year": 2021
+    },
+    "facts": {
+      "en": [
+        "Ottawa lies on the Ottawa River.",
+        "Capital of Canada."
+      ],
+      "de": [
+        "Ottawa liegt am Ottawa River.",
+        "Hauptstadt Kanadas."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1930#P625"
+  },
+  {
+    "countryId": "us",
+    "name": {
+      "en": "Washington, D.C.",
+      "de": "Washington, D.C."
+    },
+    "coordinates": [
+      -77.036666666667,
+      38.895
+    ],
+    "photo": "/capitals/washington-dc.jpg",
+    "photoAlt": {
+      "en": "View across Washington.",
+      "de": "Blick über Washington."
+    },
+    "photoCaption": {
+      "en": "View across Washington",
+      "de": "Blick über Washington"
+    },
+    "photographer": "User:Tom",
+    "attribution": "View of United States Capitol from St. Elizabeths Hospital, August 2006 — User:Tom / Wikimedia Commons — CC BY 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_United_States_Capitol_from_St._Elizabeths_Hospital,_August_2006.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "population": {
+      "value": 689545,
+      "year": 2020
+    },
+    "facts": {
+      "en": [
+        "Washington lies on the Potomac River.",
+        "Capital of the United States."
+      ],
+      "de": [
+        "Washington liegt am Potomac River.",
+        "Hauptstadt der Vereinigten Staaten."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q61#P625"
+  },
+  {
+    "countryId": "br",
+    "name": {
+      "en": "Brasília",
+      "de": "Brasília"
+    },
+    "coordinates": [
+      -47.882777777778,
+      -15.793888888889
+    ],
+    "photo": "/capitals/brasilia.jpg",
+    "photoAlt": {
+      "en": "Monumental Axis in Brasília.",
+      "de": "Eixo Monumental in Brasília."
+    },
+    "photoCaption": {
+      "en": "Monumental Axis in Brasília",
+      "de": "Eixo Monumental in Brasília"
+    },
+    "photographer": "Arturdiasr",
+    "attribution": "Planalto Central (cropped) — Arturdiasr / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Planalto_Central_(cropped).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 2996899,
+      "year": 2025
+    },
+    "facts": {
+      "en": [
+        "Brasília was inaugurated as Brazil's capital in 1960.",
+        "Capital of Brazil."
+      ],
+      "de": [
+        "Brasília wurde 1960 als Hauptstadt Brasiliens eingeweiht.",
+        "Hauptstadt Brasiliens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q2844#P625"
+  },
+  {
+    "countryId": "au",
+    "name": {
+      "en": "Canberra",
+      "de": "Canberra"
+    },
+    "coordinates": [
+      149.12694444444,
+      -35.293055555556
+    ],
+    "photo": "/capitals/canberra.jpg",
+    "photoAlt": {
+      "en": "Canberra from Mount Ainslie.",
+      "de": "Canberra vom Mount Ainslie."
+    },
+    "photoCaption": {
+      "en": "Canberra from Mount Ainslie",
+      "de": "Canberra vom Mount Ainslie"
+    },
+    "photographer": "Tim J Keegan",
+    "attribution": "Canberra from Mt Ainslie (5642431515) — Tim J Keegan / Wikimedia Commons — CC BY-SA 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Canberra_from_Mt_Ainslie_(5642431515).jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "population": {
+      "value": 381488,
+      "year": 2014
+    },
+    "facts": {
+      "en": [
+        "Canberra lies within the Australian Capital Territory.",
+        "Capital of Australia."
+      ],
+      "de": [
+        "Canberra liegt im australischen Hauptstadtterritorium.",
+        "Hauptstadt Australiens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3114#P625"
+  },
+  {
+    "countryId": "ar",
+    "name": {
+      "en": "Buenos Aires",
+      "de": "Buenos Aires"
+    },
+    "coordinates": [
+      -58.381944444444,
+      -34.599722222222
+    ],
+    "photo": "/capitals/buenos-aires.jpg",
+    "photoAlt": {
+      "en": "Congress Square in Buenos Aires.",
+      "de": "Kongressplatz in Buenos Aires."
+    },
+    "photoCaption": {
+      "en": "Congress Square in Buenos Aires",
+      "de": "Kongressplatz in Buenos Aires"
+    },
+    "photographer": "ProtoplasmaKid",
+    "attribution": "Vista aérea de la Plaza del Congreso 10 — ProtoplasmaKid / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_la_Plaza_del_Congreso_10.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 3121707,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "Buenos Aires lies beside the Río de la Plata.",
+        "Capital of Argentina."
+      ],
+      "de": [
+        "Buenos Aires liegt am Río de la Plata.",
+        "Hauptstadt Argentiniens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1486#P625"
+  },
+  {
+    "countryId": "kz",
+    "name": {
+      "en": "Astana",
+      "de": "Astana"
+    },
+    "coordinates": [
+      71.433333333333,
+      51.133333333333
+    ],
+    "photo": "/capitals/astana.jpg",
+    "photoAlt": {
+      "en": "Astana skyline.",
+      "de": "Astanas Skyline."
+    },
+    "photoCaption": {
+      "en": "Astana skyline",
+      "de": "Astanas Skyline"
+    },
+    "photographer": "Денис Гришкин / Mos.ru",
+    "attribution": "Trip to Astana (2015-10-24) 01 — Денис Гришкин / Mos.ru / Wikimedia Commons — CC BY 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Trip_to_Astana_(2015-10-24)_01.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "population": {
+      "value": 1078362,
+      "year": 2019
+    },
+    "facts": {
+      "en": [
+        "The Ishim River flows through Astana.",
+        "Capital of Kazakhstan."
+      ],
+      "de": [
+        "Der Ischim fließt durch Astana.",
+        "Hauptstadt Kasachstans."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1520#P625"
+  },
+  {
+    "countryId": "cd",
+    "name": {
+      "en": "Kinshasa",
+      "de": "Kinshasa"
+    },
+    "coordinates": [
+      15.311944444444444,
+      -4.321944444444444
+    ],
+    "photo": "/capitals/kinshasa.jpg",
+    "photoAlt": {
+      "en": "View of Kinshasa.",
+      "de": "Blick auf Kinshasa."
+    },
+    "photoCaption": {
+      "en": "View of Kinshasa",
+      "de": "Blick auf Kinshasa"
+    },
+    "photographer": "Garcia-Pavilion",
+    "attribution": "Vue Kinshasa — Garcia-Pavilion / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Vue_Kinshasa.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 14565700,
+      "year": 2020
+    },
+    "facts": {
+      "en": [
+        "Kinshasa lies on the Congo River.",
+        "Capital of the Democratic Republic of the Congo."
+      ],
+      "de": [
+        "Kinshasa liegt am Kongo.",
+        "Hauptstadt der Demokratischen Republik Kongo."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3838#P625"
+  },
+  {
+    "countryId": "mx",
+    "name": {
+      "en": "Mexico City",
+      "de": "Mexiko-Stadt"
+    },
+    "coordinates": [
+      -99.13589,
+      19.353773
+    ],
+    "photo": "/capitals/mexico-city.jpg",
+    "photoAlt": {
+      "en": "Aerial view of Mexico City.",
+      "de": "Mexiko-Stadt aus der Luft."
+    },
+    "photoCaption": {
+      "en": "Aerial view of Mexico City",
+      "de": "Mexiko-Stadt aus der Luft"
+    },
+    "photographer": "Gobierno CDMX",
+    "attribution": "Sobrevuelos CDMX HJ2A5091 (40386338731) — Gobierno CDMX / Wikimedia Commons — CC0 1.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A5091_(40386338731).jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "population": {
+      "value": 9209944,
+      "year": 2020
+    },
+    "facts": {
+      "en": [
+        "Mexico City lies in the Valley of Mexico.",
+        "Capital of Mexico."
+      ],
+      "de": [
+        "Mexiko-Stadt liegt im Tal von Mexiko.",
+        "Hauptstadt Mexikos."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1489#P625"
+  },
+  {
+    "countryId": "sd",
+    "name": {
+      "en": "Khartoum",
+      "de": "Chartum"
+    },
+    "coordinates": [
+      32.52654,
+      15.60308
+    ],
+    "photo": "/capitals/khartoum.jpg",
+    "photoAlt": {
+      "en": "El Mek Nimir Bridge in Khartoum.",
+      "de": "El-Mek-Nimir-Brücke in Khartum."
+    },
+    "photoCaption": {
+      "en": "El Mek Nimir Bridge in Khartoum",
+      "de": "El-Mek-Nimir-Brücke in Khartum"
+    },
+    "photographer": "Arwa51o",
+    "attribution": "Elmek Nimir Bridge — Arwa51o / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Elmek_Nimir_Bridge.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 5345000,
+      "year": 2018
+    },
+    "facts": {
+      "en": [
+        "The Blue and White Nile meet at Khartoum.",
+        "Capital of Sudan."
+      ],
+      "de": [
+        "In Khartum treffen der Blaue und der Weiße Nil zusammen.",
+        "Hauptstadt des Sudan."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1963#P625"
+  },
+  {
+    "countryId": "ly",
+    "name": {
+      "en": "Tripoli",
+      "de": "Tripolis"
+    },
+    "coordinates": [
+      13.1875,
+      32.8875
+    ],
+    "photo": "/capitals/tripoli.jpg",
+    "photoAlt": {
+      "en": "Arch of Marcus Aurelius in Tripoli.",
+      "de": "Mark-Aurel-Bogen in Tripolis."
+    },
+    "photoCaption": {
+      "en": "Arch of Marcus Aurelius in Tripoli",
+      "de": "Mark-Aurel-Bogen in Tripolis"
+    },
+    "photographer": "Daniel and Kate Pett",
+    "attribution": "Marcus Aurelius Arch Tripoli Libya — Daniel and Kate Pett / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Arch_Tripoli_Libya.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 1293016,
+      "year": 2020
+    },
+    "facts": {
+      "en": [
+        "Tripoli lies on the Mediterranean coast.",
+        "Capital of Libya."
+      ],
+      "de": [
+        "Tripolis liegt an der Mittelmeerküste.",
+        "Hauptstadt Libyens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3579#P625"
+  },
+  {
+    "countryId": "pe",
+    "name": {
+      "en": "Lima",
+      "de": "Lima"
+    },
+    "coordinates": [
+      -77.0375,
+      -12.06
+    ],
+    "photo": "/capitals/lima.jpg",
+    "photoAlt": {
+      "en": "Plaza Mayor in Lima.",
+      "de": "Plaza Mayor in Lima."
+    },
+    "photoCaption": {
+      "en": "Plaza Mayor in Lima",
+      "de": "Plaza Mayor in Lima"
+    },
+    "photographer": "JulioKuLu",
+    "attribution": "Plaza Mayor de Lima-1 — JulioKuLu / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Lima-1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 9943800,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "Lima lies on the Pacific coast.",
+        "Capital of Peru."
+      ],
+      "de": [
+        "Lima liegt an der Pazifikküste.",
+        "Hauptstadt Perus."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q2868#P625"
+  },
+  {
+    "countryId": "co",
+    "name": {
+      "en": "Bogotá",
+      "de": "Bogotá"
+    },
+    "coordinates": [
+      -74.08175,
+      4.60971
+    ],
+    "photo": "/capitals/bogota.jpg",
+    "photoAlt": {
+      "en": "Central Bogotá.",
+      "de": "Zentrum von Bogotá."
+    },
+    "photoCaption": {
+      "en": "Central Bogotá",
+      "de": "Zentrum von Bogotá"
+    },
+    "photographer": "Felipe Restrepo Acosta",
+    "attribution": "Centro internacional — Felipe Restrepo Acosta / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Centro_internacional.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 8034649,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "Bogotá lies high in the Andes.",
+        "Capital of Colombia."
+      ],
+      "de": [
+        "Bogotá liegt hoch in den Anden.",
+        "Hauptstadt Kolumbiens."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q2841#P625"
+  },
+  {
+    "countryId": "tz",
+    "name": {
+      "en": "Dodoma",
+      "de": "Dodoma"
+    },
+    "coordinates": [
+      35.746,
+      -6.1835
+    ],
+    "photo": "/capitals/dodoma.jpg",
+    "photoAlt": {
+      "en": "Nyerere Square in Dodoma.",
+      "de": "Nyerere-Platz in Dodoma."
+    },
+    "photoCaption": {
+      "en": "Nyerere Square in Dodoma",
+      "de": "Nyerere-Platz in Dodoma"
+    },
+    "photographer": "Mangapwani",
+    "attribution": "Scene at Nyerere Square, Dodoma City — Mangapwani / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Scene_at_Nyerere_Square,_Dodoma_City.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 213636,
+      "year": 2020
+    },
+    "facts": {
+      "en": [
+        "Dodoma lies in central Tanzania.",
+        "Capital of Tanzania."
+      ],
+      "de": [
+        "Dodoma liegt im Zentrum Tansanias.",
+        "Hauptstadt Tansanias."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3866#P625"
+  },
+  {
+    "countryId": "ve",
+    "name": {
+      "en": "Caracas",
+      "de": "Caracas"
+    },
+    "coordinates": [
+      -66.91444444444444,
+      10.50611111111111
+    ],
+    "photo": "/capitals/caracas.jpg",
+    "photoAlt": {
+      "en": "Caracas from the mountains.",
+      "de": "Caracas von den Bergen aus."
+    },
+    "photoCaption": {
+      "en": "Caracas from the mountains",
+      "de": "Caracas von den Bergen aus"
+    },
+    "photographer": "Olga Berrios",
+    "attribution": "Caracas desde el ávila — Olga Berrios / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 2245744,
+      "year": 2017
+    },
+    "facts": {
+      "en": [
+        "Caracas lies in a valley near the Caribbean coast.",
+        "Capital of Venezuela."
+      ],
+      "de": [
+        "Caracas liegt in einem Tal nahe der Karibikküste.",
+        "Hauptstadt Venezuelas."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1533#P625"
+  },
+  {
+    "countryId": "na",
+    "name": {
+      "en": "Windhoek",
+      "de": "Windhoek"
+    },
+    "coordinates": [
+      17.083611111111,
+      -22.57
+    ],
+    "photo": "/capitals/windhoek.jpg",
+    "photoAlt": {
+      "en": "Windhoek skyline.",
+      "de": "Windhoeks Skyline."
+    },
+    "photoCaption": {
+      "en": "Windhoek skyline",
+      "de": "Windhoeks Skyline"
+    },
+    "photographer": "Damien du Toit",
+    "attribution": "Skyline of Windhoek — Damien du Toit / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Windhoek.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 486169,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "Windhoek lies in central Namibia.",
+        "Capital of Namibia."
+      ],
+      "de": [
+        "Windhoek liegt im Zentrum Namibias.",
+        "Hauptstadt Namibias."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3935#P625"
+  },
+  {
+    "countryId": "mz",
+    "name": {
+      "en": "Maputo",
+      "de": "Maputo"
+    },
+    "coordinates": [
+      32.57333333333333,
+      -25.968888888888888
+    ],
+    "photo": "/capitals/maputo.jpg",
+    "photoAlt": {
+      "en": "Maputo across the bay.",
+      "de": "Maputo von der Bucht aus."
+    },
+    "photoCaption": {
+      "en": "Maputo across the bay",
+      "de": "Maputo von der Bucht aus"
+    },
+    "photographer": "Andrew Moir",
+    "attribution": "Maputo — Andrew Moir / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Maputo.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 1133200,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "Maputo lies on Maputo Bay.",
+        "Capital of Mozambique."
+      ],
+      "de": [
+        "Maputo liegt an der Maputo-Bucht.",
+        "Hauptstadt Mosambiks."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3889#P625"
+  },
+  {
+    "countryId": "cl",
+    "name": {
+      "en": "Santiago",
+      "de": "Santiago de Chile"
+    },
+    "coordinates": [
+      -70.65,
+      -33.4375
+    ],
+    "photo": "/capitals/santiago.jpg",
+    "photoAlt": {
+      "en": "Santiago from San Cristóbal Hill.",
+      "de": "Santiago vom Cerro San Cristóbal."
+    },
+    "photoCaption": {
+      "en": "Santiago from San Cristóbal Hill",
+      "de": "Santiago vom Cerro San Cristóbal"
+    },
+    "photographer": "Omnespsx",
+    "attribution": "Santiago de Chile, Desde Cerro San Cristóbal (cropped) — Omnespsx / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Santiago_de_Chile,_Desde_Cerro_San_Crist%C3%B3bal_(cropped).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 6257516,
+      "year": 2017
+    },
+    "facts": {
+      "en": [
+        "Santiago lies in a valley near the Andes.",
+        "Capital of Chile."
+      ],
+      "de": [
+        "Santiago liegt in einem Tal nahe den Anden.",
+        "Hauptstadt Chiles."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q2887#P625"
+  },
+  {
+    "countryId": "cf",
+    "name": {
+      "en": "Bangui",
+      "de": "Bangui"
+    },
+    "coordinates": [
+      18.562833333333,
+      4.37325
+    ],
+    "photo": "/capitals/bangui.jpg",
+    "photoAlt": {
+      "en": "Central Bangui.",
+      "de": "Zentrum von Bangui."
+    },
+    "photoCaption": {
+      "en": "Central Bangui",
+      "de": "Zentrum von Bangui"
+    },
+    "photographer": "Alllexxxis",
+    "attribution": "Bangui City Centre — Alllexxxis / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Bangui_City_Centre.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 889231,
+      "year": 2020
+    },
+    "facts": {
+      "en": [
+        "Bangui lies on the Ubangi River.",
+        "Capital of the Central African Republic."
+      ],
+      "de": [
+        "Bangui liegt am Ubangi.",
+        "Hauptstadt der Zentralafrikanischen Republik."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3832#P625"
+  },
+  {
+    "countryId": "ss",
+    "name": {
+      "en": "Juba",
+      "de": "Juba"
+    },
+    "coordinates": [
+      31.5825,
+      4.853888888888889
+    ],
+    "photo": "/capitals/juba.jpg",
+    "photoAlt": {
+      "en": "View of Juba.",
+      "de": "Blick auf Juba."
+    },
+    "photoCaption": {
+      "en": "View of Juba",
+      "de": "Blick auf Juba"
+    },
+    "photographer": "Rigan123",
+    "attribution": "Juba City — Rigan123 / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Juba_City.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 500088,
+      "year": 2025
+    },
+    "facts": {
+      "en": [
+        "Juba lies on the White Nile.",
+        "Capital of South Sudan."
+      ],
+      "de": [
+        "Juba liegt am Weißen Nil.",
+        "Hauptstadt des Südsudan."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1947#P625"
+  },
+  {
+    "countryId": "mg",
+    "name": {
+      "en": "Antananarivo",
+      "de": "Antananarivo"
+    },
+    "coordinates": [
+      47.525,
+      -18.91
+    ],
+    "photo": "/capitals/antananarivo.jpg",
+    "photoAlt": {
+      "en": "Lake Anosy in Antananarivo.",
+      "de": "Anosy-See in Antananarivo."
+    },
+    "photoCaption": {
+      "en": "Lake Anosy in Antananarivo",
+      "de": "Anosy-See in Antananarivo"
+    },
+    "photographer": "Sascha Grabow, www.saschagrabow.com",
+    "attribution": "Lake Anosy, Central Antananarivo, Capital of Madagascar, Photo by Sascha Grabow — Sascha Grabow, www.saschagrabow.com / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Anosy,_Central_Antananarivo,_Capital_of_Madagascar,_Photo_by_Sascha_Grabow.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 1275207,
+      "year": 2018
+    },
+    "facts": {
+      "en": [
+        "Antananarivo lies in Madagascar's central highlands.",
+        "Capital of Madagascar."
+      ],
+      "de": [
+        "Antananarivo liegt im zentralen Hochland Madagaskars.",
+        "Hauptstadt Madagaskars."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3915#P625"
+  },
+  {
+    "countryId": "tm",
+    "name": {
+      "en": "Ashgabat",
+      "de": "Aschgabat"
+    },
+    "coordinates": [
+      58.383333333333,
+      37.95
+    ],
+    "photo": "/capitals/ashgabat.jpg",
+    "photoAlt": {
+      "en": "View across Ashgabat.",
+      "de": "Blick über Aschgabat."
+    },
+    "photoCaption": {
+      "en": "View across Ashgabat",
+      "de": "Blick über Aschgabat"
+    },
+    "photographer": "Bjørn Christian Tørrissen",
+    "attribution": "Neutrality-Road-Ashgabat-2015 — Bjørn Christian Tørrissen / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Neutrality-Road-Ashgabat-2015.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 1030063,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "Ashgabat lies near the Kopet Dag mountains.",
+        "Capital of Turkmenistan."
+      ],
+      "de": [
+        "Aschgabat liegt nahe dem Kopet-Dag-Gebirge.",
+        "Hauptstadt Turkmenistans."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q23438#P625"
+  },
+  {
+    "countryId": "cm",
+    "name": {
+      "en": "Yaoundé",
+      "de": "Yaoundé"
+    },
+    "coordinates": [
+      11.518055555556,
+      3.8577777777778
+    ],
+    "photo": "/capitals/yaounde.jpg",
+    "photoAlt": {
+      "en": "Central Yaoundé.",
+      "de": "Zentrum von Yaoundé."
+    },
+    "photoCaption": {
+      "en": "Central Yaoundé",
+      "de": "Zentrum von Yaoundé"
+    },
+    "photographer": "Bdx",
+    "attribution": "Yaoundé view from central market (2014) — Bdx / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Yaound%C3%A9_view_from_central_market_(2014).JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 2440462,
+      "year": 2012
+    },
+    "facts": {
+      "en": [
+        "Yaoundé is built among hills in central Cameroon.",
+        "Capital of Cameroon."
+      ],
+      "de": [
+        "Yaoundé liegt zwischen Hügeln im Zentrum Kameruns.",
+        "Hauptstadt Kameruns."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3808#P625"
+  },
+  {
+    "countryId": "pg",
+    "name": {
+      "en": "Port Moresby",
+      "de": "Port Moresby"
+    },
+    "coordinates": [
+      147.14944444444,
+      -9.4788888888889
+    ],
+    "photo": "/capitals/port-moresby.jpg",
+    "photoAlt": {
+      "en": "Aerial view of Port Moresby.",
+      "de": "Port Moresby aus der Luft."
+    },
+    "photoCaption": {
+      "en": "Aerial view of Port Moresby",
+      "de": "Port Moresby aus der Luft"
+    },
+    "photographer": "Mark Matson",
+    "attribution": "Aerial view of Port Moresby — Mark Matson / Wikimedia Commons — CC BY 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Port_Moresby.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "population": {
+      "value": 317374,
+      "year": 2012
+    },
+    "facts": {
+      "en": [
+        "Port Moresby lies on the Gulf of Papua.",
+        "Capital of Papua New Guinea."
+      ],
+      "de": [
+        "Port Moresby liegt am Golf von Papua.",
+        "Hauptstadt Papua-Neuguineas."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q36526#P625"
+  },
+  {
+    "countryId": "py",
+    "name": {
+      "en": "Asunción",
+      "de": "Asunción"
+    },
+    "coordinates": [
+      -57.63444444444445,
+      -25.28
+    ],
+    "photo": "/capitals/asuncion.jpg",
+    "photoAlt": {
+      "en": "Asunción waterfront.",
+      "de": "Uferpromenade von Asunción."
+    },
+    "photoCaption": {
+      "en": "Asunción waterfront",
+      "de": "Uferpromenade von Asunción"
+    },
+    "photographer": "Roberto Fonseca Feris",
+    "attribution": "Costanera Asunción 1 — Roberto Fonseca Feris / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Costanera_Asunci%C3%B3n_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 462241,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "Asunción lies on the Paraguay River.",
+        "Capital of Paraguay."
+      ],
+      "de": [
+        "Asunción liegt am Fluss Paraguay.",
+        "Hauptstadt Paraguays."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q2933#P625"
+  },
+  {
+    "countryId": "jp",
+    "name": {
+      "en": "Tokyo",
+      "de": "Tokio"
+    },
+    "coordinates": [
+      139.69166666666666,
+      35.68944444444445
+    ],
+    "photo": "/capitals/tokyo.jpg",
+    "photoAlt": {
+      "en": "Shinjuku skyline in Tokyo.",
+      "de": "Skyline von Shinjuku in Tokio."
+    },
+    "photoCaption": {
+      "en": "Shinjuku skyline in Tokyo",
+      "de": "Skyline von Shinjuku in Tokio"
+    },
+    "photographer": "Morio",
+    "attribution": "Skyscrapers of Shinjuku 2009 January (revised) — Morio / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January_(revised).jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 14264798,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "Tokyo lies on the island of Honshu.",
+        "Capital of Japan."
+      ],
+      "de": [
+        "Tokio liegt auf der Insel Honshū.",
+        "Hauptstadt Japans."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1490#P625"
+  },
+  {
+    "countryId": "ph",
+    "name": {
+      "en": "Manila",
+      "de": "Manila"
+    },
+    "coordinates": [
+      120.97722222222222,
+      14.595833333333333
+    ],
+    "photo": "/capitals/manila.jpg",
+    "photoAlt": {
+      "en": "Manila skyline.",
+      "de": "Manilas Skyline."
+    },
+    "photoCaption": {
+      "en": "Manila skyline",
+      "de": "Manilas Skyline"
+    },
+    "photographer": "Mike Gonzalez (TheCoffee)",
+    "attribution": "Big Manila — Mike Gonzalez (TheCoffee) / Wikimedia Commons — CC BY-SA 3.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Big_Manila.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "population": {
+      "value": 1902590,
+      "year": 2024
+    },
+    "facts": {
+      "en": [
+        "Manila lies on Manila Bay.",
+        "Capital of the Philippines."
+      ],
+      "de": [
+        "Manila liegt an der Bucht von Manila.",
+        "Hauptstadt der Philippinen."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q1461#P625"
+  },
+  {
+    "countryId": "cg",
+    "name": {
+      "en": "Brazzaville",
+      "de": "Brazzaville"
+    },
+    "coordinates": [
+      15.27111111111111,
+      -4.269444444444445
+    ],
+    "photo": "/capitals/brazzaville.jpg",
+    "photoAlt": {
+      "en": "View across Brazzaville.",
+      "de": "Blick über Brazzaville."
+    },
+    "photoCaption": {
+      "en": "View across Brazzaville",
+      "de": "Blick über Brazzaville"
+    },
+    "photographer": "Prével EPOTA",
+    "attribution": "Quartier OCH — Prével EPOTA / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Quartier_OCH.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 2145783,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "Brazzaville lies across the Congo River from Kinshasa.",
+        "Capital of the Republic of the Congo."
+      ],
+      "de": [
+        "Brazzaville liegt am Kongo gegenüber von Kinshasa.",
+        "Hauptstadt der Republik Kongo."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q3844#P625"
+  },
+  {
+    "countryId": "ec",
+    "name": {
+      "en": "Quito",
+      "de": "Quito"
+    },
+    "coordinates": [
+      -78.5125,
+      -0.22
+    ],
+    "photo": "/capitals/quito.jpg",
+    "photoAlt": {
+      "en": "View across Quito.",
+      "de": "Blick über Quito."
+    },
+    "photoCaption": {
+      "en": "View across Quito",
+      "de": "Blick über Quito"
+    },
+    "photographer": "Asamblea Nacional del Ecuador",
+    "attribution": "FACHADA ASAMBLEA NACIONAL. QUITO, 20 DE FEBRERO 2020. 01 — Asamblea Nacional del Ecuador / Wikimedia Commons — CC BY-SA 2.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:FACHADA_ASAMBLEA_NACIONAL._QUITO,_20_DE_FEBRERO_2020._01.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "population": {
+      "value": 1763275,
+      "year": 2022
+    },
+    "facts": {
+      "en": [
+        "Quito lies in an Andean valley.",
+        "Capital of Ecuador."
+      ],
+      "de": [
+        "Quito liegt in einem Tal der Anden.",
+        "Hauptstadt Ecuadors."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q2900#P625"
+  },
+  {
+    "countryId": "nz",
+    "name": {
+      "en": "Wellington",
+      "de": "Wellington"
+    },
+    "coordinates": [
+      174.77722222222,
+      -41.288888888889
+    ],
+    "photo": "/capitals/wellington.jpg",
+    "photoAlt": {
+      "en": "Wellington waterfront.",
+      "de": "Wellingtons Hafenviertel."
+    },
+    "photoCaption": {
+      "en": "Wellington waterfront",
+      "de": "Wellingtons Hafenviertel"
+    },
+    "photographer": "Krzysztof Golik",
+    "attribution": "Cityscape of Wellington — Krzysztof Golik / Wikimedia Commons — CC BY-SA 4.0. Resized and JPEG re-encoded.",
+    "source": "https://commons.wikimedia.org/wiki/File:Cityscape_of_Wellington.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "population": {
+      "value": 216200,
+      "year": 2023
+    },
+    "facts": {
+      "en": [
+        "Wellington lies at the southern end of the North Island.",
+        "Capital of New Zealand."
+      ],
+      "de": [
+        "Wellington liegt am Südende der Nordinsel.",
+        "Hauptstadt Neuseelands."
+      ]
+    },
+    "coordinateSource": "https://www.wikidata.org/wiki/Q23661#P625"
+  }
+]

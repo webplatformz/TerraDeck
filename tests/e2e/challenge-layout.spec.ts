@@ -257,13 +257,25 @@ test('continent and full collection resets preserve achievements across reloads'
     localStorage.setItem(key, JSON.stringify(saved))
   }, saved)
   await page.reload()
-  await page.getByRole('tab', { name: language === 'en' ? 'Europe' : 'Europa', exact: true }).click()
   await page.locator('.collection-reset summary').click()
-  page.once('dialog', dialog => dialog.dismiss())
-  await page.locator('.collection-reset-actions button').last().click()
+  const resetActions = page.locator('.collection-reset-actions')
+  const labels = language === 'en'
+    ? ['Reset all countries', 'Reset Africa', 'Reset Asia', 'Reset Europe', 'Reset North America', 'Reset South America', 'Reset Oceania']
+    : ['Alle Länder zurücksetzen', 'Afrika zurücksetzen', 'Asien zurücksetzen', 'Europa zurücksetzen', 'Nordamerika zurücksetzen', 'Südamerika zurücksetzen', 'Ozeanien zurücksetzen']
+  await expect(resetActions.locator('button')).toHaveText(labels)
+  for (const label of labels) {
+    page.once('dialog', dialog => {
+      expect(dialog.message()).toContain(`${label}?`)
+      return dialog.dismiss()
+    })
+    await resetActions.getByRole('button', { name: label, exact: true }).click()
+  }
+  expect((await page.evaluate(() => JSON.parse(localStorage.getItem('terradeck:save:v1')!))).progress).toEqual(saved.progress)
   await expect(page.locator('.collection-archive')).toBeVisible()
+  await page.getByRole('tab', { name: language === 'en' ? 'Asia' : 'Asien', exact: true }).click()
+  await expect(resetActions.locator('button')).toHaveText(labels)
   page.once('dialog', dialog => dialog.accept())
-  await page.locator('.collection-reset-actions button').last().click()
+  await resetActions.getByRole('button', { name: language === 'en' ? 'Reset Europe' : 'Europa zurücksetzen', exact: true }).click()
   await expect(page.locator('.collection-reset-status')).toBeVisible()
   await expect(page.locator('.collection-archive')).toHaveCount(0)
   const partial = await page.evaluate(() => JSON.parse(localStorage.getItem('terradeck:save:v1')!))
@@ -288,10 +300,9 @@ test('cross-tab reset cancels an unfinished challenge and refunds one pack', asy
   const beforeReset = await page.evaluate(() => JSON.parse(localStorage.getItem('terradeck:save:v1')!))
   const otherTab = await page.context().newPage()
   await otherTab.goto('/?debug#collection')
-  await otherTab.getByRole('tab', { name: language === 'en' ? 'Europe' : 'Europa', exact: true }).click()
   await otherTab.locator('.collection-reset summary').click()
   otherTab.once('dialog', dialog => dialog.accept())
-  await otherTab.locator('.collection-reset-actions button').last().click()
+  await otherTab.locator('.collection-reset-actions').getByRole('button', { name: language === 'en' ? 'Reset Europe' : 'Europa zurücksetzen', exact: true }).click()
   await expect(otherTab.locator('.collection-reset-status')).toBeVisible()
   await expect(page.locator('.home-pack')).toBeVisible()
   const afterReset = await page.evaluate(() => JSON.parse(localStorage.getItem('terradeck:save:v1')!))

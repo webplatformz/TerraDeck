@@ -28,7 +28,7 @@ test('help hashes round-trip every subsection while retaining legacy navigation 
   assert.deepEqual(routeFromHash('#about/unknown'), { screen: 'about', helpSection: null })
   assert.deepEqual(routeFromHash('#about/stamps'), { screen: 'about', helpSection: 'play' })
   assert.deepEqual(routeFromHash('#about/deferred'), { screen: 'about', helpSection: 'roster' })
-  assert.equal(HELP_SECTIONS.length, 15)
+  assert.equal(HELP_SECTIONS.length, 16)
   for (const hash of ['', '#unknown', '#expedition']) assert.equal(routeFromHash(hash).screen, 'home')
   assert.equal(mainHash('home', 'privacy'), '#home')
   assert.equal(routeFromHash('#collection').screen, 'collection')
@@ -94,6 +94,7 @@ test('bilingual help content covers every entry, the approved roster policy and 
       assert.equal(new URL(source.url).protocol, 'https:')
     }
     assert.match(content.help.roster.excluded, /27/)
+    assert.ok(content.help.capital.body)
     assert.match(content.help.territories.body, /Kosovo.*Taiwan/)
     assert.match(content.help.project.inspiration, /Worldle/)
     assert.match(content.help.project.inspiration, /Bundeshaus Pack/)

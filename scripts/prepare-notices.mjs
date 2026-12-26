@@ -11,6 +11,15 @@ const sections = [
   'Natural Earth geographic data is public domain. Terms: https://www.naturalearthdata.com/about/terms-of-use/\nWikidata structured data is CC0. Terms: https://www.wikidata.org/wiki/Wikidata:Licensing',
   'REST Countries — MPL-2.0\nSource: https://github.com/restcountries/restcountries\nTerraDeck selects and transforms country records, localizes names and details, rounds numeric values and derives rarity values. The REST Countries-derived material remains available under MPL-2.0. Download third-party-sources.tar alongside this file for the corresponding editable snapshots, derived files and transformation scripts. Original app code and independent editorial text are not relicensed by this notice.',
   read('scripts/licenses/rest-countries-MPL-2.0.txt'),
+  read('scripts/capitals/README.md'),
+  read('scripts/licenses/CC-BY-SA-3.0.txt'),
+  read('scripts/licenses/CC-BY-SA-4.0.txt'),
+  read('scripts/licenses/CC-BY-2.0.txt'),
+  read('scripts/licenses/CC-BY-3.0.txt'),
+  read('scripts/licenses/CC-BY-4.0.txt'),
+  read('scripts/licenses/CC-BY-SA-2.0.txt'),
+  read('scripts/licenses/CC-BY-SA-3.0-DE.txt'),
+  read('scripts/licenses/CC0-1.0.txt'),
 ]
 
 for (const path of Object.keys(lock.packages).sort()) {
@@ -27,6 +36,24 @@ for (const path of Object.keys(lock.packages).sort()) {
 
 const sources = [
   'scripts/licenses/rest-countries-MPL-2.0.txt',
+  'scripts/licenses/CC-BY-SA-3.0.txt',
+  'scripts/licenses/CC-BY-SA-4.0.txt',
+  'scripts/licenses/CC-BY-2.0.txt',
+  'scripts/licenses/CC-BY-3.0.txt',
+  'scripts/licenses/CC-BY-4.0.txt',
+  'scripts/licenses/CC-BY-SA-2.0.txt',
+  'scripts/licenses/CC-BY-SA-3.0-DE.txt',
+  'scripts/licenses/CC0-1.0.txt',
+  'scripts/capitals',
+  'scripts/collect-capital-photos.mjs',
+  'scripts/build-capital-water.py',
+  'scripts/collect-capital-osm.py',
+  'src/data/capitals.ts',
+  'src/data/capital-additions.json',
+  'src/data/capitalWater.ts',
+  'src/data/generated/capital-water.json',
+  'src/data/generated/capital-portugal.json',
+  'src/data/generated/capital-scandinavia.json',
   'scripts/atlas',
   'scripts/rarity',
   'scripts/collect-atlas.mjs',
@@ -50,4 +77,4 @@ execFileSync('tar', ['--exclude=._*', '--exclude=.DS_Store', '-cf', 'public/thir
   env: { ...process.env, COPYFILE_DISABLE: '1' },
   stdio: 'pipe',
 })
-console.log('Prepared third-party licence texts and corresponding country-data sources.')
+console.log('Prepared third-party licence texts and corresponding country/capital content sources.')

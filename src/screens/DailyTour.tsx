@@ -139,7 +139,7 @@ function TourRun({ game, run }: { game: Game; run: DailyRun }) {
         </li>)}</ol>
         {!run.practice && <TourShare text={tourShareText(assignment.number, title, run.answers.map(answer => answer.correct), run.answers.map(answer => answer.km), locale)} />}
         <button type="button" className="btn btn--ghost" onClick={back}>{t('tour.back')}</button>
-        {unlockId && unlockCountry && <UnlockSequence key={unlockId} country={unlockCountry}
+        {unlockId && unlockCountry && <UnlockSequence key={unlockId} country={unlockCountry} game={game}
           onContinue={() => void game.acknowledgeDailyUnlock(unlockId)}
           onCollection={() => void game.acknowledgeDailyUnlock(unlockId).then(saved => { if (saved) game.navigate('collection') })} />}
       </div>

@@ -1,10 +1,10 @@
 import { useId } from 'react'
 import { useTranslation } from 'react-i18next'
-import { displayedStamps, MASTERY_STAGES, MASTERY_STAMP_COUNT } from '../domain/mastery'
+import { displayedStamps, EXPERT_STAGE, MASTERY_STAGES, MASTERY_STAMP_COUNT } from '../domain/mastery'
 import { STAMP_INKS, STAMP_PAPERS, STAMP_ROTATIONS } from '../theme'
 
 interface StampProps {
-  stage: (typeof MASTERY_STAGES)[number]
+  stage: (typeof MASTERY_STAGES)[number] | typeof EXPERT_STAGE
   filled: boolean
   code: string
   size?: number
@@ -14,7 +14,7 @@ interface StampProps {
 export function Stamp({ stage, filled, code, size = 44, animate = false }: StampProps) {
   const id = useId().replace(/:/g, '')
   const { t } = useTranslation()
-  const index = stage.id === 'visitor' ? 0 : 1
+  const index = stage.id === 'visitor' ? 0 : stage.id === 'explorer' ? 1 : 2
   const ink = STAMP_INKS[index]
   const rotation = STAMP_ROTATIONS[index]
 
@@ -70,12 +70,16 @@ interface StampRowProps {
   size?: number
   /** Index of a stamp that has just been earned and should animate in. */
   fresh?: number | null
+  expert?: 'earned' | 'not-earned' | 'unavailable'
 }
 
-export function StampRow({ stamps, code, size, fresh = null }: StampRowProps) {
+export function StampRow({ stamps, code, size, fresh = null, expert }: StampRowProps) {
   const { t } = useTranslation()
+  const earned = displayedStamps(stamps)
   return (
-    <div className="stamp-row" role="group" aria-label={t('stamp.rowLabel', { stamps: displayedStamps(stamps), total: MASTERY_STAMP_COUNT })}>
+    <div className="stamp-row" role="group" aria-label={expert === 'unavailable'
+      ? t('stamp.rowUnavailable', { stamps: earned, total: MASTERY_STAMP_COUNT })
+      : t('stamp.rowLabel', { stamps: earned + (expert === 'earned' ? 1 : 0), total: MASTERY_STAMP_COUNT + (expert ? 1 : 0) })}>
       {MASTERY_STAGES.map((stage, i) => (
         <span className={`stamp-stage${i < stamps ? ' is-earned' : ''}`} role="img" key={stage.id}
           aria-label={t('stamp.stageLabel', { stage: t(`stamp.${stage.id}`), status: t(i < stamps ? 'stamp.earned' : 'stamp.notEarned') })}>
@@ -83,6 +87,13 @@ export function StampRow({ stamps, code, size, fresh = null }: StampRowProps) {
           <span className="stamp-stage-name" aria-hidden="true">{t(`stamp.${stage.id}`)}</span>
         </span>
       ))}
+      {expert && (
+        <span className={`stamp-stage${expert === 'earned' ? ' is-earned' : ''}`} role="img"
+          aria-label={t('stamp.stageLabel', { stage: t('stamp.expert'), status: t(expert === 'earned' ? 'stamp.earned' : expert === 'unavailable' ? 'stamp.unavailable' : 'stamp.notEarned') })}>
+          <Stamp stage={EXPERT_STAGE} filled={expert === 'earned'} code={code} size={size} />
+          <span className="stamp-stage-name" aria-hidden="true">{t('stamp.expert')}</span>
+        </span>
+      )}
     </div>
   )
 }

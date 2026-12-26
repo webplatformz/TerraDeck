@@ -8,7 +8,9 @@ import { StampRow } from './Stamp'
 import { RarityBadge } from './RarityBadge'
 import { displayedStamps, MASTERY_STAMP_COUNT } from '../domain/mastery'
 
-export function CardFront({ country, size = 'md', visitor = false }: { country: Country; size?: 'sm' | 'md' | 'lg'; visitor?: boolean }) {
+type ExpertStatus = 'earned' | 'not-earned' | 'unavailable'
+
+export function CardFront({ country, size = 'md', visitor = false, expert }: { country: Country; size?: 'sm' | 'md' | 'lg'; visitor?: boolean; expert?: ExpertStatus }) {
   const { t } = useTranslation()
   const content = useContent()
   const name = content.countryName(country.id)
@@ -44,7 +46,7 @@ export function CardFront({ country, size = 'md', visitor = false }: { country: 
           </>
         )}
         <footer className="card-stamps">
-          <StampRow stamps={visitor ? 1 : MASTERY_STAMP_COUNT} code={country.id} size={size === 'lg' ? 40 : size === 'md' ? 32 : 22} />
+          <StampRow stamps={visitor ? 1 : MASTERY_STAMP_COUNT} code={country.id} expert={expert} size={size === 'lg' ? 40 : size === 'md' ? 32 : 22} />
         </footer>
       </div>
     </article>
@@ -56,14 +58,15 @@ interface CardBackProps {
   stamps?: number
   discovered?: boolean
   size?: 'sm' | 'md' | 'lg'
+  expert?: ExpertStatus
 }
 
-export function CardBack({ country, stamps = 0, discovered = false, size = 'md' }: CardBackProps) {
+export function CardBack({ country, stamps = 0, discovered = false, size = 'md', expert }: CardBackProps) {
   const { t } = useTranslation()
   const { countryName } = useContent()
   const known = discovered && country ? countryName(country.id) : null
   return (
-    <article className={`card card--back card--${size}${known && country ? ` rarity--${country.rarity}` : ''}`} aria-label={known ? t('card.backLabel', { country: known, stamps: displayedStamps(stamps), total: MASTERY_STAMP_COUNT }) : t('card.undiscoveredLabel')}>
+    <article className={`card card--back card--${size}${known && country ? ` rarity--${country.rarity}` : ''}`} aria-label={known ? t('card.backLabel', { country: known, stamps: displayedStamps(stamps) + (expert === 'earned' ? 1 : 0), total: MASTERY_STAMP_COUNT + (expert ? 1 : 0) }) : t('card.undiscoveredLabel')}>
       <div className="card-inner">
         {country && (known ? (
           <header className="card-top">
@@ -79,7 +82,7 @@ export function CardBack({ country, stamps = 0, discovered = false, size = 'md' 
         <p className="card-back-title">{known ?? t('card.undiscovered')}</p>
         {country && discovered && (
           <div className="card-back-stamps">
-            <StampRow stamps={stamps} code={country.id} size={size === 'sm' ? 20 : 28} />
+            <StampRow stamps={stamps} code={country.id} expert={expert} size={size === 'sm' ? 20 : 28} />
           </div>
         )}
         <p className="card-back-brand">TerraDeck</p>

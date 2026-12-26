@@ -21,7 +21,7 @@ interface Props {
 
 export function ContinentTrainingScreen({ game, training }: Props) {
   const world = useWorld()
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const { countryName, continentName } = useContent()
   const [targetId, setTargetId] = useState<string | null>(null)
   const [mapSelection, setMapSelection] = useState<string | null>(null)
@@ -47,6 +47,7 @@ export function ContinentTrainingScreen({ game, training }: Props) {
   const allIds = session ? continentTrainingCountryIds(session.continent) : []
   const placed = session?.placedIds ?? []
   const remaining = allIds.filter(id => !placed.includes(id))
+    .sort((a, b) => countryName(a).localeCompare(countryName(b), i18n.resolvedLanguage))
   const total = allIds.length
   const knowledge = explorerKnowledgePercent(session?.streak ?? 0, total)
   const complete = !!session && remaining.length === 0

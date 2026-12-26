@@ -3,12 +3,14 @@ import { useState } from 'react'
 import { LanguageSelect } from '../components/LanguageSelect'
 import { PackArt } from '../components/PackArt'
 import { COUNTRIES } from '../data/countries'
+import { CAPITALS } from '../data/capitals'
 import { useContent } from '../i18n/useContent'
 import { ACHIEVEMENT_IDS } from '../domain/achievements'
 import type { Game } from '../game/useGame'
 import { DailyTourPanel } from '../components/DailyTourPanel'
 import type { ContinentTraining } from '../game/useContinentTraining'
 import { continentTrainingCountryIds } from '../domain/continentTraining'
+import { CAPITAL_DAILY_ATTEMPTS, capitalEligible, capitalFound, capitalRemaining, capitalResetAt, isCapitalDiscovery } from '../domain/capitalDiscovery'
 
 export function formatCountdown(ms: number): string {
   const total = Math.max(0, Math.ceil(ms / 1000))
@@ -36,6 +38,10 @@ export function Home({ game, training }: { game: Game; training: ContinentTraini
   const canOpen = !!active || ((!complete || (game.debug && !!state.debugCountryId)) && state.packs > 0)
   const trainingTotal = training.session ? continentTrainingCountryIds(training.session.continent).length : 0
   const trainingPlaced = training.session?.placedIds.length ?? 0
+  const capitalDataInvalid = state.capitals !== undefined && !isCapitalDiscovery(state.capitals)
+  const capitalAttempts = capitalRemaining(state, now)
+  const hasCapitalToFind = CAPITALS.some(({ countryId }) =>
+    capitalEligible(state, countryId, config.stampsToUnlock) && !capitalFound(state, countryId))
 
   return (
     <div className="home">
@@ -157,6 +163,48 @@ export function Home({ game, training }: { game: Game; training: ContinentTraini
       </button>
 
       <DailyTourPanel game={game} />
+
+      <section className="capital-home panel" aria-labelledby="capital-home-title">
+        <div className="capital-home-main">
+          <span className="capital-home-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M9 27V5m1 1h13l-3 5 3 5H10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              <circle cx="9" cy="27" r="2" fill="currentColor" />
+            </svg>
+          </span>
+          <div className="capital-home-copy">
+            <h2 id="capital-home-title">{t('capital.homeTitle')}</h2>
+            <p>{t('capital.homeTeaser')}</p>
+          </div>
+          {!capitalDataInvalid && (
+            <div className="capital-home-counter" aria-label={t('capital.attempts', { count: capitalAttempts, total: CAPITAL_DAILY_ATTEMPTS })}>
+              <span className="capital-home-count mono"><strong>{capitalAttempts}</strong> / {CAPITAL_DAILY_ATTEMPTS}</span>
+              <span>{t('capital.homeAttempts')}</span>
+            </div>
+          )}
+        </div>
+        {capitalDataInvalid ? (
+          <p className="capital-home-status" role="alert">{t('capital.incompatible')}</p>
+        ) : game.singleTabOnly ? (
+          <p className="capital-home-status" role="alert">{t('capital.locksRequired')}</p>
+        ) : capitalAttempts === 0 ? (
+          <p className="capital-home-status">{t('capital.resetIn', { time: formatCountdown(capitalResetAt(state, now) - now) })}</p>
+        ) : !hasCapitalToFind ? (
+          <p className="capital-home-status">{t('capital.homeNoCountries')}</p>
+        ) : null}
+        <button type="button" className="btn btn--ghost btn--small capital-home-action"
+          disabled={capitalDataInvalid || game.singleTabOnly || capitalAttempts === 0 || !hasCapitalToFind}
+          onClick={game.goToCapital}>
+          {t('capital.homeChoose')}
+          <span aria-hidden="true">→</span>
+        </button>
+        {game.debug && <button type="button" className="btn btn--ghost btn--small capital-debug-refill"
+          disabled={capitalDataInvalid || game.singleTabOnly || capitalAttempts === CAPITAL_DAILY_ATTEMPTS}
+          onClick={() => void game.refillDebugCapital()}>
+          {t('capital.debugRefill')}
+        </button>}
+        {game.debug && game.capitalError && <p className="capital-home-status" role="alert">{t('capital.saveError')}</p>}
+      </section>
 
       <button
         type="button"

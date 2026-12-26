@@ -5,6 +5,8 @@ import { DEFAULT_CONFIG } from '../../src/domain/config'
 import { COUNTRY_BY_ID } from '../../src/data/countries'
 import { startDailyTour } from '../../src/domain/dailyTour'
 import { emptyAchievements } from '../../src/domain/achievements'
+import en from '../../src/i18n/locales/en.json'
+import de from '../../src/i18n/locales/de.json'
 
 test.beforeEach(async ({ page }, testInfo) => {
   const now = Date.UTC(2026, 9, 31, 12)
@@ -49,6 +51,26 @@ async function place(page: Page, mapName: string) {
   await page.locator(`.training-map path[data-name="${mapName}"]`).click()
   await page.locator('.training-target > .btn').click()
 }
+
+test('remaining countries sort by localized name and preserve resumed progress', async ({ page }) => {
+  const session = { continent: 'europe', placedIds: ['fr'], streak: 1, extra: 'preserved' }
+  await page.addInitScript(({ key, session }) => {
+    localStorage.setItem(key, JSON.stringify({ version: 1, session, extra: 'preserved' }))
+  }, { key: CONTINENT_TRAINING_STORAGE_KEY, session })
+  await page.goto('/#home')
+  const before = await trainingSave(page)
+  const ids = continentTrainingCountryIds('europe').filter(id => id !== 'fr')
+  for (const language of ['en', 'de'] as const) {
+    await page.locator('.lang-select-input').selectOption(language)
+    await page.locator('.training-home').click()
+    const countries = language === 'de' ? de.countries : en.countries
+    const expected = ids.map(id => countries[id as keyof typeof countries].name)
+      .sort((a, b) => a.localeCompare(b, language))
+    await expect(page.locator('.training-country > span:nth-child(2)')).toHaveText(expected)
+    await page.locator('.screen-bar .atlas-back').click()
+  }
+  expect(await trainingSave(page)).toBe(before)
+})
 
 test('training resumes after leaving/reloading; wrong guesses, hints and cancel stay isolated', async ({ page }, testInfo) => {
   const de = testInfo.project.name === 'iphone-16'

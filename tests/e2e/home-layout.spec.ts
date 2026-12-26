@@ -1,5 +1,7 @@
 import { expect, test } from '@playwright/test'
 import { continentTrainingCountryIds, CONTINENT_TRAINING_STORAGE_KEY } from '../../src/domain/continentTraining'
+import { createInitialState } from '../../src/domain/challenge'
+import { DEFAULT_CONFIG } from '../../src/domain/config'
 
 test('home tiles follow the compact and wide-screen priority order', async ({ page }) => {
   const placedIds = continentTrainingCountryIds('europe').slice(0, 12)
@@ -77,4 +79,83 @@ test('training tile invites a new session without showing empty progress', async
     page.locator('.home-progress').evaluate(element => element.getBoundingClientRect().height),
   ])
   expect(Math.abs(trainingHeight - progressHeight)).toBeLessThan(2)
+})
+
+test('capital access shows localized current attempts and disabled availability', async ({ page }, info) => {
+  const german = info.project.name === 'iphone-16'
+  await page.addInitScript((language) => {
+    localStorage.setItem('terradeck:project-notice', '1')
+    localStorage.setItem('terradeck:lang', language)
+  }, german ? 'de' : 'en')
+  await page.goto('/')
+
+  const tile = page.locator('.capital-home')
+  await expect(tile.getByRole('heading')).toHaveText(german ? 'Hauptstadt-Entdeckung' : 'Capital discovery')
+  await expect(tile.locator('.capital-home-counter')).toContainText(german ? 'Versuche übrig' : 'attempts left')
+  await expect(tile.locator('.capital-home-count')).toHaveText('5 / 5')
+  await expect(tile.locator('.capital-home-status')).toContainText(german ? 'Entdecker-Land' : 'Explorer countries')
+  await expect(tile.getByRole('button')).toBeDisabled()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+})
+
+test('capital home reflects stored usage, refill and incompatible data without modifying it', async ({ page }) => {
+  const now = Date.UTC(2026, 10, 8, 12)
+  await page.clock.setFixedTime(now)
+  const state = createInitialState(DEFAULT_CONFIG, now)
+  state.progress.fr = { stamps: 2, encounters: 2, unlockedAt: now }
+  const capitalData = { version: 1, day: '2026-11-08', used: 2, revision: 1, found: {}, searches: {} }
+  await page.addInitScript(({ state, capitalData }) => {
+    localStorage.setItem('terradeck:project-notice', '1')
+    localStorage.setItem('terradeck:lang', 'en')
+    if (!localStorage.getItem('terradeck:save:v1')) {
+      localStorage.setItem('terradeck:save:v1', JSON.stringify({ ...state, capitals: capitalData }))
+    }
+  }, { state, capitalData })
+  await page.goto('/')
+  const tile = page.locator('.capital-home')
+  await expect(tile.locator('.capital-home-count')).toHaveText('3 / 5')
+  await expect(tile.locator('.capital-home-status')).toHaveCount(0)
+  await expect(tile.getByRole('button')).toBeEnabled()
+
+  for (const [data, count, status] of [
+    [{ ...capitalData, used: 5 }, '0 / 5', 'Daily refill in 12:00:00'],
+    [{ ...capitalData, day: '2026-11-07', used: 5 }, '5 / 5', ''],
+    [{ version: 99, extra: 'preserve' }, '', 'unsupported version'],
+  ] as const) {
+    await page.evaluate(data => {
+      const state = JSON.parse(localStorage.getItem('terradeck:save:v1')!)
+      state.capitals = data
+      localStorage.setItem('terradeck:save:v1', JSON.stringify(state))
+    }, data)
+    await page.reload()
+    if (count) await expect(tile.locator('.capital-home-count')).toHaveText(count)
+    else await expect(tile.locator('.capital-home-count')).toHaveCount(0)
+    if (status) await expect(tile.locator('.capital-home-status')).toContainText(status)
+    else await expect(tile.locator('.capital-home-status')).toHaveCount(0)
+    if (count === '5 / 5') await expect(tile.getByRole('button')).toBeEnabled()
+    else await expect(tile.getByRole('button')).toBeDisabled()
+    expect(await page.evaluate(() => JSON.parse(localStorage.getItem('terradeck:save:v1')!).capitals)).toEqual(data)
+  }
+})
+
+test('capital home is disabled when all supported Explorer capitals are found', async ({ page }) => {
+  const now = Date.UTC(2026, 10, 8, 12)
+  await page.clock.setFixedTime(now)
+  const state = createInitialState(DEFAULT_CONFIG, now)
+  state.progress.fr = { stamps: 2, encounters: 2, unlockedAt: now }
+  await page.addInitScript(({ state, now }) => {
+    localStorage.setItem('terradeck:project-notice', '1')
+    localStorage.setItem('terradeck:lang', 'en')
+    localStorage.setItem('terradeck:save:v1', JSON.stringify({
+      ...state, capitals: { version: 2, day: '2026-11-08', used: 0, revision: 1, found: { fr: now }, searches: {} },
+    }))
+  }, { state, now })
+  await page.goto('/')
+  const tile = page.locator('.capital-home')
+  await expect(tile.locator('.capital-home-count')).toHaveText('5 / 5')
+  await expect(tile.locator('.capital-home-status')).toContainText('No Explorer countries')
+  await expect(tile.getByRole('button')).toBeDisabled()
+  await page.goto('/#capital')
+  await expect(page.locator('.capital-country')).toHaveCount(0)
+  await expect(page.locator('.capital-countries')).toContainText('No Explorer countries')
 })

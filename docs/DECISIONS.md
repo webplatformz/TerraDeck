@@ -13,6 +13,7 @@ there is no need to load every topic for every task.
 | Packs, mastery, draw rules, country cards, achievement eligibility | [Gameplay](decisions/gameplay.md) |
 | Storage, validation, migration, recovery, resets, concurrent tabs | [Saved data](decisions/saved-data.md), plus the affected mode |
 | Daily Tour or Continent Training | [Game modes](decisions/game-modes.md) and [saved data](decisions/saved-data.md) |
+| Capital discovery pilot | [Capital discovery](decisions/game-modes.md#capital-discovery-pilot), [optional save extension](decisions/saved-data.md#cross-tab-persistence) |
 | Maps, touch selection, roster, geography, country content | [Maps and content](decisions/maps-and-content.md); also [saved data](decisions/saved-data.md#roster-transition) for roster changes |
 | UI, achievement feedback, accessibility, localization, help, legal notices | [Presentation](decisions/presentation.md); also [gameplay](decisions/gameplay.md#achievements) when eligibility changes |
 | App release | [Contributor release rules](../.github/copilot-instructions.md#release-approval), [release presentation](decisions/presentation.md#release-presentation) and `src/data/releases.ts` |

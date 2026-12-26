@@ -12,6 +12,33 @@ interface Release {
 export const RELEASES = [
   {
     major: 1,
+    date: '2026-12-26',
+    title: { en: 'Find the capital', de: 'Finde die Hauptstadt' },
+    notes: {
+      en: [
+        {
+          label: 'Capital finder',
+          description: 'Find the capital of a supported country to earn its Expert stamp.',
+        },
+        {
+          label: 'UI polish',
+          description: 'Minor interface improvements throughout the game.',
+        },
+      ],
+      de: [
+        {
+          label: 'Hauptstadtsuche',
+          description: 'Finde die Hauptstadt eines unterstützten Landes und verdiene den Experten-Stempel.',
+        },
+        {
+          label: 'Feinschliff',
+          description: 'Kleine Verbesserungen an der Benutzeroberfläche im ganzen Spiel.',
+        },
+      ],
+    },
+  },
+  {
+    major: 1,
     date: '2026-11-04',
     title: { en: 'More map, less clutter', de: 'Mehr Karte, weniger Drumherum' },
     notes: {

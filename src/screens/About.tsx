@@ -111,6 +111,7 @@ export function About({ game }: { game: Game }) {
           </ul>
           <p className="help-aside">{t('help.roster.wink')}</p>
         </Entry>
+        {textEntry('capital', t('help.capital.title'), t('help.capital.body'))}
         {textEntry('territories', t('help.territories.title'), t('help.territories.body'))}
         {textEntry('continents', t('help.continents.title'), t('about.continentRule'))}
         {textEntry('accuracy', t('help.accuracy.title'), t('help.accuracy.body'))}

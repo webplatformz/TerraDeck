@@ -2,6 +2,7 @@ export const MASTERY_STAGES = [
   { id: 'visitor', numeral: 'I' },
   { id: 'explorer', numeral: 'II' },
 ] as const
+export const EXPERT_STAGE = { id: 'expert', numeral: 'III' } as const
 
 export const MASTERY_STAMP_COUNT = MASTERY_STAGES.length
 

@@ -7,6 +7,7 @@ import { PackArt } from '../components/PackArt'
 import { StampRow } from '../components/Stamp'
 import { RarityBadge } from '../components/RarityBadge'
 import { COUNTRY_BY_ID } from '../data/countries'
+import { capitalExpertStatus } from '../domain/capitalDiscovery'
 import type { Game } from '../game/useGame'
 import { useContent } from '../i18n/useContent'
 import { useWorld } from '../map/useWorld'
@@ -128,7 +129,7 @@ export function Expedition({ game }: { game: Game }) {
               <Flag countryId={country.id} className="orders-flag" />
               <h1 className="orders-name">{countryName(country.id)}</h1>
               <div className="orders-stamps">
-                <StampRow stamps={state.progress[country.id]?.stamps ?? 0} code={country.id} size={40} />
+                <StampRow stamps={state.progress[country.id]?.stamps ?? 0} code={country.id} expert={capitalExpertStatus(state, country.id, game.config.stampsToUnlock)} size={40} />
               </div>
               <p className="orders-sub">{t('expedition.ordersSub')}</p>
             </div>

@@ -9,6 +9,7 @@ import { COUNTRY_BY_ID, COUNTRY_BY_MAP_NAME } from '../data/countries'
 import type { WorldData } from '../data/world'
 import type { ContinentId } from '../domain/types'
 import { displayedStamps } from '../domain/mastery'
+import { capitalExpertStatus } from '../domain/capitalDiscovery'
 import type { Game } from '../game/useGame'
 import { useContent } from '../i18n/useContent'
 import { ContinentMap, type MarkTone } from '../map/ContinentMap'
@@ -104,7 +105,7 @@ export function Challenge({ game, world }: { game: Game; world: WorldData }) {
           <span className="eyebrow">{t('challenge.find')}</span>
           <h1><Flag countryId={country.id} className="prompt-flag" />{name}</h1>
         </div>
-        <StampRow stamps={progress?.stamps ?? 0} code={country.id} size={22} />
+        <StampRow stamps={progress?.stamps ?? 0} code={country.id} expert={capitalExpertStatus(game.state, country.id, game.config.stampsToUnlock)} size={22} />
       </header>
 
       <ol className="steps" aria-label={t('challenge.progress')}>
@@ -171,7 +172,7 @@ export function Challenge({ game, world }: { game: Game; world: WorldData }) {
           <>
             <p className="result-title result-title--good">{t('challenge.stampEarned', { stage: t(stamps === 1 ? 'stamp.visitor' : 'stamp.explorer') })}</p>
             <AnswerPlace countryId={country.id} label={t('challenge.countryFound')} tone="correct" single />
-            <StampRow stamps={progress?.stamps ?? 0} code={country.id} size={52} fresh={(progress?.stamps ?? 1) - 1} />
+            <StampRow stamps={progress?.stamps ?? 0} code={country.id} expert={capitalExpertStatus(game.state, country.id, game.config.stampsToUnlock)} size={52} fresh={(progress?.stamps ?? 1) - 1} />
             <p className="sheet-prompt">
               {challenge.unlocked ? (
                 <Trans i18nKey="challenge.unlocked" values={{ country: name }} components={PLACE} />
@@ -241,7 +242,7 @@ export function Challenge({ game, world }: { game: Game; world: WorldData }) {
         </div>
       )}
 
-      {showUnlock && <UnlockSequence country={country} onCollection={() => game.finishExpedition('collection')} onContinue={() => game.finishExpedition()} />}
+      {showUnlock && <UnlockSequence country={country} game={game} onCollection={() => game.finishExpedition('collection')} onContinue={() => game.finishExpedition()} />}
     </div>
   )
 }

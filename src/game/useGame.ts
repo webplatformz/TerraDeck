@@ -9,17 +9,18 @@ import { prototypeState } from './prototypeState'
 import { useNow } from './useNow'
 import { mainHash, routeFromHash, type HelpSection, type MainScreen, type Route } from './navigation'
 import { acknowledgeAchievements, emptyAchievements, reconcileTourAchievements, trackAchievements, type AchievementId } from '../domain/achievements'
-import { addDebugPack as queueDebugPack } from '../domain/debug'
+import { addDebugPack as queueDebugPack, refillDebugCapitalAttempts } from '../domain/debug'
 import { reconcileRoster } from '../domain/rosterUpdate'
 import { resetCollection as clearCollection } from '../domain/resetCollection'
 import { acknowledgeTourUnlock, advanceDailyTour, answerDailyTour, expireDailyTours, getDailyAssignment, getDailyRun, startDailyTour } from '../domain/dailyTour'
+import { placeCapitalPin, submitCapitalPin, type CapitalPin } from '../domain/capitalDiscovery'
 
 const removedIds = ARCHIVED_COUNTRIES.map(c => c.id)
 
 export type { MainScreen, Screen } from './navigation'
 
 const params = () => new URLSearchParams(window.location.search)
-export const isDebug = () => params().has('debug')
+export const isDebug = () => params().has('debug') || /(?:^|\/)debug\/?$/.test(window.location.pathname)
 /** `?demo` plays on a separate save seeded with a partly filled atlas. */
 export const isDemo = () => params().has('demo')
 
@@ -41,6 +42,27 @@ export function useGame() {
   const { screen, helpSection } = route
   const now = useNow(1000)
   const [storageError, setStorageError] = useState(false)
+  const [capitalError, setCapitalError] = useState(false)
+  const capitalMutate = useCallback(async (change: (state: GameState) => GameState) => {
+    setCapitalError(false)
+    try {
+      const next = await repository.update(freshState, change, { durable: true })
+      setState(next)
+      return next
+    } catch (error) {
+      console.error('TerraDeck: capital progress could not be saved', error)
+      setCapitalError(true)
+      return undefined
+    }
+  }, [repository, freshState])
+  const placeCapital = useCallback((id: string, pin: CapitalPin) =>
+    capitalMutate(s => placeCapitalPin(s, id, pin, Date.now(), config.stampsToUnlock)), [capitalMutate, config])
+  const confirmCapital = useCallback((id: string, revision: number) =>
+    capitalMutate(s => submitCapitalPin(s, id, revision, Date.now(), config.stampsToUnlock)), [capitalMutate, config])
+  const refillDebugCapital = useCallback(() => {
+    if (!debug) return Promise.resolve(undefined)
+    return capitalMutate(refillDebugCapitalAttempts)
+  }, [capitalMutate, debug])
   const mutate = useCallback((change: (state: GameState) => GameState) =>
     repository.update(freshState, saved => change(expireDailyTours(reconcileRoster(saved, removedIds, Date.now(), config), Date.now()))).then(next => {
       setState(next)
@@ -120,6 +142,10 @@ export function useGame() {
   const goToTraining = useCallback(() => {
     if (window.location.hash !== '#training') window.history.pushState(null, '', '#training')
     setRoute({ screen: 'training', helpSection: null })
+  }, [])
+  const goToCapital = useCallback(() => {
+    if (window.location.hash !== '#capital') window.history.pushState(null, '', '#capital')
+    setRoute({ screen: 'capital', helpSection: null })
   }, [])
   const beginDailyTour = useCallback(() => mutate(s => startDailyTour(s, Date.now())), [mutate])
   const acknowledgeTourRecovery = useCallback(() => mutate(s => {
@@ -207,6 +233,10 @@ export function useGame() {
     state,
     loaded,
     storageError,
+    capitalError,
+    placeCapital,
+    confirmCapital,
+    refillDebugCapital,
     singleTabOnly: typeof navigator !== 'undefined' && !navigator.locks,
     notificationLock: `${STORAGE_KEY}${demo ? ':demo' : ''}:achievement-notification`,
     acknowledgeBadges,
@@ -220,6 +250,7 @@ export function useGame() {
     goToExpedition,
     goToDaily,
     goToTraining,
+    goToCapital,
     beginDailyTour,
     acknowledgeTourRecovery,
     resetDailyTour,

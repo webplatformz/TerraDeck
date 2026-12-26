@@ -31,6 +31,8 @@ export interface GameState {
   /** Optional, independently versioned extension; old saves start tracking fresh. */
   achievements?: import('./achievements').AchievementState
   dailyTours?: import('./dailyTour').DailyTourState
+  /** Validated independently; unsupported data must stay verbatim. */
+  capitals?: unknown
   /** Debug-only target for the next opened pack; never used by normal draws. */
   debugCountryId?: string
   /** Preserves the last retired challenge verbatim, including completed results. */
