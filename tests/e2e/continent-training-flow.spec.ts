@@ -31,6 +31,7 @@ function normalizedMainSave(raw: string | null) {
 }
 
 test('save normalization permits empty legacy achievements but detects progress changes', () => {
+  test.skip(test.info().project.name !== 'desktop', 'Save normalization does not depend on viewport')
   const legacy = JSON.stringify({ packs: 9, progress: { fr: { stamps: 1 } } })
   const initialized = JSON.stringify({ ...JSON.parse(legacy), achievements: emptyAchievements() })
   expect(normalizedMainSave(initialized)).toEqual(normalizedMainSave(legacy))
@@ -52,7 +53,8 @@ async function place(page: Page, mapName: string) {
   await page.locator('.training-target > .btn').click()
 }
 
-test('remaining countries sort by localized name and preserve resumed progress', async ({ page }) => {
+test('remaining countries sort by localized name and preserve resumed progress', async ({ page }, info) => {
+  test.skip(info.project.name !== 'desktop', 'Localized ordering and saved state are viewport-independent')
   const session = { continent: 'europe', placedIds: ['fr'], streak: 1, extra: 'preserved' }
   await page.addInitScript(({ key, session }) => {
     localStorage.setItem(key, JSON.stringify({ version: 1, session, extra: 'preserved' }))

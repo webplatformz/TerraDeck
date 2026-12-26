@@ -5,6 +5,7 @@ import { DEFAULT_CONFIG } from '../../src/domain/config'
 import { CAPITALS } from '../../src/data/capitals'
 import { COUNTRY_BY_ID } from '../../src/data/countries'
 import { loadWorld } from '../../src/data/world'
+import { includeCapital } from './capital-coverage'
 
 const NOW = Date.UTC(2026, 10, 8, 12)
 test.beforeEach(async ({ page }, info) => {
@@ -215,11 +216,12 @@ test('debug home refills saved capital attempts without resetting searches', asy
   await expect(page.locator('.capital-debug-refill')).toHaveCount(0)
 })
 
-for (let start = 0; start < CAPITALS.length; start += 30) {
-  test(`capital maps ${start + 1}-${Math.min(start + 30, CAPITALS.length)} and rewards use bundled local assets`, async ({ page, context }, info) => {
+const coveredCapitals = CAPITALS.filter(capital => includeCapital(capital.countryId))
+for (let start = 0; start < coveredCapitals.length; start += 30) {
+  test(`capital maps ${start + 1}-${Math.min(start + 30, coveredCapitals.length)} and rewards use bundled local assets`, async ({ page, context }, info) => {
     test.setTimeout(240_000)
     await page.goto('/#collection')
-    for (const c of CAPITALS.slice(start, start + 30)) {
+    for (const c of coveredCapitals.slice(start, start + 30)) {
       if (c.countryId === CAPITALS[5]!.countryId) await page.clock.setFixedTime(NOW + 86400000)
       await search(page, c.countryId)
       await expect(page.locator('.capital-land')).toHaveAttribute('d', /M/)
@@ -296,7 +298,8 @@ test('Expert is shown only for supported capitals and reflects saved discoveries
   expect((await saved(page)).capitals.extra).toBe('preserved')
 })
 
-test('two tabs and double confirmation spend only one attempt for the same pin', async ({ page, context }) => {
+test('two tabs and double confirmation spend only one attempt for the same pin', async ({ page, context }, info) => {
+  test.skip(info.project.name !== 'desktop', 'Cross-tab persistence is viewport-independent')
   await page.goto('/#collection')
   await search(page)
   await page.locator('.capital-map-svg').click({ position: { x: 30, y: 30 } })
@@ -317,7 +320,8 @@ test('two tabs and double confirmation spend only one attempt for the same pin',
   await second.close()
 })
 
-test('a failed durable write leaves the pin retryable without spending an attempt', async ({ page }) => {
+test('a failed durable write leaves the pin retryable without spending an attempt', async ({ page }, info) => {
+  test.skip(info.project.name !== 'desktop', 'Storage failure handling is viewport-independent')
   await page.goto('/#collection')
   await search(page)
   await pin(page, 'fr', CAPITALS.find(c => c.countryId === 'fr')!.coordinates)

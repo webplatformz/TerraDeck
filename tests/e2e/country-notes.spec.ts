@@ -48,9 +48,10 @@ test('Silver introductions and Explorer flips respect mastery and fit on phones'
   await page.getByRole('button', { name: de ? 'Schließen' : 'Close', exact: true }).click()
   await page.locator('.card-grid .card-button').filter({ hasText: 'Japan' }).first().click()
   const flip = page.getByRole('button', { name: de ? 'Entdecker-Notizen ↻' : 'Field notes ↻', exact: true })
-  await expect(flip.locator('.card-turn-hint')).toHaveText('')
-  await expect(flip.locator('.card-turn-hint svg')).toBeVisible()
-  await expect.poll(() => flip.evaluate(el => {
+  const explorerCard = page.locator('.explorer-card')
+  await expect(explorerCard.locator('.card-turn-hint')).toHaveText('')
+  await expect(explorerCard.locator('.card-turn-hint svg')).toBeVisible()
+  await expect.poll(() => explorerCard.evaluate(el => {
     const title = el.querySelector('.card-top .card-continent')!.getBoundingClientRect()
     const badge = el.querySelector('.rarity-badge')!.getBoundingClientRect()
     const panel = el.querySelector('.card-window')!.getBoundingClientRect()

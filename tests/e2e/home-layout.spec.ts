@@ -16,6 +16,7 @@ test('home tiles follow the compact and wide-screen priority order', async ({ pa
     }))
   }, { key: CONTINENT_TRAINING_STORAGE_KEY, placedIds })
   await page.goto('/')
+  await expect(page.locator('.training-home')).toBeVisible()
 
   for (const width of [393, 768, 1280]) {
     await page.setViewportSize({ width, height: 900 })

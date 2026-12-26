@@ -4,6 +4,7 @@ import { DEFAULT_CONFIG } from '../../src/domain/config'
 
 for (const locale of ['en', 'de']) {
 test(`release notes fit the ${locale} atlas and preserve active progress across navigation`, async ({ page }, info) => {
+  test.skip((locale === 'de') !== (info.project.name === 'iphone-16'), 'Cover each locale on one viewport')
   const de = locale === 'de'
   const now = Date.UTC(2026, 9, 25, 12)
   await page.clock.install({ time: now })

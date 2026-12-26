@@ -2,7 +2,8 @@ import { test, expect } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 
 for (const locale of ['en', 'de']) {
-  test(`privacy and licence downloads are readable in ${locale}`, async ({ page, request }) => {
+  test(`privacy and licence downloads are readable in ${locale}`, async ({ page, request }, info) => {
+    test.skip((locale === 'de') !== (info.project.name === 'iphone-16'), 'Cover each locale on one viewport')
     await page.addInitScript(locale => {
       localStorage.setItem('terradeck:lang', locale)
       localStorage.setItem('terradeck:project-notice', '1')

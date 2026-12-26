@@ -5,6 +5,7 @@ import { COUNTRY_BY_ID } from '../../src/data/countries'
 import { loadWorld } from '../../src/data/world'
 import { CAPITAL_WATER } from '../../src/data/capitalWater'
 import { geoDistance, geoPath } from 'd3-geo'
+import { includeCapital } from './capital-coverage'
 
 async function placePin(page: Page, id: string, coordinates: readonly [number, number]) {
   const world = await loadWorld()
@@ -26,7 +27,8 @@ async function placePin(page: Page, id: string, coordinates: readonly [number, n
   await expect(page.locator('.capital-confirm')).toBeEnabled()
 }
 
-test('capital geometry stays accurate across zoom and country changes', async ({ page }) => {
+test('capital geometry stays accurate across zoom and country changes', async ({ page }, info) => {
+  test.skip(info.project.name !== 'desktop', 'Projection path comparison is viewport-independent')
   const world = await loadWorld()
   await page.goto('/debug/capital')
   for (const id of ['ch', 'pt']) {
@@ -65,7 +67,8 @@ test('capital geometry stays accurate across zoom and country changes', async ({
   }
 })
 
-test('capital maps show neighboring countries beyond Europe', async ({ page }) => {
+test('capital maps show neighboring countries beyond Europe', async ({ page }, info) => {
+  test.skip(info.project.name !== 'desktop', 'Country context geometry is viewport-independent')
   const world = await loadWorld()
   await page.goto('/debug/capital')
   for (const [id, neighbor] of [['ug', 'Tanzania'], ['ge', 'Turkey']] as const) {
@@ -80,14 +83,16 @@ test('capital maps show neighboring countries beyond Europe', async ({ page }) =
   }
 })
 
-test('a failed capital-map download displays an error', async ({ page }) => {
+test('a failed capital-map download displays an error', async ({ page }, info) => {
+  test.skip(info.project.name !== 'desktop', 'Module download failure is viewport-independent')
   await page.route(/\/src\/map\/CapitalMap\.tsx(?:\?.*)?$/, route => route.abort())
   await page.goto('/debug/capital')
   await expect(page.getByRole('alert')).toContainText('map')
   await expect(page.locator('.capital-map-svg')).toHaveCount(0)
 })
 
-test('capital map is loaded on demand and shows a loading state', async ({ page }) => {
+test('capital map is loaded on demand and shows a loading state', async ({ page }, info) => {
+  test.skip(info.project.name !== 'desktop', 'Lazy loading is viewport-independent')
   let release!: () => void
   const pending = new Promise<void>(resolve => { release = resolve })
   let requests = 0
@@ -270,7 +275,7 @@ test('new capital maps support misses and successes without changing saved progr
   await page.addInitScript(() => localStorage.setItem('terradeck:save:v1', 'untouched-save'))
   await page.goto('/debug/capital')
   for (const id of ['pt', 'cz', 'sk', 'hu', 'pl', 'nl', 'be', 'dk', 'se', 'no', 'fi', 'ie', 'gb', 'is', 'ee', 'lv', 'lt', 'gr', 'si', 'hr', 'ba', 'rs', 'ro', 'bg', 'ua',
-    'ma', 'dz', 'tn', 'ug', 'mr', 'rw', 'zm', 'zw', 'ml', 'bf', 'ne', 'td', 'ng', 'gh', 'tg', 'et', 'ke', 'am', 'ge', 'bw']) {
+    'ma', 'dz', 'tn', 'ug', 'mr', 'rw', 'zm', 'zw', 'ml', 'bf', 'ne', 'td', 'ng', 'gh', 'tg', 'et', 'ke', 'am', 'ge', 'bw'].filter(includeCapital)) {
     const capital = CAPITALS.find(entry => entry.countryId === id)!
     await page.locator('.capital-debug-selector select').selectOption(id)
     await placePin(page, id, [capital.coordinates[0] + 0.6, capital.coordinates[1]])
@@ -292,7 +297,7 @@ test('latest European and Asian capital maps support misses and successes', asyn
   await page.goto('/debug/capital')
   const world = await loadWorld()
   for (const id of ['lu', 'mk', 'al', 'me', 'md', 'by', 'af', 'pk', 'in', 'np', 'bt', 'bd', 'cn', 'mn', 'kr', 'vn', 'la', 'kh', 'th', 'mm',
-    'ir', 'iq', 'jo', 'tr', 'sa', 'om', 'qa', 'ae', 'az', 'uz']) {
+    'ir', 'iq', 'jo', 'tr', 'sa', 'om', 'qa', 'ae', 'az', 'uz'].filter(includeCapital)) {
     const capital = CAPITALS.find(entry => entry.countryId === id)!
     const feature = capitalMapFeature(world.mainland.get(COUNTRY_BY_ID[id]!.mapName)!)
     const projection = capitalMapProjection(feature)
@@ -320,7 +325,7 @@ test('area-ranked capital maps support misses and successes', async ({ page }) =
   await page.goto('/debug/capital')
   const world = await loadWorld()
   for (const id of ['ru', 'ca', 'us', 'br', 'au', 'ar', 'kz', 'cd', 'mx', 'sd', 'ly', 'pe', 'co', 'tz', 've',
-    'na', 'mz', 'cl', 'cf', 'ss', 'mg', 'tm', 'cm', 'pg', 'py', 'jp', 'ph', 'cg', 'ec', 'nz']) {
+    'na', 'mz', 'cl', 'cf', 'ss', 'mg', 'tm', 'cm', 'pg', 'py', 'jp', 'ph', 'cg', 'ec', 'nz'].filter(includeCapital)) {
     const capital = CAPITALS.find(entry => entry.countryId === id)!
     const feature = capitalMapFeature(world.mainland.get(COUNTRY_BY_ID[id]!.mapName)!)
     const projection = capitalMapProjection(feature)

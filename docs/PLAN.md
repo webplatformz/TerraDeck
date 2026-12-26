@@ -102,6 +102,12 @@ See [maps and content](decisions/maps-and-content.md) and
   content checks; it is not a Vitest suite.
 - `npm run test:e2e` uses Playwright with desktop and iPhone-sized touch projects.
   Both currently run Chromium/Chrome: iPhone emulation is not a Safari test.
+  Layout, interaction and language-sensitive checks run across both projects;
+  selected viewport-independent checks run once, and some bilingual checks pair
+  English with desktop and German with mobile.
+- Capital browser checks exercise representative countries by default; unit checks
+  still cover every capital's data, assets and geography. Set
+  `E2E_ALL_CAPITALS=1` to exercise every supported capital in the browser loops.
 - Use the smallest relevant checks, plus lint/build when code changes require them.
   Existing commands are in `package.json`; CI is in `.github/workflows/`.
 - Emulation covers automated layout and interaction checks, but does not prove

@@ -2,7 +2,8 @@ import { expect, test } from '@playwright/test'
 import jsQR from 'jsqr'
 
 for (const language of ['en', 'de']) {
-  test(`Info QR with center logo decodes the exact public URL in ${language}`, async ({ page }) => {
+  test(`Info QR with center logo decodes the exact public URL in ${language}`, async ({ page }, info) => {
+    test.skip((language === 'de') !== (info.project.name === 'iphone-16'), 'Cover each locale on one viewport')
     await page.addInitScript(language => {
       localStorage.setItem('terradeck:lang', language)
       localStorage.setItem('terradeck:project-notice', '1')

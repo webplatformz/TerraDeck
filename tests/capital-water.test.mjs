@@ -45,6 +45,21 @@ function nearestRiverKm(point, geometry) {
   return nearest
 }
 
+test('every capital has a country map and an on-screen projected location', async () => {
+  const world = await loadWorld()
+  for (const capital of CAPITALS) {
+    const country = COUNTRY_BY_ID[capital.countryId]
+    assert.ok(country, capital.countryId)
+    const mainland = world.mainland.get(country.mapName)
+    assert.ok(mainland, `${capital.countryId}: country map missing`)
+    const feature = capitalMapFeature(mainland)
+    const point = capitalMapProjection(feature)([...capital.coordinates])
+    assert.ok(point && point.every(Number.isFinite)
+      && point[0] >= 0 && point[0] <= 600 && point[1] >= 0 && point[1] <= 480,
+    `${capital.countryId}: capital offscreen`)
+  }
+})
+
 test('major rivers and lakes remain available across all capital maps', () => {
   const expected = {
     ch: ['Aare', 'Zürichsee', 'Vierwaldstättersee'],
