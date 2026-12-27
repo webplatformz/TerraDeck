@@ -1,8 +1,30 @@
 import type { GameState } from '../domain/types'
 import type { ProgressRepository } from './ProgressRepository'
 import { parseGameState } from './validate'
+import { BACKUP_RECOVERY_KEY, recoverInterruptedRestore } from './backupRecovery'
 
 export const STORAGE_KEY = 'terradeck:save:v1'
+
+export class UnsupportedSaveVersionError extends Error {
+  constructor() {
+    super('This progress was created by a newer version and has been preserved.')
+    this.name = 'UnsupportedSaveVersionError'
+  }
+}
+
+function assertSupportedVersion(raw: string | null): void {
+  if (raw === null) return
+  let value: unknown
+  try {
+    value = JSON.parse(raw)
+  } catch {
+    return
+  }
+  if (typeof value === 'object' && value !== null && !Array.isArray(value) &&
+      'schemaVersion' in value && typeof value.schemaVersion === 'number' && value.schemaVersion > 1) {
+    throw new UnsupportedSaveVersionError()
+  }
+}
 
 export class LocalStorageRepository implements ProgressRepository {
   private memory: GameState | null = null
@@ -13,6 +35,10 @@ export class LocalStorageRepository implements ProgressRepository {
     private readonly storage?: Storage,
     private readonly key: string = STORAGE_KEY,
   ) {}
+
+  hasUnavailableStorage(): boolean {
+    return this.storageUnavailable
+  }
 
   async load(): Promise<GameState | null> {
     if (this.storageUnavailable) return this.memory
@@ -25,36 +51,64 @@ export class LocalStorageRepository implements ProgressRepository {
       return null
     }
     if (raw === null) return null
+    assertSupportedVersion(raw)
     const state = this.parse(raw)
     if (!state) this.backupCorrupt(raw)
     return state
   }
 
   async save(state: GameState): Promise<void> {
-    this.memory = state
+    if (this.storageUnavailable) {
+      this.memory = state
+      return
+    }
     try {
+      assertSupportedVersion(this.getStorage().getItem(this.key))
       this.getStorage().setItem(this.key, JSON.stringify(state))
     } catch (err) {
+      if (err instanceof UnsupportedSaveVersionError) throw err
       this.storageUnavailable = true
       // Quota exceeded or storage disabled (e.g. some private modes): keep playing in memory.
       console.warn('TerraDeck: could not save progress', err)
     }
+    this.memory = state
   }
 
   async clear(): Promise<void> {
-    this.memory = null
+    if (this.storageUnavailable) {
+      this.memory = null
+      return
+    }
     try {
+      assertSupportedVersion(this.getStorage().getItem(this.key))
       this.getStorage().removeItem(this.key)
     } catch (error) {
+      if (error instanceof UnsupportedSaveVersionError) throw error
       console.warn('TerraDeck: could not clear saved progress', error)
     }
+    this.memory = null
   }
 
   update(fallback: () => GameState, change: (state: GameState) => GameState, options?: { durable: boolean }): Promise<GameState> {
     const apply = async () => {
+      if (this.key === STORAGE_KEY && !this.storageUnavailable) {
+        let canReadRecovery = true
+        try {
+          this.getStorage().getItem(BACKUP_RECOVERY_KEY)
+        } catch (error) {
+          console.warn('TerraDeck: could not read backup recovery data', error)
+          canReadRecovery = false
+          this.storageUnavailable = true
+        }
+        if (canReadRecovery && recoverInterruptedRestore(this.getStorage()) && typeof window !== 'undefined') {
+          window.dispatchEvent(new Event('terradeck:backup-recovered'))
+        }
+      }
       let saved: GameState | null
       if (options?.durable) {
+        if (this.storageUnavailable) throw new Error('Persistent storage is unavailable.')
         const raw = this.getStorage().getItem(this.key)
+        assertSupportedVersion(raw)
         saved = raw === null ? null : this.parse(raw)
         if (raw !== null && !saved) throw new Error('Saved progress is unreadable and has been preserved.')
       } else saved = await this.load()
@@ -94,6 +148,9 @@ export class LocalStorageRepository implements ProgressRepository {
       void this.load().then(state => {
         this.memory = state
         listener(state)
+      }).catch((error: unknown) => {
+        console.error('TerraDeck: could not refresh saved progress', error)
+        listener(null)
       })
     }
     window.addEventListener('storage', onStorage)

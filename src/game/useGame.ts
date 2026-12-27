@@ -3,7 +3,7 @@ import { answerContinent, answerCountry, createInitialState, dismissChallenge, o
 import { DEBUG_CONFIG, DEFAULT_CONFIG } from '../domain/config'
 import type { ContinentId, GameState } from '../domain/types'
 import { ALL_COUNTRIES, ARCHIVED_COUNTRIES, COUNTRIES } from '../data/countries'
-import { LocalStorageRepository, STORAGE_KEY } from '../persistence/LocalStorageRepository'
+import { LocalStorageRepository, STORAGE_KEY, UnsupportedSaveVersionError } from '../persistence/LocalStorageRepository'
 import type { ProgressRepository } from '../persistence/ProgressRepository'
 import { prototypeState } from './prototypeState'
 import { useNow } from './useNow'
@@ -42,6 +42,7 @@ export function useGame() {
   const { screen, helpSection } = route
   const now = useNow(1000)
   const [storageError, setStorageError] = useState(false)
+  const [unsupportedSave, setUnsupportedSave] = useState(false)
   const [capitalError, setCapitalError] = useState(false)
   const capitalMutate = useCallback(async (change: (state: GameState) => GameState) => {
     setCapitalError(false)
@@ -51,6 +52,10 @@ export function useGame() {
       return next
     } catch (error) {
       console.error('TerraDeck: capital progress could not be saved', error)
+      if (error instanceof UnsupportedSaveVersionError) {
+        setUnsupportedSave(true)
+        setStorageError(true)
+      }
       setCapitalError(true)
       return undefined
     }
@@ -69,6 +74,7 @@ export function useGame() {
       return next
     }).catch((error: unknown) => {
       console.error('TerraDeck: could not update progress', error)
+      if (error instanceof UnsupportedSaveVersionError) setUnsupportedSave(true)
       setStorageError(true)
     }), [repository, freshState, config])
 
@@ -83,6 +89,7 @@ export function useGame() {
       setLoaded(true)
     }).catch((error: unknown) => {
       console.error('TerraDeck: could not initialize progress', error)
+      if (error instanceof UnsupportedSaveVersionError) setUnsupportedSave(true)
       setStorageError(true)
     })
     return () => {
@@ -233,6 +240,8 @@ export function useGame() {
     state,
     loaded,
     storageError,
+    unsupportedSave,
+    storageUnavailable: repository.hasUnavailableStorage(),
     capitalError,
     placeCapital,
     confirmCapital,

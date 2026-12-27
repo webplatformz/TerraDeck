@@ -285,7 +285,7 @@ test('blocked or full storage preserves session progress instead of rereading an
   const warning = mock.method(console, 'warn', () => {})
   try {
     const old = fresh()
-    const storage = { getItem: () => JSON.stringify(old), setItem() { throw new Error('quota') } }
+    const storage = { getItem: key => key === STORAGE_KEY ? JSON.stringify(old) : null, setItem() { throw new Error('quota') } }
     const repo = new LocalStorageRepository(storage)
     const first = await repo.update(fresh, state => encounter(state))
     const second = await repo.update(fresh, state => encounter(state))

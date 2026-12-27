@@ -1,6 +1,5 @@
 import { useTranslation } from 'react-i18next'
 import { AtlasBack } from '../components/AtlasBack'
-import { LanguageSelect } from '../components/LanguageSelect'
 import { RELEASES, releaseVersion } from '../data/releases'
 import type { Game } from '../game/useGame'
 
@@ -13,7 +12,6 @@ export function ReleaseNotes({ game }: { game: Game }) {
     <div className="release-notes">
       <div className="release-notes-bar">
         <AtlasBack onClick={() => game.navigate('home')} />
-        <LanguageSelect />
       </div>
       <header className="page-header">
         <p className="eyebrow">TerraDeck</p>

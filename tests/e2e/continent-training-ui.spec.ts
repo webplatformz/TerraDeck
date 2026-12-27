@@ -206,7 +206,17 @@ for (const correct of [true, false]) {
 
     const feedback = page.getByRole('status')
     await expect(feedback).toHaveClass(new RegExp(`training-feedback--${correct ? 'correct' : 'wrong'}`))
-    await expect(feedback.locator('[aria-hidden="true"]')).toHaveText(correct ? '✓' : '↙')
+    if (correct) await expect(feedback.locator('[aria-hidden="true"]')).toHaveText('✓')
+    else {
+      const arrow = feedback.locator('svg.direction-arrow')
+      await expect(arrow).toHaveAttribute('aria-hidden', 'true')
+      await expect(arrow.locator('path')).toHaveAttribute('transform', 'rotate(225 16 16)')
+      await expect(arrow.locator('path')).toHaveAttribute('fill', 'currentColor')
+      await expect(arrow).toHaveCSS('color', 'rgb(207, 90, 64)')
+      await expect(arrow).toHaveCSS('width', '26px')
+      await expect(feedback).toHaveCSS('width', '40px')
+      await expect(feedback).toHaveCSS('border-radius', '8px')
+    }
     if (!correct) await expect(feedback).toContainText(de ? 'weiter südwestlich' : 'farther southwest')
     await expect(feedback).toHaveCSS('position', 'absolute')
     await expect(feedback.locator('.training-feedback-copy')).toHaveCSS('clip-path', 'inset(50%)')

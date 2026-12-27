@@ -1,6 +1,5 @@
 import { Trans, useTranslation } from 'react-i18next'
 import { useState } from 'react'
-import { LanguageSelect } from '../components/LanguageSelect'
 import { PackArt } from '../components/PackArt'
 import { COUNTRIES } from '../data/countries'
 import { CAPITALS } from '../data/capitals'
@@ -46,7 +45,6 @@ export function Home({ game, training }: { game: Game; training: ContinentTraini
   return (
     <div className="home">
       <header className="home-header">
-        <LanguageSelect className="home-lang" />
         <p className="eyebrow">{t('home.eyebrow')}</p>
         <h1 className="wordmark">TerraDeck</h1>
       </header>

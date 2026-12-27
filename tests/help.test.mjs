@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { HELP_SECTIONS, mainHash, routeFromHash } from '../src/game/navigation.ts'
 import { noticeStore, NOTICE_STORAGE_KEY, NOTICE_VERSION } from '../src/persistence/noticeStore.ts'
-import { LocalStorageRepository, STORAGE_KEY } from '../src/persistence/LocalStorageRepository.ts'
+import { LocalStorageRepository, STORAGE_KEY, UnsupportedSaveVersionError } from '../src/persistence/LocalStorageRepository.ts'
 import { languageStore, LANGUAGE_STORAGE_KEY } from '../src/persistence/languageStore.ts'
 import { createInitialState } from '../src/domain/challenge.ts'
 import { DEFAULT_CONFIG } from '../src/domain/config.ts'
@@ -78,10 +78,32 @@ test('unavailable browser storage reports failure without blocking notice, langu
     assert.equal(await repository.load(), null)
     await repository.save(createInitialState(DEFAULT_CONFIG))
     await repository.clear()
-    assert.equal(warnings.mock.callCount(), 5)
+    assert.equal(warnings.mock.callCount(), 3)
   } finally {
     warnings.mock.restore()
   }
+})
+
+test('newer main saves are preserved on load, updates, direct saves and clear', async t => {
+  const descriptor = Object.getOwnPropertyDescriptor(globalThis, 'navigator')
+  Object.defineProperty(globalThis, 'navigator', {
+    configurable: true, value: { locks: { request: (_key, action) => action() } },
+  })
+  t.after(() => {
+    if (descriptor) Object.defineProperty(globalThis, 'navigator', descriptor)
+    else delete globalThis.navigator
+  })
+  const storage = memoryStorage()
+  const raw = JSON.stringify({ schemaVersion: 2, future: { progress: 'keep' } })
+  storage.setItem(STORAGE_KEY, raw)
+  const repository = new LocalStorageRepository(storage)
+  const fresh = () => createInitialState(DEFAULT_CONFIG)
+  await assert.rejects(repository.load(), UnsupportedSaveVersionError)
+  await assert.rejects(repository.update(fresh, state => state), UnsupportedSaveVersionError)
+  await assert.rejects(repository.update(fresh, state => state, { durable: true }), UnsupportedSaveVersionError)
+  await assert.rejects(repository.save(fresh()), UnsupportedSaveVersionError)
+  await assert.rejects(repository.clear(), UnsupportedSaveVersionError)
+  assert.equal(storage.getItem(STORAGE_KEY), raw)
 })
 
 test('bilingual help content covers every entry, the approved roster policy and source credits', () => {

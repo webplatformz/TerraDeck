@@ -35,7 +35,9 @@ Do not upload an unsigned file or use the debug signing key as the release uploa
 **Existing Pixel progress:** the debug build and Play-delivered build normally have
 different signing certificates. One cannot update the other in place. Do not uninstall
 the existing app without accepting loss of its local collection. Browser saves are
-separate. No automatic save-export/import feature is currently provided.
+separate. Manual JSON backup and restore is available in the web interface, but
+its file picker and download behavior in the Android wrapper must be tested on a
+real device before relying on it for migration.
 
 ## Device acceptance before upload
 
@@ -52,8 +54,9 @@ separate. No automatic save-export/import feature is currently provided.
 - Check all launcher icon densities, adaptive icon and splash on a real device.
   Existing launcher assets show the Capacitor placeholder logo; replace them with
   approved TerraDeck branding before a public release.
-- Uninstall/reinstall and backup/transfer expectations on supported devices; no
-  cross-device restore should be promised. Manufacturer behavior must be checked.
+- Uninstall/reinstall and manual file backup/restore expectations on supported
+  devices; do not promise transfer until picker, downloads and re-import have
+  passed real-device checks. Manufacturer behavior must be checked.
 
 ## Play Console checklist (requires account verification)
 
@@ -71,7 +74,7 @@ separate. No automatic save-export/import feature is currently provided.
   Families requirements; do not choose an age group merely to bypass policy.
 - Publish an accessible Android-specific privacy-policy URL. Existing web help
   describes GitHub Pages requests; bundled Android gameplay does not load Pages.
-  Accurately distinguish local WebView storage, no backup, external links and any
+  Accurately distinguish local WebView storage, manual backup, external links and any
   user-initiated sharing/reporting. Review applicable controller/contact obligations.
 - Supply an owner-approved public support contact. Do not reuse personal contact
   information from chat; no email is approved for publication.

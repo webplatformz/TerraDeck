@@ -49,7 +49,8 @@ draw rules, knowledge stages and compatibility with earlier pacing/mastery.
   the current counter and availability.
 - **Achievements:** 27 cosmetic badges across five categories, exact progress,
   earned dates and grouped quiet feedback.
-- **Help, releases and project information:** bilingual rules, scope, limitations,
+- **Settings, help, releases and project information:** language and manual JSON
+  backup/restore for the main save and Continent Training, plus bilingual rules, scope, limitations,
   corrections, privacy, source/licence notices and operator information.
   The first-visit notice has separate acknowledgement storage.
 

@@ -1,0 +1,40 @@
+{
+  "format": "terradeck-backup",
+  "version": 1,
+  "appVersion": "v1.20261226",
+  "exportedAt": "2026-12-27T12:00:00.000Z",
+  "main": {
+    "schemaVersion": 1,
+    "packs": 10,
+    "refillAt": null,
+    "progress": {
+      "fr": { "stamps": 2, "encounters": 2, "unlockedAt": 1798372800000 },
+      "ch": { "stamps": 1, "encounters": 1, "unlockedAt": null }
+    },
+    "recentIds": ["fr", "ch"],
+    "activeChallenge": null,
+    "achievements": {
+      "version": 1,
+      "encounters": 3,
+      "perfect": 3,
+      "visitors": 2,
+      "discovered": ["fr", "ch"],
+      "collected": ["fr"],
+      "stampedContinents": ["europe"],
+      "misses": {},
+      "recovered": false,
+      "scenic": false,
+      "wrongContinent": false,
+      "earned": { "first-visitor": { "at": 1798372800000, "target": 1, "acknowledged": true } }
+    },
+    "capitals": {
+      "version": 2,
+      "day": "2026-12-27",
+      "used": 0,
+      "revision": 1,
+      "found": { "fr": 1798372800000 },
+      "searches": {}
+    }
+  },
+  "training": null
+}

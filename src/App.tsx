@@ -32,12 +32,12 @@ function MainApp() {
   const [noticeSessionOnly, setNoticeSessionOnly] = useState(false)
   const { screen } = game
 
-  if (!game.loaded) return <div className="app" aria-busy={!game.storageError}>{game.storageError && <p role="alert">{t('achievements.storageError')}</p>}</div>
+  if (!game.loaded) return <div className="app" aria-busy={!game.storageError}>{game.storageError && <p role="alert">{t(game.unsupportedSave ? 'achievements.unsupportedSave' : 'achievements.storageError')}</p>}</div>
 
   return (
     <div className={`app${screen === 'expedition' || screen === 'daily' || screen === 'training' ? ' app--full' : ''}`}>
       {noticeSessionOnly && <p className="notice-storage-hint" role="status">{t('notice.sessionOnly')}</p>}
-      {game.storageError && <p className="notice-storage-hint" role="alert">{t('achievements.storageError')}</p>}
+      {game.storageError && <p className="notice-storage-hint" role="alert">{t(game.unsupportedSave ? 'achievements.unsupportedSave' : 'achievements.storageError')}</p>}
       {game.singleTabOnly && <p className="notice-storage-hint" role="status">{t('achievements.singleTab')}</p>}
       <RosterNotice game={game} />
       {game.state.dailyTours?.recoveryNotice && !game.state.dailyTours.blocked && (

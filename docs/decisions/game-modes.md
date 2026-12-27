@@ -45,7 +45,8 @@
   Wrong-direction badges remain for 1.8 seconds, or until another country is chosen.
   Badges and wrong-country colors fade during the final 35% of their existing
   lifetime, unless reduced motion is requested. Wrong colors return to the
-  country's previous state; correctly placed countries remain green.
+  country's previous state; correctly placed countries remain green. Direction
+  indicators share the capital finder's filled arrow and dark badge.
 
 ## Capital discovery pilot
 
@@ -76,7 +77,7 @@
 - A great-circle distance of at most 25 km counts, independent of zoom, borders
   and screen size. Country hit testing and ocean snapping are not used.
   Misses retain their pin and show an eight-way direction in the displayed map
-  projection. A red top-right arrow pulses gently, with a localized accessible label
+  projection. A red top-right filled vector arrow pulses gently, with a localized accessible label
   and no animation for reduced motion. Zoom/pan and keyboard pin adjustment
   support precise placement.
 - `/debug/capital` provides a country selector and the same finder presentation

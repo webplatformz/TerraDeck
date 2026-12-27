@@ -25,8 +25,8 @@ there is no need to load every topic for every task.
 - Keep country learning separate from cosmetic rarity and achievements.
 - Preserve compatible progress and stable published IDs. Main saves, training and
   daily-tour extensions have different recovery behavior; do not generalize one
-  store's policy to all data. The main loader's newer-version limitation is
-  explicit in [saved data](decisions/saved-data.md#main-save-loading).
+  store's policy to all data. Main-save version protection and recovery are described in
+  [saved data](decisions/saved-data.md#main-save-loading).
 - Keep EN/DE content aligned, respect accessibility/reduced motion and maintain
   bundled source/licence information. Technical checks do not establish legal clearance.
 - Release wording approval is scoped to that draft and never grants publication

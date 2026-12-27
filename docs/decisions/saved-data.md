@@ -17,16 +17,33 @@
   and, wherever possible, an explicit, retry-safe migration separate from game rules.
   Preserve original saves and verify affected legacy saves with focused tests.
 - Preserve unsupported newer saves without overwriting them or silently resetting
-  progress; report incompatibility when no safe migration exists. This is a required
-  safeguard before introducing an incompatible main-save version, not a claim that
-  the current v1 loader already provides it.
+  progress; report incompatibility when no safe migration exists.
 - Contributor instructions live in [`.github/copilot-instructions.md`](../../.github/copilot-instructions.md).
 
 ## Main-save loading
 
 - `src/persistence/LocalStorageRepository.ts` stores progress under `terradeck:save:v1` per origin. Invalid main saves are backed up best-effort and removed before fallback initialization; storage failures permit logged in-memory play, not a durable-save guarantee.
-- The current validator accepts only main schema 1 and does not distinguish an unsupported newer main schema from invalid data. Preserving newer main schemas is a required safeguard before introducing an incompatible version, not an implemented capability of this loader.
+- Main schemas newer than 1 are reported as incompatible and retained without
+  initialization, overwrite or deletion. Other invalid saves still use the
+  existing best-effort corrupt-save recovery.
 - Continent Training has a separate store that preserves unreadable data; see [game modes](game-modes.md#continent-training). Daily-tour recovery is scoped below, not a whole-save reset.
+
+## Manual backup
+
+- Settings offers a versioned JSON export and confirmed replacement restore of
+  the main save and separate training data. Language, notice acknowledgement and
+  demo saves are excluded. There is no account, upload, merge or automatic sync.
+- Validate before writing and retain the original raw records locally. A recovery
+  journal rolls back an interrupted or failed two-key restore before normal main
+  save initialization; an unreadable or unwritable journal blocks initialization
+  rather than silently accepting a partial restore. The last previous records
+  remain locally under `terradeck:backup:previous:v1`.
+- Backups use the existing main mutation lock, but other open tabs are not
+  coordinated for restore, as requested. The interface warns about them. Export
+  and restore require Web Locks, and neither is offered in demo mode.
+- The backup envelope version is independent of main and extension versions.
+  Unknown fields are retained and unsupported formats are refused. File storage
+  and cloud providers remain separate from parsing and restoring the format.
 
 ## Roster transition
 

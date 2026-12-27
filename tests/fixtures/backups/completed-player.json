@@ -1,0 +1,5370 @@
+{
+  "format": "terradeck-backup",
+  "version": 1,
+  "appVersion": "v1.20261226",
+  "exportedAt": "2026-12-26T12:03:42.000Z",
+  "main": {
+    "schemaVersion": 1,
+    "packs": 10,
+    "refillAt": null,
+    "progress": {
+      "fr": {
+        "stamps": 2,
+        "encounters": 5,
+        "unlockedAt": 1792720802000,
+        "discoveredAt": 1792717200000
+      },
+      "it": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792722602000,
+        "discoveredAt": 1792721700000
+      },
+      "no": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792724402000,
+        "discoveredAt": 1792723500000
+      },
+      "ch": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792726202000,
+        "discoveredAt": 1792725300000
+      },
+      "jp": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792728002000,
+        "discoveredAt": 1792727100000
+      },
+      "in": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792729802000,
+        "discoveredAt": 1792728900000
+      },
+      "vn": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792731602000,
+        "discoveredAt": 1792730700000
+      },
+      "np": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792733402000,
+        "discoveredAt": 1792732500000
+      },
+      "eg": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792735202000,
+        "discoveredAt": 1792734300000
+      },
+      "ke": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792737002000,
+        "discoveredAt": 1792736100000
+      },
+      "ma": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792738802000,
+        "discoveredAt": 1792737900000
+      },
+      "mg": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792740602000,
+        "discoveredAt": 1792739700000
+      },
+      "ca": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792742402000,
+        "discoveredAt": 1792741500000
+      },
+      "mx": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792744202000,
+        "discoveredAt": 1792743300000
+      },
+      "cu": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792746002000,
+        "discoveredAt": 1792745100000
+      },
+      "br": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792747802000,
+        "discoveredAt": 1792746900000
+      },
+      "pe": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792749602000,
+        "discoveredAt": 1792748700000
+      },
+      "cl": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792751402000,
+        "discoveredAt": 1792750500000
+      },
+      "au": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792753202000,
+        "discoveredAt": 1792752300000
+      },
+      "nz": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792755002000,
+        "discoveredAt": 1792754100000
+      },
+      "de": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792756802000,
+        "discoveredAt": 1792755900000
+      },
+      "es": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792758602000,
+        "discoveredAt": 1792757700000
+      },
+      "gb": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792760402000,
+        "discoveredAt": 1792759500000
+      },
+      "gr": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792762202000,
+        "discoveredAt": 1792761300000
+      },
+      "cn": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792764002000,
+        "discoveredAt": 1792763100000
+      },
+      "kr": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792765802000,
+        "discoveredAt": 1792764900000
+      },
+      "id": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792767602000,
+        "discoveredAt": 1792766700000
+      },
+      "bt": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792769402000,
+        "discoveredAt": 1792768500000
+      },
+      "dz": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792771202000,
+        "discoveredAt": 1792770300000
+      },
+      "gh": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792773002000,
+        "discoveredAt": 1792772100000
+      },
+      "na": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792774802000,
+        "discoveredAt": 1792773900000
+      },
+      "ls": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792776602000,
+        "discoveredAt": 1792775700000
+      },
+      "us": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792778402000,
+        "discoveredAt": 1792777500000
+      },
+      "cr": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792780202000,
+        "discoveredAt": 1792779300000
+      },
+      "jm": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792782002000,
+        "discoveredAt": 1792781100000
+      },
+      "ar": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792783802000,
+        "discoveredAt": 1792782900000
+      },
+      "bo": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792785602000,
+        "discoveredAt": 1792784700000
+      },
+      "uy": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792787402000,
+        "discoveredAt": 1792786500000
+      },
+      "fj": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792789202000,
+        "discoveredAt": 1792788300000
+      },
+      "vu": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792791002000,
+        "discoveredAt": 1792790100000
+      },
+      "ae": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792792802000,
+        "discoveredAt": 1792791900000
+      },
+      "af": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792794602000,
+        "discoveredAt": 1792793700000
+      },
+      "al": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792796402000,
+        "discoveredAt": 1792795500000
+      },
+      "am": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792798202000,
+        "discoveredAt": 1792797300000
+      },
+      "ao": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792800002000,
+        "discoveredAt": 1792799100000
+      },
+      "at": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792801802000,
+        "discoveredAt": 1792800900000
+      },
+      "az": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792803602000,
+        "discoveredAt": 1792802700000
+      },
+      "ba": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792805402000,
+        "discoveredAt": 1792804500000
+      },
+      "bd": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792807202000,
+        "discoveredAt": 1792806300000
+      },
+      "be": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792809002000,
+        "discoveredAt": 1792808100000
+      },
+      "bf": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792810802000,
+        "discoveredAt": 1792809900000
+      },
+      "bg": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792812602000,
+        "discoveredAt": 1792811700000
+      },
+      "bi": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792814402000,
+        "discoveredAt": 1792813500000
+      },
+      "bj": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792816202000,
+        "discoveredAt": 1792815300000
+      },
+      "bn": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792818002000,
+        "discoveredAt": 1792817100000
+      },
+      "bs": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792819802000,
+        "discoveredAt": 1792818900000
+      },
+      "bw": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792821602000,
+        "discoveredAt": 1792820700000
+      },
+      "by": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792823402000,
+        "discoveredAt": 1792822500000
+      },
+      "bz": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792825202000,
+        "discoveredAt": 1792824300000
+      },
+      "cd": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792827002000,
+        "discoveredAt": 1792826100000
+      },
+      "cf": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792828802000,
+        "discoveredAt": 1792827900000
+      },
+      "cg": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792830602000,
+        "discoveredAt": 1792829700000
+      },
+      "ci": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792832402000,
+        "discoveredAt": 1792831500000
+      },
+      "cm": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792834202000,
+        "discoveredAt": 1792833300000
+      },
+      "co": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792836002000,
+        "discoveredAt": 1792835100000
+      },
+      "cv": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792837802000,
+        "discoveredAt": 1792836900000
+      },
+      "cy": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792839602000,
+        "discoveredAt": 1792838700000
+      },
+      "cz": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792841402000,
+        "discoveredAt": 1792840500000
+      },
+      "dj": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792843202000,
+        "discoveredAt": 1792842300000
+      },
+      "dk": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792845002000,
+        "discoveredAt": 1792844100000
+      },
+      "do": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792846802000,
+        "discoveredAt": 1792845900000
+      },
+      "ec": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792848602000,
+        "discoveredAt": 1792847700000
+      },
+      "ee": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792850402000,
+        "discoveredAt": 1792849500000
+      },
+      "er": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792852202000,
+        "discoveredAt": 1792851300000
+      },
+      "et": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792854002000,
+        "discoveredAt": 1792853100000
+      },
+      "fi": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792855802000,
+        "discoveredAt": 1792854900000
+      },
+      "ga": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792857602000,
+        "discoveredAt": 1792856700000
+      },
+      "ge": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792859402000,
+        "discoveredAt": 1792858500000
+      },
+      "gm": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792861202000,
+        "discoveredAt": 1792860300000
+      },
+      "gn": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792863002000,
+        "discoveredAt": 1792862100000
+      },
+      "gq": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792864802000,
+        "discoveredAt": 1792863900000
+      },
+      "gt": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792866602000,
+        "discoveredAt": 1792865700000
+      },
+      "gw": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792868402000,
+        "discoveredAt": 1792867500000
+      },
+      "gy": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792870202000,
+        "discoveredAt": 1792869300000
+      },
+      "hn": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792872002000,
+        "discoveredAt": 1792871100000
+      },
+      "hr": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792873802000,
+        "discoveredAt": 1792872900000
+      },
+      "ht": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792875602000,
+        "discoveredAt": 1792874700000
+      },
+      "hu": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792877402000,
+        "discoveredAt": 1792876500000
+      },
+      "ie": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792879202000,
+        "discoveredAt": 1792878300000
+      },
+      "il": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792881002000,
+        "discoveredAt": 1792880100000
+      },
+      "iq": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792882802000,
+        "discoveredAt": 1792881900000
+      },
+      "ir": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792884602000,
+        "discoveredAt": 1792883700000
+      },
+      "is": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792886402000,
+        "discoveredAt": 1792885500000
+      },
+      "jo": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792888202000,
+        "discoveredAt": 1792887300000
+      },
+      "kg": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792890002000,
+        "discoveredAt": 1792889100000
+      },
+      "kh": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792891802000,
+        "discoveredAt": 1792890900000
+      },
+      "kp": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792893602000,
+        "discoveredAt": 1792892700000
+      },
+      "kw": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792895402000,
+        "discoveredAt": 1792894500000
+      },
+      "kz": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792897202000,
+        "discoveredAt": 1792896300000
+      },
+      "la": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792899002000,
+        "discoveredAt": 1792898100000
+      },
+      "lb": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792900802000,
+        "discoveredAt": 1792899900000
+      },
+      "lk": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792902602000,
+        "discoveredAt": 1792901700000
+      },
+      "lr": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792904402000,
+        "discoveredAt": 1792903500000
+      },
+      "lt": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792906202000,
+        "discoveredAt": 1792905300000
+      },
+      "lu": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792908002000,
+        "discoveredAt": 1792907100000
+      },
+      "lv": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792909802000,
+        "discoveredAt": 1792908900000
+      },
+      "ly": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792911602000,
+        "discoveredAt": 1792910700000
+      },
+      "md": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792913402000,
+        "discoveredAt": 1792912500000
+      },
+      "me": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792915202000,
+        "discoveredAt": 1792914300000
+      },
+      "mk": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792917002000,
+        "discoveredAt": 1792916100000
+      },
+      "ml": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792918802000,
+        "discoveredAt": 1792917900000
+      },
+      "mm": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792920602000,
+        "discoveredAt": 1792919700000
+      },
+      "mn": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792922402000,
+        "discoveredAt": 1792921500000
+      },
+      "mr": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792924202000,
+        "discoveredAt": 1792923300000
+      },
+      "mw": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792926002000,
+        "discoveredAt": 1792925100000
+      },
+      "my": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792927802000,
+        "discoveredAt": 1792926900000
+      },
+      "mz": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792929602000,
+        "discoveredAt": 1792928700000
+      },
+      "ne": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792931402000,
+        "discoveredAt": 1792930500000
+      },
+      "ng": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792933202000,
+        "discoveredAt": 1792932300000
+      },
+      "ni": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792935002000,
+        "discoveredAt": 1792934100000
+      },
+      "nl": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792936802000,
+        "discoveredAt": 1792935900000
+      },
+      "om": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792938602000,
+        "discoveredAt": 1792937700000
+      },
+      "pa": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792940402000,
+        "discoveredAt": 1792939500000
+      },
+      "pg": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792942202000,
+        "discoveredAt": 1792941300000
+      },
+      "ph": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792944002000,
+        "discoveredAt": 1792943100000
+      },
+      "pk": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792945802000,
+        "discoveredAt": 1792944900000
+      },
+      "pl": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792947602000,
+        "discoveredAt": 1792946700000
+      },
+      "ps": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792949402000,
+        "discoveredAt": 1792948500000
+      },
+      "pt": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792951202000,
+        "discoveredAt": 1792950300000
+      },
+      "py": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792953002000,
+        "discoveredAt": 1792952100000
+      },
+      "qa": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792954802000,
+        "discoveredAt": 1792953900000
+      },
+      "ro": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792956602000,
+        "discoveredAt": 1792955700000
+      },
+      "rs": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792958402000,
+        "discoveredAt": 1792957500000
+      },
+      "ru": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792960202000,
+        "discoveredAt": 1792959300000
+      },
+      "rw": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792962002000,
+        "discoveredAt": 1792961100000
+      },
+      "sa": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792963802000,
+        "discoveredAt": 1792962900000
+      },
+      "sb": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792965602000,
+        "discoveredAt": 1792964700000
+      },
+      "sd": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792967402000,
+        "discoveredAt": 1792966500000
+      },
+      "se": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792969202000,
+        "discoveredAt": 1792968300000
+      },
+      "si": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792971002000,
+        "discoveredAt": 1792970100000
+      },
+      "sk": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792972802000,
+        "discoveredAt": 1792971900000
+      },
+      "sl": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792974602000,
+        "discoveredAt": 1792973700000
+      },
+      "sn": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792976402000,
+        "discoveredAt": 1792975500000
+      },
+      "so": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792978202000,
+        "discoveredAt": 1792977300000
+      },
+      "sr": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792980002000,
+        "discoveredAt": 1792979100000
+      },
+      "ss": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792981802000,
+        "discoveredAt": 1792980900000
+      },
+      "sv": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792983602000,
+        "discoveredAt": 1792982700000
+      },
+      "sy": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792985402000,
+        "discoveredAt": 1792984500000
+      },
+      "sz": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792987202000,
+        "discoveredAt": 1792986300000
+      },
+      "td": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792989002000,
+        "discoveredAt": 1792988100000
+      },
+      "tg": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792990802000,
+        "discoveredAt": 1792989900000
+      },
+      "th": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792992602000,
+        "discoveredAt": 1792991700000
+      },
+      "tj": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792994402000,
+        "discoveredAt": 1792993500000
+      },
+      "tl": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792996202000,
+        "discoveredAt": 1792995300000
+      },
+      "tm": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792998002000,
+        "discoveredAt": 1792997100000
+      },
+      "tn": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1792999802000,
+        "discoveredAt": 1792998900000
+      },
+      "tr": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793001602000,
+        "discoveredAt": 1793000700000
+      },
+      "tt": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793003402000,
+        "discoveredAt": 1793002500000
+      },
+      "tz": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793005202000,
+        "discoveredAt": 1793004300000
+      },
+      "ua": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793007002000,
+        "discoveredAt": 1793006100000
+      },
+      "ug": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793008802000,
+        "discoveredAt": 1793007900000
+      },
+      "uz": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793010602000,
+        "discoveredAt": 1793009700000
+      },
+      "ve": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793012402000,
+        "discoveredAt": 1793011500000
+      },
+      "ws": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793014202000,
+        "discoveredAt": 1793013300000
+      },
+      "ye": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793016002000,
+        "discoveredAt": 1793015100000
+      },
+      "za": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793017802000,
+        "discoveredAt": 1793016900000
+      },
+      "zm": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793019602000,
+        "discoveredAt": 1793018700000
+      },
+      "zw": {
+        "stamps": 2,
+        "encounters": 2,
+        "unlockedAt": 1793021402000,
+        "discoveredAt": 1793020500000
+      }
+    },
+    "recentIds": [
+      "tz",
+      "ua",
+      "ug",
+      "uz",
+      "ve",
+      "ws",
+      "ye",
+      "za",
+      "zm",
+      "zw"
+    ],
+    "activeChallenge": null,
+    "achievements": {
+      "version": 1,
+      "encounters": 339,
+      "perfect": 336,
+      "visitors": 168,
+      "discovered": [
+        "fr",
+        "it",
+        "no",
+        "ch",
+        "jp",
+        "in",
+        "vn",
+        "np",
+        "eg",
+        "ke",
+        "ma",
+        "mg",
+        "ca",
+        "mx",
+        "cu",
+        "br",
+        "pe",
+        "cl",
+        "au",
+        "nz",
+        "de",
+        "es",
+        "gb",
+        "gr",
+        "cn",
+        "kr",
+        "id",
+        "bt",
+        "dz",
+        "gh",
+        "na",
+        "ls",
+        "us",
+        "cr",
+        "jm",
+        "ar",
+        "bo",
+        "uy",
+        "fj",
+        "vu",
+        "ae",
+        "af",
+        "al",
+        "am",
+        "ao",
+        "at",
+        "az",
+        "ba",
+        "bd",
+        "be",
+        "bf",
+        "bg",
+        "bi",
+        "bj",
+        "bn",
+        "bs",
+        "bw",
+        "by",
+        "bz",
+        "cd",
+        "cf",
+        "cg",
+        "ci",
+        "cm",
+        "co",
+        "cv",
+        "cy",
+        "cz",
+        "dj",
+        "dk",
+        "do",
+        "ec",
+        "ee",
+        "er",
+        "et",
+        "fi",
+        "ga",
+        "ge",
+        "gm",
+        "gn",
+        "gq",
+        "gt",
+        "gw",
+        "gy",
+        "hn",
+        "hr",
+        "ht",
+        "hu",
+        "ie",
+        "il",
+        "iq",
+        "ir",
+        "is",
+        "jo",
+        "kg",
+        "kh",
+        "kp",
+        "kw",
+        "kz",
+        "la",
+        "lb",
+        "lk",
+        "lr",
+        "lt",
+        "lu",
+        "lv",
+        "ly",
+        "md",
+        "me",
+        "mk",
+        "ml",
+        "mm",
+        "mn",
+        "mr",
+        "mw",
+        "my",
+        "mz",
+        "ne",
+        "ng",
+        "ni",
+        "nl",
+        "om",
+        "pa",
+        "pg",
+        "ph",
+        "pk",
+        "pl",
+        "ps",
+        "pt",
+        "py",
+        "qa",
+        "ro",
+        "rs",
+        "ru",
+        "rw",
+        "sa",
+        "sb",
+        "sd",
+        "se",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sr",
+        "ss",
+        "sv",
+        "sy",
+        "sz",
+        "td",
+        "tg",
+        "th",
+        "tj",
+        "tl",
+        "tm",
+        "tn",
+        "tr",
+        "tt",
+        "tz",
+        "ua",
+        "ug",
+        "uz",
+        "ve",
+        "ws",
+        "ye",
+        "za",
+        "zm",
+        "zw"
+      ],
+      "collected": [
+        "fr",
+        "it",
+        "no",
+        "ch",
+        "jp",
+        "in",
+        "vn",
+        "np",
+        "eg",
+        "ke",
+        "ma",
+        "mg",
+        "ca",
+        "mx",
+        "cu",
+        "br",
+        "pe",
+        "cl",
+        "au",
+        "nz",
+        "de",
+        "es",
+        "gb",
+        "gr",
+        "cn",
+        "kr",
+        "id",
+        "bt",
+        "dz",
+        "gh",
+        "na",
+        "ls",
+        "us",
+        "cr",
+        "jm",
+        "ar",
+        "bo",
+        "uy",
+        "fj",
+        "vu",
+        "ae",
+        "af",
+        "al",
+        "am",
+        "ao",
+        "at",
+        "az",
+        "ba",
+        "bd",
+        "be",
+        "bf",
+        "bg",
+        "bi",
+        "bj",
+        "bn",
+        "bs",
+        "bw",
+        "by",
+        "bz",
+        "cd",
+        "cf",
+        "cg",
+        "ci",
+        "cm",
+        "co",
+        "cv",
+        "cy",
+        "cz",
+        "dj",
+        "dk",
+        "do",
+        "ec",
+        "ee",
+        "er",
+        "et",
+        "fi",
+        "ga",
+        "ge",
+        "gm",
+        "gn",
+        "gq",
+        "gt",
+        "gw",
+        "gy",
+        "hn",
+        "hr",
+        "ht",
+        "hu",
+        "ie",
+        "il",
+        "iq",
+        "ir",
+        "is",
+        "jo",
+        "kg",
+        "kh",
+        "kp",
+        "kw",
+        "kz",
+        "la",
+        "lb",
+        "lk",
+        "lr",
+        "lt",
+        "lu",
+        "lv",
+        "ly",
+        "md",
+        "me",
+        "mk",
+        "ml",
+        "mm",
+        "mn",
+        "mr",
+        "mw",
+        "my",
+        "mz",
+        "ne",
+        "ng",
+        "ni",
+        "nl",
+        "om",
+        "pa",
+        "pg",
+        "ph",
+        "pk",
+        "pl",
+        "ps",
+        "pt",
+        "py",
+        "qa",
+        "ro",
+        "rs",
+        "ru",
+        "rw",
+        "sa",
+        "sb",
+        "sd",
+        "se",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sr",
+        "ss",
+        "sv",
+        "sy",
+        "sz",
+        "td",
+        "tg",
+        "th",
+        "tj",
+        "tl",
+        "tm",
+        "tn",
+        "tr",
+        "tt",
+        "tz",
+        "ua",
+        "ug",
+        "uz",
+        "ve",
+        "ws",
+        "ye",
+        "za",
+        "zm",
+        "zw"
+      ],
+      "stampedContinents": [
+        "europe",
+        "asia",
+        "africa",
+        "north-america",
+        "south-america",
+        "oceania"
+      ],
+      "misses": {
+        "fr": 3
+      },
+      "recovered": true,
+      "scenic": true,
+      "wrongContinent": true,
+      "earned": {
+        "first-encounter": {
+          "at": 1792717201000,
+          "acknowledged": true,
+          "target": 1
+        },
+        "wrong-continent": {
+          "at": 1792717201000,
+          "acknowledged": true,
+          "target": 1
+        },
+        "first-visitor": {
+          "at": 1792719902000,
+          "acknowledged": true,
+          "target": 1
+        },
+        "recovery": {
+          "at": 1792719902000,
+          "acknowledged": true,
+          "target": 1
+        },
+        "first-card": {
+          "at": 1792720802000,
+          "acknowledged": true,
+          "target": 1
+        },
+        "scenic-route": {
+          "at": 1792720802000,
+          "acknowledged": true,
+          "target": 1
+        },
+        "perfect-5": {
+          "at": 1792723502000,
+          "acknowledged": true,
+          "target": 5
+        },
+        "legendary": {
+          "at": 1792726202000,
+          "acknowledged": true,
+          "target": 1
+        },
+        "discover-10": {
+          "at": 1792736100000,
+          "acknowledged": true,
+          "target": 10
+        },
+        "collect-10": {
+          "at": 1792737002000,
+          "acknowledged": true,
+          "target": 10
+        },
+        "encounters-25": {
+          "at": 1792738802000,
+          "acknowledged": true,
+          "target": 25
+        },
+        "stamp-continents": {
+          "at": 1792752302000,
+          "acknowledged": true,
+          "target": 6
+        },
+        "all-continents": {
+          "at": 1792753202000,
+          "acknowledged": true,
+          "target": 6
+        },
+        "islands-5": {
+          "at": 1792760402000,
+          "acknowledged": true,
+          "target": 5
+        },
+        "landlocked-5": {
+          "at": 1792785602000,
+          "acknowledged": true,
+          "target": 5
+        },
+        "discover-50": {
+          "at": 1792808100000,
+          "acknowledged": true,
+          "target": 50
+        },
+        "collect-50": {
+          "at": 1792809002000,
+          "acknowledged": true,
+          "target": 50
+        },
+        "small-5": {
+          "at": 1792839602000,
+          "acknowledged": true,
+          "target": 3
+        },
+        "complete-continent": {
+          "at": 1793003402000,
+          "acknowledged": true,
+          "target": 16
+        },
+        "complete-atlas": {
+          "at": 1793021402000,
+          "acknowledged": true,
+          "target": 168
+        },
+        "tour-first": {
+          "at": 1793275205000,
+          "acknowledged": true,
+          "target": 1
+        },
+        "tour-perfect": {
+          "at": 1793275205000,
+          "acknowledged": true,
+          "target": 1
+        },
+        "tour-perfect-five": {
+          "at": 1793620805000,
+          "acknowledged": true,
+          "target": 5
+        },
+        "tour-ten": {
+          "at": 1794052805000,
+          "acknowledged": true,
+          "target": 10
+        },
+        "tour-all": {
+          "at": 1796299205000,
+          "acknowledged": true,
+          "target": 36
+        },
+        "tour-all-perfect": {
+          "at": 1796299205000,
+          "acknowledged": true,
+          "target": 36
+        },
+        "tour-pinpoint": {
+          "at": 1796558405000,
+          "acknowledged": true,
+          "target": 1
+        }
+      },
+      "tourDays": {
+        "2026-10-29": {
+          "routeId": "africa-02",
+          "perfect": true,
+          "near": false
+        },
+        "2026-10-30": {
+          "routeId": "asia-02",
+          "perfect": true,
+          "near": false
+        },
+        "2026-10-31": {
+          "routeId": "north-america-01",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-01": {
+          "routeId": "south-america-01",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-02": {
+          "routeId": "oceania-01",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-03": {
+          "routeId": "europe-03",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-04": {
+          "routeId": "africa-03",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-05": {
+          "routeId": "asia-03",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-06": {
+          "routeId": "north-america-02",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-07": {
+          "routeId": "south-america-02",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-08": {
+          "routeId": "oceania-02",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-09": {
+          "routeId": "europe-04",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-10": {
+          "routeId": "africa-04",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-11": {
+          "routeId": "asia-04",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-12": {
+          "routeId": "north-america-03",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-13": {
+          "routeId": "south-america-03",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-14": {
+          "routeId": "europe-05",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-15": {
+          "routeId": "africa-05",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-16": {
+          "routeId": "asia-05",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-17": {
+          "routeId": "europe-06",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-18": {
+          "routeId": "africa-06",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-19": {
+          "routeId": "asia-06",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-20": {
+          "routeId": "europe-07",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-21": {
+          "routeId": "africa-07",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-22": {
+          "routeId": "asia-07",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-23": {
+          "routeId": "africa-08",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-24": {
+          "routeId": "asia-08",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-25": {
+          "routeId": "africa-09",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-26": {
+          "routeId": "asia-09",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-27": {
+          "routeId": "asia-10",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-28": {
+          "routeId": "africa-11",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-29": {
+          "routeId": "asia-11",
+          "perfect": true,
+          "near": false
+        },
+        "2026-11-30": {
+          "routeId": "europe-01",
+          "perfect": true,
+          "near": false
+        },
+        "2026-12-01": {
+          "routeId": "africa-01",
+          "perfect": true,
+          "near": false
+        },
+        "2026-12-02": {
+          "routeId": "asia-01",
+          "perfect": true,
+          "near": false
+        },
+        "2026-12-03": {
+          "routeId": "europe-02",
+          "perfect": true,
+          "near": false
+        },
+        "2026-12-06": {
+          "routeId": "north-america-01",
+          "perfect": false,
+          "near": true
+        }
+      }
+    },
+    "dailyTours": {
+      "version": 1,
+      "records": {
+        "2026-10-29": {
+          "id": "daily:2026-10-29:v2:africa-02",
+          "practice": false,
+          "assignment": {
+            "number": 7,
+            "dayKey": "2026-10-29",
+            "expiresAt": 1793318400000,
+            "definitionId": "africa-02",
+            "version": 2,
+            "continent": "africa",
+            "countryIds": [
+              "eg",
+              "ly",
+              "tn",
+              "dz",
+              "ma"
+            ],
+            "title": {
+              "en": "Desert doorstep",
+              "de": "Am Wüstenrand"
+            }
+          },
+          "startedAt": 1793275200000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "eg",
+              "answerId": "eg",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793275201000
+            },
+            {
+              "targetId": "ly",
+              "answerId": "ly",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793275202000
+            },
+            {
+              "targetId": "tn",
+              "answerId": "tn",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793275203000
+            },
+            {
+              "targetId": "dz",
+              "answerId": "dz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793275204000
+            },
+            {
+              "targetId": "ma",
+              "answerId": "ma",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793275205000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-10-30": {
+          "id": "daily:2026-10-30:v2:asia-02",
+          "practice": false,
+          "assignment": {
+            "number": 8,
+            "dayKey": "2026-10-30",
+            "expiresAt": 1793404800000,
+            "definitionId": "asia-02",
+            "version": 2,
+            "continent": "asia",
+            "countryIds": [
+              "jp",
+              "qa",
+              "in",
+              "cn",
+              "np"
+            ],
+            "title": {
+              "en": "Five-letter club",
+              "de": "Fünf Buchstaben (Englisch)"
+            }
+          },
+          "startedAt": 1793361600000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "jp",
+              "answerId": "jp",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793361601000
+            },
+            {
+              "targetId": "qa",
+              "answerId": "qa",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793361602000
+            },
+            {
+              "targetId": "in",
+              "answerId": "in",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793361603000
+            },
+            {
+              "targetId": "cn",
+              "answerId": "cn",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793361604000
+            },
+            {
+              "targetId": "np",
+              "answerId": "np",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793361605000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-10-31": {
+          "id": "daily:2026-10-31:v2:north-america-01",
+          "practice": false,
+          "assignment": {
+            "number": 9,
+            "dayKey": "2026-10-31",
+            "expiresAt": 1793491200000,
+            "definitionId": "north-america-01",
+            "version": 2,
+            "continent": "north-america",
+            "countryIds": [
+              "jm",
+              "us",
+              "pa",
+              "tt",
+              "sv"
+            ],
+            "title": {
+              "en": "Coast to coast",
+              "de": "Von Küste zu Küste"
+            }
+          },
+          "startedAt": 1793448000000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "jm",
+              "answerId": "jm",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793448001000
+            },
+            {
+              "targetId": "us",
+              "answerId": "us",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793448002000
+            },
+            {
+              "targetId": "pa",
+              "answerId": "pa",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793448003000
+            },
+            {
+              "targetId": "tt",
+              "answerId": "tt",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793448004000
+            },
+            {
+              "targetId": "sv",
+              "answerId": "sv",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793448005000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-01": {
+          "id": "daily:2026-11-01:v2:south-america-01",
+          "practice": false,
+          "assignment": {
+            "number": 10,
+            "dayKey": "2026-11-01",
+            "expiresAt": 1793577600000,
+            "definitionId": "south-america-01",
+            "version": 2,
+            "continent": "south-america",
+            "countryIds": [
+              "br",
+              "co",
+              "ar",
+              "gy",
+              "bo"
+            ],
+            "title": {
+              "en": "Continental pinball",
+              "de": "Kontinent-Flipper"
+            }
+          },
+          "startedAt": 1793534400000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "br",
+              "answerId": "br",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793534401000
+            },
+            {
+              "targetId": "co",
+              "answerId": "co",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793534402000
+            },
+            {
+              "targetId": "ar",
+              "answerId": "ar",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793534403000
+            },
+            {
+              "targetId": "gy",
+              "answerId": "gy",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793534404000
+            },
+            {
+              "targetId": "bo",
+              "answerId": "bo",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793534405000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-02": {
+          "id": "daily:2026-11-02:v2:oceania-01",
+          "practice": false,
+          "assignment": {
+            "number": 11,
+            "dayKey": "2026-11-02",
+            "expiresAt": 1793664000000,
+            "definitionId": "oceania-01",
+            "version": 2,
+            "continent": "oceania",
+            "countryIds": [
+              "au",
+              "fj",
+              "pg",
+              "nz",
+              "sb"
+            ],
+            "title": {
+              "en": "Across the blue",
+              "de": "Quer durchs Blau"
+            }
+          },
+          "startedAt": 1793620800000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "au",
+              "answerId": "au",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793620801000
+            },
+            {
+              "targetId": "fj",
+              "answerId": "fj",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793620802000
+            },
+            {
+              "targetId": "pg",
+              "answerId": "pg",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793620803000
+            },
+            {
+              "targetId": "nz",
+              "answerId": "nz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793620804000
+            },
+            {
+              "targetId": "sb",
+              "answerId": "sb",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793620805000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-03": {
+          "id": "daily:2026-11-03:v2:europe-03",
+          "practice": false,
+          "assignment": {
+            "number": 12,
+            "dayKey": "2026-11-03",
+            "expiresAt": 1793750400000,
+            "definitionId": "europe-03",
+            "version": 2,
+            "continent": "europe",
+            "countryIds": [
+              "dk",
+              "se",
+              "fi",
+              "ee",
+              "lv"
+            ],
+            "title": {
+              "en": "Baltic breeze",
+              "de": "Ostseebrise"
+            }
+          },
+          "startedAt": 1793707200000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "dk",
+              "answerId": "dk",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793707201000
+            },
+            {
+              "targetId": "se",
+              "answerId": "se",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793707202000
+            },
+            {
+              "targetId": "fi",
+              "answerId": "fi",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793707203000
+            },
+            {
+              "targetId": "ee",
+              "answerId": "ee",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793707204000
+            },
+            {
+              "targetId": "lv",
+              "answerId": "lv",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793707205000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-04": {
+          "id": "daily:2026-11-04:v2:africa-03",
+          "practice": false,
+          "assignment": {
+            "number": 13,
+            "dayKey": "2026-11-04",
+            "expiresAt": 1793836800000,
+            "definitionId": "africa-03",
+            "version": 2,
+            "continent": "africa",
+            "countryIds": [
+              "sn",
+              "gm",
+              "gw",
+              "gn",
+              "cv"
+            ],
+            "title": {
+              "en": "Atlantic sunshine",
+              "de": "Atlantiksonne"
+            }
+          },
+          "startedAt": 1793793600000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "sn",
+              "answerId": "sn",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793793601000
+            },
+            {
+              "targetId": "gm",
+              "answerId": "gm",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793793602000
+            },
+            {
+              "targetId": "gw",
+              "answerId": "gw",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793793603000
+            },
+            {
+              "targetId": "gn",
+              "answerId": "gn",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793793604000
+            },
+            {
+              "targetId": "cv",
+              "answerId": "cv",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793793605000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-05": {
+          "id": "daily:2026-11-05:v2:asia-03",
+          "practice": false,
+          "assignment": {
+            "number": 14,
+            "dayKey": "2026-11-05",
+            "expiresAt": 1793923200000,
+            "definitionId": "asia-03",
+            "version": 2,
+            "continent": "asia",
+            "countryIds": [
+              "th",
+              "la",
+              "kh",
+              "mm",
+              "vn"
+            ],
+            "title": {
+              "en": "Monsoon miles",
+              "de": "Monsun-Meilen"
+            }
+          },
+          "startedAt": 1793880000000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "th",
+              "answerId": "th",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793880001000
+            },
+            {
+              "targetId": "la",
+              "answerId": "la",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793880002000
+            },
+            {
+              "targetId": "kh",
+              "answerId": "kh",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793880003000
+            },
+            {
+              "targetId": "mm",
+              "answerId": "mm",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793880004000
+            },
+            {
+              "targetId": "vn",
+              "answerId": "vn",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793880005000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-06": {
+          "id": "daily:2026-11-06:v2:north-america-02",
+          "practice": false,
+          "assignment": {
+            "number": 15,
+            "dayKey": "2026-11-06",
+            "expiresAt": 1794009600000,
+            "definitionId": "north-america-02",
+            "version": 2,
+            "continent": "north-america",
+            "countryIds": [
+              "bz",
+              "do",
+              "ca",
+              "mx",
+              "cu"
+            ],
+            "title": {
+              "en": "Palms to pines",
+              "de": "Palmen und Kiefern"
+            }
+          },
+          "startedAt": 1793966400000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "bz",
+              "answerId": "bz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793966401000
+            },
+            {
+              "targetId": "do",
+              "answerId": "do",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793966402000
+            },
+            {
+              "targetId": "ca",
+              "answerId": "ca",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793966403000
+            },
+            {
+              "targetId": "mx",
+              "answerId": "mx",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793966404000
+            },
+            {
+              "targetId": "cu",
+              "answerId": "cu",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1793966405000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-07": {
+          "id": "daily:2026-11-07:v2:south-america-02",
+          "practice": false,
+          "assignment": {
+            "number": 16,
+            "dayKey": "2026-11-07",
+            "expiresAt": 1794096000000,
+            "definitionId": "south-america-02",
+            "version": 2,
+            "continent": "south-america",
+            "countryIds": [
+              "br",
+              "ar",
+              "pe",
+              "co",
+              "bo"
+            ],
+            "title": {
+              "en": "Room to roam",
+              "de": "Platz zum Streifen"
+            }
+          },
+          "startedAt": 1794052800000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "br",
+              "answerId": "br",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794052801000
+            },
+            {
+              "targetId": "ar",
+              "answerId": "ar",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794052802000
+            },
+            {
+              "targetId": "pe",
+              "answerId": "pe",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794052803000
+            },
+            {
+              "targetId": "co",
+              "answerId": "co",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794052804000
+            },
+            {
+              "targetId": "bo",
+              "answerId": "bo",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794052805000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-08": {
+          "id": "daily:2026-11-08:v2:oceania-02",
+          "practice": false,
+          "assignment": {
+            "number": 17,
+            "dayKey": "2026-11-08",
+            "expiresAt": 1794182400000,
+            "definitionId": "oceania-02",
+            "version": 2,
+            "continent": "oceania",
+            "countryIds": [
+              "ws",
+              "vu",
+              "fj",
+              "sb",
+              "nz"
+            ],
+            "title": {
+              "en": "Little ocean atlas",
+              "de": "Kleiner Ozean-Atlas"
+            }
+          },
+          "startedAt": 1794139200000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "ws",
+              "answerId": "ws",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794139201000
+            },
+            {
+              "targetId": "vu",
+              "answerId": "vu",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794139202000
+            },
+            {
+              "targetId": "fj",
+              "answerId": "fj",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794139203000
+            },
+            {
+              "targetId": "sb",
+              "answerId": "sb",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794139204000
+            },
+            {
+              "targetId": "nz",
+              "answerId": "nz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794139205000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-09": {
+          "id": "daily:2026-11-09:v2:europe-04",
+          "practice": false,
+          "assignment": {
+            "number": 18,
+            "dayKey": "2026-11-09",
+            "expiresAt": 1794268800000,
+            "definitionId": "europe-04",
+            "version": 2,
+            "continent": "europe",
+            "countryIds": [
+              "lu",
+              "me",
+              "si",
+              "mk",
+              "al"
+            ],
+            "title": {
+              "en": "Small wonders",
+              "de": "Kleine Wunder"
+            }
+          },
+          "startedAt": 1794225600000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "lu",
+              "answerId": "lu",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794225601000
+            },
+            {
+              "targetId": "me",
+              "answerId": "me",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794225602000
+            },
+            {
+              "targetId": "si",
+              "answerId": "si",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794225603000
+            },
+            {
+              "targetId": "mk",
+              "answerId": "mk",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794225604000
+            },
+            {
+              "targetId": "al",
+              "answerId": "al",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794225605000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-10": {
+          "id": "daily:2026-11-10:v2:africa-04",
+          "practice": false,
+          "assignment": {
+            "number": 19,
+            "dayKey": "2026-11-10",
+            "expiresAt": 1794355200000,
+            "definitionId": "africa-04",
+            "version": 2,
+            "continent": "africa",
+            "countryIds": [
+              "gh",
+              "ly",
+              "ke",
+              "bj",
+              "ga"
+            ],
+            "title": {
+              "en": "Short and sweet",
+              "de": "Kurz und bündig"
+            }
+          },
+          "startedAt": 1794312000000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "gh",
+              "answerId": "gh",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794312001000
+            },
+            {
+              "targetId": "ly",
+              "answerId": "ly",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794312002000
+            },
+            {
+              "targetId": "ke",
+              "answerId": "ke",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794312003000
+            },
+            {
+              "targetId": "bj",
+              "answerId": "bj",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794312004000
+            },
+            {
+              "targetId": "ga",
+              "answerId": "ga",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794312005000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-11": {
+          "id": "daily:2026-11-11:v2:asia-04",
+          "practice": false,
+          "assignment": {
+            "number": 20,
+            "dayKey": "2026-11-11",
+            "expiresAt": 1794441600000,
+            "definitionId": "asia-04",
+            "version": 2,
+            "continent": "asia",
+            "countryIds": [
+              "lk",
+              "mn",
+              "cy",
+              "ph",
+              "af"
+            ],
+            "title": {
+              "en": "Far-flung five",
+              "de": "Fünf in der Ferne"
+            }
+          },
+          "startedAt": 1794398400000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "lk",
+              "answerId": "lk",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794398401000
+            },
+            {
+              "targetId": "mn",
+              "answerId": "mn",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794398402000
+            },
+            {
+              "targetId": "cy",
+              "answerId": "cy",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794398403000
+            },
+            {
+              "targetId": "ph",
+              "answerId": "ph",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794398404000
+            },
+            {
+              "targetId": "af",
+              "answerId": "af",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794398405000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-12": {
+          "id": "daily:2026-11-12:v2:north-america-03",
+          "practice": false,
+          "assignment": {
+            "number": 21,
+            "dayKey": "2026-11-12",
+            "expiresAt": 1794528000000,
+            "definitionId": "north-america-03",
+            "version": 2,
+            "continent": "north-america",
+            "countryIds": [
+              "tt",
+              "jm",
+              "bs",
+              "sv",
+              "bz"
+            ],
+            "title": {
+              "en": "Pocket postcards",
+              "de": "Taschenpostkarten"
+            }
+          },
+          "startedAt": 1794484800000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "tt",
+              "answerId": "tt",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794484801000
+            },
+            {
+              "targetId": "jm",
+              "answerId": "jm",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794484802000
+            },
+            {
+              "targetId": "bs",
+              "answerId": "bs",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794484803000
+            },
+            {
+              "targetId": "sv",
+              "answerId": "sv",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794484804000
+            },
+            {
+              "targetId": "bz",
+              "answerId": "bz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794484805000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-13": {
+          "id": "daily:2026-11-13:v2:south-america-03",
+          "practice": false,
+          "assignment": {
+            "number": 22,
+            "dayKey": "2026-11-13",
+            "expiresAt": 1794614400000,
+            "definitionId": "south-america-03",
+            "version": 2,
+            "continent": "south-america",
+            "countryIds": [
+              "ec",
+              "py",
+              "ve",
+              "cl",
+              "br"
+            ],
+            "title": {
+              "en": "Equator echoes",
+              "de": "Äquator-Echos"
+            }
+          },
+          "startedAt": 1794571200000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "ec",
+              "answerId": "ec",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794571201000
+            },
+            {
+              "targetId": "py",
+              "answerId": "py",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794571202000
+            },
+            {
+              "targetId": "ve",
+              "answerId": "ve",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794571203000
+            },
+            {
+              "targetId": "cl",
+              "answerId": "cl",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794571204000
+            },
+            {
+              "targetId": "br",
+              "answerId": "br",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794571205000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-14": {
+          "id": "daily:2026-11-14:v2:europe-05",
+          "practice": false,
+          "assignment": {
+            "number": 23,
+            "dayKey": "2026-11-14",
+            "expiresAt": 1794700800000,
+            "definitionId": "europe-05",
+            "version": 2,
+            "continent": "europe",
+            "countryIds": [
+              "ua",
+              "fr",
+              "es",
+              "se",
+              "no"
+            ],
+            "title": {
+              "en": "Big picture",
+              "de": "Das große Ganze"
+            }
+          },
+          "startedAt": 1794657600000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "ua",
+              "answerId": "ua",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794657601000
+            },
+            {
+              "targetId": "fr",
+              "answerId": "fr",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794657602000
+            },
+            {
+              "targetId": "es",
+              "answerId": "es",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794657603000
+            },
+            {
+              "targetId": "se",
+              "answerId": "se",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794657604000
+            },
+            {
+              "targetId": "no",
+              "answerId": "no",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794657605000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-15": {
+          "id": "daily:2026-11-15:v2:africa-05",
+          "practice": false,
+          "assignment": {
+            "number": 24,
+            "dayKey": "2026-11-15",
+            "expiresAt": 1794787200000,
+            "definitionId": "africa-05",
+            "version": 2,
+            "continent": "africa",
+            "countryIds": [
+              "sn",
+              "so",
+              "za",
+              "sl",
+              "sd"
+            ],
+            "title": {
+              "en": "S marks the spot",
+              "de": "S markiert das Ziel"
+            }
+          },
+          "startedAt": 1794744000000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "sn",
+              "answerId": "sn",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794744001000
+            },
+            {
+              "targetId": "so",
+              "answerId": "so",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794744002000
+            },
+            {
+              "targetId": "za",
+              "answerId": "za",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794744003000
+            },
+            {
+              "targetId": "sl",
+              "answerId": "sl",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794744004000
+            },
+            {
+              "targetId": "sd",
+              "answerId": "sd",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794744005000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-16": {
+          "id": "daily:2026-11-16:v2:asia-05",
+          "practice": false,
+          "assignment": {
+            "number": 25,
+            "dayKey": "2026-11-16",
+            "expiresAt": 1794873600000,
+            "definitionId": "asia-05",
+            "version": 2,
+            "continent": "asia",
+            "countryIds": [
+              "pk",
+              "kz",
+              "af",
+              "uz",
+              "tj"
+            ],
+            "title": {
+              "en": "The Stan club",
+              "de": "Der Stan-Club"
+            }
+          },
+          "startedAt": 1794830400000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "pk",
+              "answerId": "pk",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794830401000
+            },
+            {
+              "targetId": "kz",
+              "answerId": "kz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794830402000
+            },
+            {
+              "targetId": "af",
+              "answerId": "af",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794830403000
+            },
+            {
+              "targetId": "uz",
+              "answerId": "uz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794830404000
+            },
+            {
+              "targetId": "tj",
+              "answerId": "tj",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794830405000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-17": {
+          "id": "daily:2026-11-17:v2:europe-06",
+          "practice": false,
+          "assignment": {
+            "number": 26,
+            "dayKey": "2026-11-17",
+            "expiresAt": 1794960000000,
+            "definitionId": "europe-06",
+            "version": 2,
+            "continent": "europe",
+            "countryIds": [
+              "hr",
+              "ba",
+              "me",
+              "al",
+              "mk"
+            ],
+            "title": {
+              "en": "Balkan backroads",
+              "de": "Balkan-Nebenwege"
+            }
+          },
+          "startedAt": 1794916800000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "hr",
+              "answerId": "hr",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794916801000
+            },
+            {
+              "targetId": "ba",
+              "answerId": "ba",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794916802000
+            },
+            {
+              "targetId": "me",
+              "answerId": "me",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794916803000
+            },
+            {
+              "targetId": "al",
+              "answerId": "al",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794916804000
+            },
+            {
+              "targetId": "mk",
+              "answerId": "mk",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1794916805000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-18": {
+          "id": "daily:2026-11-18:v2:africa-06",
+          "practice": false,
+          "assignment": {
+            "number": 27,
+            "dayKey": "2026-11-18",
+            "expiresAt": 1795046400000,
+            "definitionId": "africa-06",
+            "version": 2,
+            "continent": "africa",
+            "countryIds": [
+              "bj",
+              "ng",
+              "cm",
+              "gq",
+              "ga"
+            ],
+            "title": {
+              "en": "Gulf greetings",
+              "de": "Grüße vom Golf"
+            }
+          },
+          "startedAt": 1795003200000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "bj",
+              "answerId": "bj",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795003201000
+            },
+            {
+              "targetId": "ng",
+              "answerId": "ng",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795003202000
+            },
+            {
+              "targetId": "cm",
+              "answerId": "cm",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795003203000
+            },
+            {
+              "targetId": "gq",
+              "answerId": "gq",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795003204000
+            },
+            {
+              "targetId": "ga",
+              "answerId": "ga",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795003205000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-19": {
+          "id": "daily:2026-11-19:v2:asia-06",
+          "practice": false,
+          "assignment": {
+            "number": 28,
+            "dayKey": "2026-11-19",
+            "expiresAt": 1795132800000,
+            "definitionId": "asia-06",
+            "version": 2,
+            "continent": "asia",
+            "countryIds": [
+              "kz",
+              "uz",
+              "tm",
+              "kg",
+              "tj"
+            ],
+            "title": {
+              "en": "Silk road turns",
+              "de": "Seidenstraßen-Kurven"
+            }
+          },
+          "startedAt": 1795089600000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "kz",
+              "answerId": "kz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795089601000
+            },
+            {
+              "targetId": "uz",
+              "answerId": "uz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795089602000
+            },
+            {
+              "targetId": "tm",
+              "answerId": "tm",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795089603000
+            },
+            {
+              "targetId": "kg",
+              "answerId": "kg",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795089604000
+            },
+            {
+              "targetId": "tj",
+              "answerId": "tj",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795089605000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-20": {
+          "id": "daily:2026-11-20:v2:europe-07",
+          "practice": false,
+          "assignment": {
+            "number": 29,
+            "dayKey": "2026-11-20",
+            "expiresAt": 1795219200000,
+            "definitionId": "europe-07",
+            "version": 2,
+            "continent": "europe",
+            "countryIds": [
+              "es",
+              "se",
+              "ch",
+              "rs",
+              "sk"
+            ],
+            "title": {
+              "en": "Simply S",
+              "de": "Einfach S"
+            }
+          },
+          "startedAt": 1795176000000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "es",
+              "answerId": "es",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795176001000
+            },
+            {
+              "targetId": "se",
+              "answerId": "se",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795176002000
+            },
+            {
+              "targetId": "ch",
+              "answerId": "ch",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795176003000
+            },
+            {
+              "targetId": "rs",
+              "answerId": "rs",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795176004000
+            },
+            {
+              "targetId": "sk",
+              "answerId": "sk",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795176005000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-21": {
+          "id": "daily:2026-11-21:v2:africa-07",
+          "practice": false,
+          "assignment": {
+            "number": 30,
+            "dayKey": "2026-11-21",
+            "expiresAt": 1795305600000,
+            "definitionId": "africa-07",
+            "version": 2,
+            "continent": "africa",
+            "countryIds": [
+              "dz",
+              "cd",
+              "sd",
+              "ly",
+              "td"
+            ],
+            "title": {
+              "en": "Wide-angle Africa",
+              "de": "Afrika im Weitwinkel"
+            }
+          },
+          "startedAt": 1795262400000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "dz",
+              "answerId": "dz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795262401000
+            },
+            {
+              "targetId": "cd",
+              "answerId": "cd",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795262402000
+            },
+            {
+              "targetId": "sd",
+              "answerId": "sd",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795262403000
+            },
+            {
+              "targetId": "ly",
+              "answerId": "ly",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795262404000
+            },
+            {
+              "targetId": "td",
+              "answerId": "td",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795262405000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-22": {
+          "id": "daily:2026-11-22:v2:asia-07",
+          "practice": false,
+          "assignment": {
+            "number": 31,
+            "dayKey": "2026-11-22",
+            "expiresAt": 1795392000000,
+            "definitionId": "asia-07",
+            "version": 2,
+            "continent": "asia",
+            "countryIds": [
+              "ru",
+              "cn",
+              "in",
+              "kz",
+              "sa"
+            ],
+            "title": {
+              "en": "Atlas heavyweights",
+              "de": "Atlas-Schwergewichte"
+            }
+          },
+          "startedAt": 1795348800000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "ru",
+              "answerId": "ru",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795348801000
+            },
+            {
+              "targetId": "cn",
+              "answerId": "cn",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795348802000
+            },
+            {
+              "targetId": "in",
+              "answerId": "in",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795348803000
+            },
+            {
+              "targetId": "kz",
+              "answerId": "kz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795348804000
+            },
+            {
+              "targetId": "sa",
+              "answerId": "sa",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795348805000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-23": {
+          "id": "daily:2026-11-23:v2:africa-08",
+          "practice": false,
+          "assignment": {
+            "number": 32,
+            "dayKey": "2026-11-23",
+            "expiresAt": 1795478400000,
+            "definitionId": "africa-08",
+            "version": 2,
+            "continent": "africa",
+            "countryIds": [
+              "et",
+              "er",
+              "dj",
+              "so",
+              "sd"
+            ],
+            "title": {
+              "en": "Horn and horizons",
+              "de": "Horn und Horizonte"
+            }
+          },
+          "startedAt": 1795435200000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "et",
+              "answerId": "et",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795435201000
+            },
+            {
+              "targetId": "er",
+              "answerId": "er",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795435202000
+            },
+            {
+              "targetId": "dj",
+              "answerId": "dj",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795435203000
+            },
+            {
+              "targetId": "so",
+              "answerId": "so",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795435204000
+            },
+            {
+              "targetId": "sd",
+              "answerId": "sd",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795435205000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-24": {
+          "id": "daily:2026-11-24:v2:asia-08",
+          "practice": false,
+          "assignment": {
+            "number": 33,
+            "dayKey": "2026-11-24",
+            "expiresAt": 1795564800000,
+            "definitionId": "asia-08",
+            "version": 2,
+            "continent": "asia",
+            "countryIds": [
+              "lb",
+              "sy",
+              "il",
+              "ps",
+              "jo"
+            ],
+            "title": {
+              "en": "Eastern shores",
+              "de": "Östliche Ufer"
+            }
+          },
+          "startedAt": 1795521600000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "lb",
+              "answerId": "lb",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795521601000
+            },
+            {
+              "targetId": "sy",
+              "answerId": "sy",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795521602000
+            },
+            {
+              "targetId": "il",
+              "answerId": "il",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795521603000
+            },
+            {
+              "targetId": "ps",
+              "answerId": "ps",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795521604000
+            },
+            {
+              "targetId": "jo",
+              "answerId": "jo",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795521605000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-25": {
+          "id": "daily:2026-11-25:v2:africa-09",
+          "practice": false,
+          "assignment": {
+            "number": 34,
+            "dayKey": "2026-11-25",
+            "expiresAt": 1795651200000,
+            "definitionId": "africa-09",
+            "version": 2,
+            "continent": "africa",
+            "countryIds": [
+              "cv",
+              "gm",
+              "sz",
+              "dj",
+              "rw"
+            ],
+            "title": {
+              "en": "Small but mighty",
+              "de": "Klein, aber oho"
+            }
+          },
+          "startedAt": 1795608000000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "cv",
+              "answerId": "cv",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795608001000
+            },
+            {
+              "targetId": "gm",
+              "answerId": "gm",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795608002000
+            },
+            {
+              "targetId": "sz",
+              "answerId": "sz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795608003000
+            },
+            {
+              "targetId": "dj",
+              "answerId": "dj",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795608004000
+            },
+            {
+              "targetId": "rw",
+              "answerId": "rw",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795608005000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-26": {
+          "id": "daily:2026-11-26:v2:asia-09",
+          "practice": false,
+          "assignment": {
+            "number": 35,
+            "dayKey": "2026-11-26",
+            "expiresAt": 1795737600000,
+            "definitionId": "asia-09",
+            "version": 2,
+            "continent": "asia",
+            "countryIds": [
+              "sa",
+              "ye",
+              "om",
+              "ae",
+              "qa"
+            ],
+            "title": {
+              "en": "Arabian arc",
+              "de": "Arabischer Bogen"
+            }
+          },
+          "startedAt": 1795694400000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "sa",
+              "answerId": "sa",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795694401000
+            },
+            {
+              "targetId": "ye",
+              "answerId": "ye",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795694402000
+            },
+            {
+              "targetId": "om",
+              "answerId": "om",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795694403000
+            },
+            {
+              "targetId": "ae",
+              "answerId": "ae",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795694404000
+            },
+            {
+              "targetId": "qa",
+              "answerId": "qa",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795694405000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-27": {
+          "id": "daily:2026-11-27:v2:asia-10",
+          "practice": false,
+          "assignment": {
+            "number": 36,
+            "dayKey": "2026-11-27",
+            "expiresAt": 1795824000000,
+            "definitionId": "asia-10",
+            "version": 2,
+            "continent": "asia",
+            "countryIds": [
+              "jp",
+              "pk",
+              "my",
+              "ge",
+              "cn"
+            ],
+            "title": {
+              "en": "Long-distance letters",
+              "de": "Fernpost"
+            }
+          },
+          "startedAt": 1795780800000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "jp",
+              "answerId": "jp",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795780801000
+            },
+            {
+              "targetId": "pk",
+              "answerId": "pk",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795780802000
+            },
+            {
+              "targetId": "my",
+              "answerId": "my",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795780803000
+            },
+            {
+              "targetId": "ge",
+              "answerId": "ge",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795780804000
+            },
+            {
+              "targetId": "cn",
+              "answerId": "cn",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795780805000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-28": {
+          "id": "daily:2026-11-28:v2:africa-11",
+          "practice": false,
+          "assignment": {
+            "number": 37,
+            "dayKey": "2026-11-28",
+            "expiresAt": 1795910400000,
+            "definitionId": "africa-11",
+            "version": 2,
+            "continent": "africa",
+            "countryIds": [
+              "za",
+              "ls",
+              "sz",
+              "bw",
+              "na"
+            ],
+            "title": {
+              "en": "Southern compass",
+              "de": "Südlicher Kompass"
+            }
+          },
+          "startedAt": 1795867200000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "za",
+              "answerId": "za",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795867201000
+            },
+            {
+              "targetId": "ls",
+              "answerId": "ls",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795867202000
+            },
+            {
+              "targetId": "sz",
+              "answerId": "sz",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795867203000
+            },
+            {
+              "targetId": "bw",
+              "answerId": "bw",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795867204000
+            },
+            {
+              "targetId": "na",
+              "answerId": "na",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795867205000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-29": {
+          "id": "daily:2026-11-29:v2:asia-11",
+          "practice": false,
+          "assignment": {
+            "number": 38,
+            "dayKey": "2026-11-29",
+            "expiresAt": 1795996800000,
+            "definitionId": "asia-11",
+            "version": 2,
+            "continent": "asia",
+            "countryIds": [
+              "kr",
+              "iq",
+              "ru",
+              "id",
+              "np"
+            ],
+            "title": {
+              "en": "Wide open atlas",
+              "de": "Atlas ohne Ende"
+            }
+          },
+          "startedAt": 1795953600000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "kr",
+              "answerId": "kr",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795953601000
+            },
+            {
+              "targetId": "iq",
+              "answerId": "iq",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795953602000
+            },
+            {
+              "targetId": "ru",
+              "answerId": "ru",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795953603000
+            },
+            {
+              "targetId": "id",
+              "answerId": "id",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795953604000
+            },
+            {
+              "targetId": "np",
+              "answerId": "np",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1795953605000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-11-30": {
+          "id": "daily:2026-11-30:v2:europe-01",
+          "practice": false,
+          "assignment": {
+            "number": 39,
+            "dayKey": "2026-11-30",
+            "expiresAt": 1796083200000,
+            "definitionId": "europe-01",
+            "version": 2,
+            "continent": "europe",
+            "countryIds": [
+              "no",
+              "de",
+              "fr",
+              "it",
+              "gr"
+            ],
+            "title": {
+              "en": "Fjords to the Aegean",
+              "de": "Vom Fjord zur Ägäis"
+            }
+          },
+          "startedAt": 1796040000000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "no",
+              "answerId": "no",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796040001000
+            },
+            {
+              "targetId": "de",
+              "answerId": "de",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796040002000
+            },
+            {
+              "targetId": "fr",
+              "answerId": "fr",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796040003000
+            },
+            {
+              "targetId": "it",
+              "answerId": "it",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796040004000
+            },
+            {
+              "targetId": "gr",
+              "answerId": "gr",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796040005000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-12-01": {
+          "id": "daily:2026-12-01:v2:africa-01",
+          "practice": false,
+          "assignment": {
+            "number": 40,
+            "dayKey": "2026-12-01",
+            "expiresAt": 1796169600000,
+            "definitionId": "africa-01",
+            "version": 2,
+            "continent": "africa",
+            "countryIds": [
+              "ma",
+              "gh",
+              "ke",
+              "mg",
+              "na"
+            ],
+            "title": {
+              "en": "An African zigzag",
+              "de": "Afrika im Zickzack"
+            }
+          },
+          "startedAt": 1796126400000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "ma",
+              "answerId": "ma",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796126401000
+            },
+            {
+              "targetId": "gh",
+              "answerId": "gh",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796126402000
+            },
+            {
+              "targetId": "ke",
+              "answerId": "ke",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796126403000
+            },
+            {
+              "targetId": "mg",
+              "answerId": "mg",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796126404000
+            },
+            {
+              "targetId": "na",
+              "answerId": "na",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796126405000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-12-02": {
+          "id": "daily:2026-12-02:v2:asia-01",
+          "practice": false,
+          "assignment": {
+            "number": 41,
+            "dayKey": "2026-12-02",
+            "expiresAt": 1796256000000,
+            "definitionId": "asia-01",
+            "version": 2,
+            "continent": "asia",
+            "countryIds": [
+              "jp",
+              "vn",
+              "np",
+              "in",
+              "id"
+            ],
+            "title": {
+              "en": "Islands and high peaks",
+              "de": "Inseln und hohe Gipfel"
+            }
+          },
+          "startedAt": 1796212800000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "jp",
+              "answerId": "jp",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796212801000
+            },
+            {
+              "targetId": "vn",
+              "answerId": "vn",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796212802000
+            },
+            {
+              "targetId": "np",
+              "answerId": "np",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796212803000
+            },
+            {
+              "targetId": "in",
+              "answerId": "in",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796212804000
+            },
+            {
+              "targetId": "id",
+              "answerId": "id",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796212805000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-12-03": {
+          "id": "daily:2026-12-03:v2:europe-02",
+          "practice": false,
+          "assignment": {
+            "number": 42,
+            "dayKey": "2026-12-03",
+            "expiresAt": 1796342400000,
+            "definitionId": "europe-02",
+            "version": 2,
+            "continent": "europe",
+            "countryIds": [
+              "is",
+              "ie",
+              "gb",
+              "pt",
+              "es"
+            ],
+            "title": {
+              "en": "Atlantic postcards",
+              "de": "Atlantik-Postkarten"
+            }
+          },
+          "startedAt": 1796299200000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "is",
+              "answerId": "is",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796299201000
+            },
+            {
+              "targetId": "ie",
+              "answerId": "ie",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796299202000
+            },
+            {
+              "targetId": "gb",
+              "answerId": "gb",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796299203000
+            },
+            {
+              "targetId": "pt",
+              "answerId": "pt",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796299204000
+            },
+            {
+              "targetId": "es",
+              "answerId": "es",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796299205000
+            }
+          ],
+          "correctCount": 5,
+          "totalKm": 0,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        },
+        "2026-12-06": {
+          "id": "daily:2026-12-06:v2:north-america-01",
+          "practice": false,
+          "assignment": {
+            "number": 45,
+            "dayKey": "2026-12-06",
+            "expiresAt": 1796601600000,
+            "definitionId": "north-america-01",
+            "version": 2,
+            "continent": "north-america",
+            "countryIds": [
+              "jm",
+              "us",
+              "pa",
+              "tt",
+              "sv"
+            ],
+            "title": {
+              "en": "Coast to coast",
+              "de": "Von Küste zu Küste"
+            }
+          },
+          "startedAt": 1796558400000,
+          "index": 4,
+          "phase": "result",
+          "status": "completed",
+          "answers": [
+            {
+              "targetId": "jm",
+              "answerId": "cu",
+              "correct": false,
+              "km": 425,
+              "answeredAt": 1796558401000
+            },
+            {
+              "targetId": "us",
+              "answerId": "us",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796558402000
+            },
+            {
+              "targetId": "pa",
+              "answerId": "pa",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796558403000
+            },
+            {
+              "targetId": "tt",
+              "answerId": "tt",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796558404000
+            },
+            {
+              "targetId": "sv",
+              "answerId": "sv",
+              "correct": true,
+              "km": 0,
+              "answeredAt": 1796558405000
+            }
+          ],
+          "correctCount": 4,
+          "totalKm": 425,
+          "rewards": {
+            "applied": true,
+            "stampedIds": [],
+            "unlockedIds": []
+          },
+          "pendingUnlockIds": []
+        }
+      },
+      "rewardDays": [
+        "2026-10-29",
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-06"
+      ]
+    },
+    "capitals": {
+      "version": 2,
+      "day": "2026-12-26",
+      "used": 0,
+      "revision": 222,
+      "found": {
+        "ch": 1798286400001,
+        "de": 1798286402001,
+        "fr": 1798286404001,
+        "at": 1798286406001,
+        "it": 1798286408001,
+        "es": 1798286410001,
+        "pt": 1798286412001,
+        "cz": 1798286414001,
+        "sk": 1798286416001,
+        "hu": 1798286418001,
+        "pl": 1798286420001,
+        "nl": 1798286422001,
+        "be": 1798286424001,
+        "dk": 1798286426001,
+        "se": 1798286428001,
+        "no": 1798286430001,
+        "fi": 1798286432001,
+        "ie": 1798286434001,
+        "gb": 1798286436001,
+        "is": 1798286438001,
+        "ee": 1798286440001,
+        "lv": 1798286442001,
+        "lt": 1798286444001,
+        "gr": 1798286446001,
+        "si": 1798286448001,
+        "hr": 1798286450001,
+        "ba": 1798286452001,
+        "rs": 1798286454001,
+        "ro": 1798286456001,
+        "bg": 1798286458001,
+        "ua": 1798286460001,
+        "ma": 1798286462001,
+        "dz": 1798286464001,
+        "tn": 1798286466001,
+        "ug": 1798286468001,
+        "mr": 1798286470001,
+        "rw": 1798286472001,
+        "zm": 1798286474001,
+        "zw": 1798286476001,
+        "ml": 1798286478001,
+        "bf": 1798286480001,
+        "ne": 1798286482001,
+        "td": 1798286484001,
+        "ng": 1798286486001,
+        "gh": 1798286488001,
+        "tg": 1798286490001,
+        "et": 1798286492001,
+        "ke": 1798286494001,
+        "am": 1798286496001,
+        "ge": 1798286498001,
+        "bw": 1798286500001,
+        "lu": 1798286502001,
+        "mk": 1798286504001,
+        "al": 1798286506001,
+        "me": 1798286508001,
+        "md": 1798286510001,
+        "by": 1798286512001,
+        "af": 1798286514001,
+        "pk": 1798286516001,
+        "in": 1798286518001,
+        "np": 1798286520001,
+        "bt": 1798286522001,
+        "bd": 1798286524001,
+        "cn": 1798286526001,
+        "mn": 1798286528001,
+        "kr": 1798286530001,
+        "vn": 1798286532001,
+        "la": 1798286534001,
+        "kh": 1798286536001,
+        "th": 1798286538001,
+        "mm": 1798286540001,
+        "ir": 1798286542001,
+        "iq": 1798286544001,
+        "jo": 1798286546001,
+        "tr": 1798286548001,
+        "sa": 1798286550001,
+        "om": 1798286552001,
+        "qa": 1798286554001,
+        "ae": 1798286556001,
+        "az": 1798286558001,
+        "uz": 1798286560001,
+        "ru": 1798286562001,
+        "ca": 1798286564001,
+        "us": 1798286566001,
+        "br": 1798286568001,
+        "au": 1798286570001,
+        "ar": 1798286572001,
+        "kz": 1798286574001,
+        "cd": 1798286576001,
+        "mx": 1798286578001,
+        "sd": 1798286580001,
+        "ly": 1798286582001,
+        "pe": 1798286584001,
+        "co": 1798286586001,
+        "tz": 1798286588001,
+        "ve": 1798286590001,
+        "na": 1798286592001,
+        "mz": 1798286594001,
+        "cl": 1798286596001,
+        "cf": 1798286598001,
+        "ss": 1798286600001,
+        "mg": 1798286602001,
+        "tm": 1798286604001,
+        "cm": 1798286606001,
+        "pg": 1798286608001,
+        "py": 1798286610001,
+        "jp": 1798286612001,
+        "ph": 1798286614001,
+        "cg": 1798286616001,
+        "ec": 1798286618001,
+        "nz": 1798286620001
+      },
+      "searches": {
+        "ch": {
+          "pin": [
+            7.44743,
+            46.94798
+          ],
+          "confirmed": true
+        },
+        "de": {
+          "pin": [
+            13.38333,
+            52.51667
+          ],
+          "confirmed": true
+        },
+        "fr": {
+          "pin": [
+            2.35222,
+            48.85667
+          ],
+          "confirmed": true
+        },
+        "at": {
+          "pin": [
+            16.3725,
+            48.20833
+          ],
+          "confirmed": true
+        },
+        "it": {
+          "pin": [
+            12.48278,
+            41.89306
+          ],
+          "confirmed": true
+        },
+        "es": {
+          "pin": [
+            -3.70333,
+            40.41694
+          ],
+          "confirmed": true
+        },
+        "pt": {
+          "pin": [
+            -9.139016,
+            38.708042
+          ],
+          "confirmed": true
+        },
+        "cz": {
+          "pin": [
+            14.42138889,
+            50.0875
+          ],
+          "confirmed": true
+        },
+        "sk": {
+          "pin": [
+            17.1093063,
+            48.1516988
+          ],
+          "confirmed": true
+        },
+        "hu": {
+          "pin": [
+            19.04083333,
+            47.49833333
+          ],
+          "confirmed": true
+        },
+        "pl": {
+          "pin": [
+            21.01111111,
+            52.23
+          ],
+          "confirmed": true
+        },
+        "nl": {
+          "pin": [
+            4.883333333333333,
+            52.36666666666667
+          ],
+          "confirmed": true
+        },
+        "be": {
+          "pin": [
+            4.351666666666667,
+            50.846666666666664
+          ],
+          "confirmed": true
+        },
+        "dk": {
+          "pin": [
+            12.568888888889,
+            55.676111111111
+          ],
+          "confirmed": true
+        },
+        "se": {
+          "pin": [
+            18.068611111111,
+            59.329444444444
+          ],
+          "confirmed": true
+        },
+        "no": {
+          "pin": [
+            10.738888888888889,
+            59.913333333333334
+          ],
+          "confirmed": true
+        },
+        "fi": {
+          "pin": [
+            24.9375,
+            60.170833333333334
+          ],
+          "confirmed": true
+        },
+        "ie": {
+          "pin": [
+            -6.260277777777778,
+            53.34972222222222
+          ],
+          "confirmed": true
+        },
+        "gb": {
+          "pin": [
+            -0.1275,
+            51.507222222222
+          ],
+          "confirmed": true
+        },
+        "is": {
+          "pin": [
+            -21.935,
+            64.1475
+          ],
+          "confirmed": true
+        },
+        "ee": {
+          "pin": [
+            24.745,
+            59.437222222222
+          ],
+          "confirmed": true
+        },
+        "lv": {
+          "pin": [
+            24.106944444444,
+            56.9475
+          ],
+          "confirmed": true
+        },
+        "lt": {
+          "pin": [
+            25.28,
+            54.687222222222225
+          ],
+          "confirmed": true
+        },
+        "gr": {
+          "pin": [
+            23.728055555555557,
+            37.98416666666667
+          ],
+          "confirmed": true
+        },
+        "si": {
+          "pin": [
+            14.50611111111111,
+            46.05138888888889
+          ],
+          "confirmed": true
+        },
+        "hr": {
+          "pin": [
+            15.977222222222222,
+            45.81305555555556
+          ],
+          "confirmed": true
+        },
+        "ba": {
+          "pin": [
+            18.413055555555555,
+            43.85638888888889
+          ],
+          "confirmed": true
+        },
+        "rs": {
+          "pin": [
+            20.456944444444446,
+            44.81777777777778
+          ],
+          "confirmed": true
+        },
+        "ro": {
+          "pin": [
+            26.09777777777778,
+            44.41336111111111
+          ],
+          "confirmed": true
+        },
+        "bg": {
+          "pin": [
+            23.321726,
+            42.697886
+          ],
+          "confirmed": true
+        },
+        "ua": {
+          "pin": [
+            30.523611111111,
+            50.45
+          ],
+          "confirmed": true
+        },
+        "ma": {
+          "pin": [
+            -6.841388888888889,
+            34.02111111111111
+          ],
+          "confirmed": true
+        },
+        "dz": {
+          "pin": [
+            3.0586111111111,
+            36.776388888889
+          ],
+          "confirmed": true
+        },
+        "tn": {
+          "pin": [
+            10.18,
+            36.800833333333
+          ],
+          "confirmed": true
+        },
+        "ug": {
+          "pin": [
+            32.581111111111,
+            0.31361111111111
+          ],
+          "confirmed": true
+        },
+        "mr": {
+          "pin": [
+            -15.9785,
+            18.08581
+          ],
+          "confirmed": true
+        },
+        "rw": {
+          "pin": [
+            30.115,
+            -1.9525000000000001
+          ],
+          "confirmed": true
+        },
+        "zm": {
+          "pin": [
+            28.283333333333,
+            -15.416666666667
+          ],
+          "confirmed": true
+        },
+        "zw": {
+          "pin": [
+            31.052222222222,
+            -17.829166666667
+          ],
+          "confirmed": true
+        },
+        "ml": {
+          "pin": [
+            -7.9922222222222,
+            12.645833333333
+          ],
+          "confirmed": true
+        },
+        "bf": {
+          "pin": [
+            -1.5274999999999999,
+            12.368611111111111
+          ],
+          "confirmed": true
+        },
+        "ne": {
+          "pin": [
+            2.1175,
+            13.515
+          ],
+          "confirmed": true
+        },
+        "td": {
+          "pin": [
+            15.05,
+            12.11
+          ],
+          "confirmed": true
+        },
+        "ng": {
+          "pin": [
+            7.4913888888889,
+            9.0555555555556
+          ],
+          "confirmed": true
+        },
+        "gh": {
+          "pin": [
+            -0.1969,
+            5.55602
+          ],
+          "confirmed": true
+        },
+        "tg": {
+          "pin": [
+            1.2158333333333333,
+            6.13
+          ],
+          "confirmed": true
+        },
+        "et": {
+          "pin": [
+            38.7525,
+            9.035833333333333
+          ],
+          "confirmed": true
+        },
+        "ke": {
+          "pin": [
+            36.817222222222,
+            -1.2863888888889
+          ],
+          "confirmed": true
+        },
+        "am": {
+          "pin": [
+            44.514444444444,
+            40.181388888889
+          ],
+          "confirmed": true
+        },
+        "ge": {
+          "pin": [
+            44.7925,
+            41.7225
+          ],
+          "confirmed": true
+        },
+        "bw": {
+          "pin": [
+            25.908611111111,
+            -24.656944444444
+          ],
+          "confirmed": true
+        },
+        "lu": {
+          "pin": [
+            6.13,
+            49.61138888888889
+          ],
+          "confirmed": true
+        },
+        "mk": {
+          "pin": [
+            21.431666666666665,
+            41.99611111111111
+          ],
+          "confirmed": true
+        },
+        "al": {
+          "pin": [
+            19.818055555555556,
+            41.32833333333333
+          ],
+          "confirmed": true
+        },
+        "me": {
+          "pin": [
+            19.262777777777778,
+            42.44138888888889
+          ],
+          "confirmed": true
+        },
+        "md": {
+          "pin": [
+            28.835277777777776,
+            47.022777777777776
+          ],
+          "confirmed": true
+        },
+        "by": {
+          "pin": [
+            27.561837,
+            53.902246
+          ],
+          "confirmed": true
+        },
+        "af": {
+          "pin": [
+            69.165833333333,
+            34.532777777778
+          ],
+          "confirmed": true
+        },
+        "pk": {
+          "pin": [
+            73.036944444444,
+            33.698888888889
+          ],
+          "confirmed": true
+        },
+        "in": {
+          "pin": [
+            77.2088888888889,
+            28.613888888888887
+          ],
+          "confirmed": true
+        },
+        "np": {
+          "pin": [
+            85.32,
+            27.71
+          ],
+          "confirmed": true
+        },
+        "bt": {
+          "pin": [
+            89.63367,
+            27.47135
+          ],
+          "confirmed": true
+        },
+        "bd": {
+          "pin": [
+            90.39444444444445,
+            23.72888888888889
+          ],
+          "confirmed": true
+        },
+        "cn": {
+          "pin": [
+            116.407526,
+            39.90403
+          ],
+          "confirmed": true
+        },
+        "mn": {
+          "pin": [
+            106.905515,
+            47.921357
+          ],
+          "confirmed": true
+        },
+        "kr": {
+          "pin": [
+            126.99,
+            37.56
+          ],
+          "confirmed": true
+        },
+        "vn": {
+          "pin": [
+            105.84117,
+            21.0245
+          ],
+          "confirmed": true
+        },
+        "la": {
+          "pin": [
+            102.63,
+            17.98
+          ],
+          "confirmed": true
+        },
+        "kh": {
+          "pin": [
+            104.92102777778,
+            11.569583333333
+          ],
+          "confirmed": true
+        },
+        "th": {
+          "pin": [
+            100.51666666667,
+            13.75
+          ],
+          "confirmed": true
+        },
+        "mm": {
+          "pin": [
+            96.115,
+            19.7475
+          ],
+          "confirmed": true
+        },
+        "ir": {
+          "pin": [
+            51.389722222222225,
+            35.68888888888889
+          ],
+          "confirmed": true
+        },
+        "iq": {
+          "pin": [
+            44.36611111111111,
+            33.31527777777778
+          ],
+          "confirmed": true
+        },
+        "jo": {
+          "pin": [
+            35.933333333333,
+            31.95
+          ],
+          "confirmed": true
+        },
+        "tr": {
+          "pin": [
+            32.83869,
+            39.93576
+          ],
+          "confirmed": true
+        },
+        "sa": {
+          "pin": [
+            46.715,
+            24.638333333333332
+          ],
+          "confirmed": true
+        },
+        "om": {
+          "pin": [
+            58.592222222222,
+            23.613888888889
+          ],
+          "confirmed": true
+        },
+        "qa": {
+          "pin": [
+            51.529444444444444,
+            25.28611111111111
+          ],
+          "confirmed": true
+        },
+        "ae": {
+          "pin": [
+            54.39694444444444,
+            24.45111111111111
+          ],
+          "confirmed": true
+        },
+        "az": {
+          "pin": [
+            49.835183333333,
+            40.366655555556
+          ],
+          "confirmed": true
+        },
+        "uz": {
+          "pin": [
+            69.27972222222222,
+            41.31111111111111
+          ],
+          "confirmed": true
+        },
+        "ru": {
+          "pin": [
+            37.6175,
+            55.75055555555556
+          ],
+          "confirmed": true
+        },
+        "ca": {
+          "pin": [
+            -75.695,
+            45.424722222222
+          ],
+          "confirmed": true
+        },
+        "us": {
+          "pin": [
+            -77.036666666667,
+            38.895
+          ],
+          "confirmed": true
+        },
+        "br": {
+          "pin": [
+            -47.882777777778,
+            -15.793888888889
+          ],
+          "confirmed": true
+        },
+        "au": {
+          "pin": [
+            149.12694444444,
+            -35.293055555556
+          ],
+          "confirmed": true
+        },
+        "ar": {
+          "pin": [
+            -58.381944444444,
+            -34.599722222222
+          ],
+          "confirmed": true
+        },
+        "kz": {
+          "pin": [
+            71.433333333333,
+            51.133333333333
+          ],
+          "confirmed": true
+        },
+        "cd": {
+          "pin": [
+            15.311944444444444,
+            -4.321944444444444
+          ],
+          "confirmed": true
+        },
+        "mx": {
+          "pin": [
+            -99.13589,
+            19.353773
+          ],
+          "confirmed": true
+        },
+        "sd": {
+          "pin": [
+            32.52654,
+            15.60308
+          ],
+          "confirmed": true
+        },
+        "ly": {
+          "pin": [
+            13.1875,
+            32.8875
+          ],
+          "confirmed": true
+        },
+        "pe": {
+          "pin": [
+            -77.0375,
+            -12.06
+          ],
+          "confirmed": true
+        },
+        "co": {
+          "pin": [
+            -74.08175,
+            4.60971
+          ],
+          "confirmed": true
+        },
+        "tz": {
+          "pin": [
+            35.746,
+            -6.1835
+          ],
+          "confirmed": true
+        },
+        "ve": {
+          "pin": [
+            -66.91444444444444,
+            10.50611111111111
+          ],
+          "confirmed": true
+        },
+        "na": {
+          "pin": [
+            17.083611111111,
+            -22.57
+          ],
+          "confirmed": true
+        },
+        "mz": {
+          "pin": [
+            32.57333333333333,
+            -25.968888888888888
+          ],
+          "confirmed": true
+        },
+        "cl": {
+          "pin": [
+            -70.65,
+            -33.4375
+          ],
+          "confirmed": true
+        },
+        "cf": {
+          "pin": [
+            18.562833333333,
+            4.37325
+          ],
+          "confirmed": true
+        },
+        "ss": {
+          "pin": [
+            31.5825,
+            4.853888888888889
+          ],
+          "confirmed": true
+        },
+        "mg": {
+          "pin": [
+            47.525,
+            -18.91
+          ],
+          "confirmed": true
+        },
+        "tm": {
+          "pin": [
+            58.383333333333,
+            37.95
+          ],
+          "confirmed": true
+        },
+        "cm": {
+          "pin": [
+            11.518055555556,
+            3.8577777777778
+          ],
+          "confirmed": true
+        },
+        "pg": {
+          "pin": [
+            147.14944444444,
+            -9.4788888888889
+          ],
+          "confirmed": true
+        },
+        "py": {
+          "pin": [
+            -57.63444444444445,
+            -25.28
+          ],
+          "confirmed": true
+        },
+        "jp": {
+          "pin": [
+            139.69166666666666,
+            35.68944444444445
+          ],
+          "confirmed": true
+        },
+        "ph": {
+          "pin": [
+            120.97722222222222,
+            14.595833333333333
+          ],
+          "confirmed": true
+        },
+        "cg": {
+          "pin": [
+            15.27111111111111,
+            -4.269444444444445
+          ],
+          "confirmed": true
+        },
+        "ec": {
+          "pin": [
+            -78.5125,
+            -0.22
+          ],
+          "confirmed": true
+        },
+        "nz": {
+          "pin": [
+            174.77722222222,
+            -41.288888888889
+          ],
+          "confirmed": true
+        }
+      }
+    }
+  },
+  "training": {
+    "version": 1,
+    "session": {
+      "continent": "europe",
+      "placedIds": [
+        "fr",
+        "it",
+        "no",
+        "ch",
+        "de",
+        "es",
+        "gb",
+        "gr",
+        "al",
+        "at",
+        "ba",
+        "be",
+        "bg",
+        "by",
+        "cz",
+        "dk",
+        "ee",
+        "fi",
+        "hr",
+        "hu",
+        "ie",
+        "is",
+        "lt",
+        "lu",
+        "lv",
+        "md",
+        "me",
+        "mk",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "rs",
+        "se",
+        "si",
+        "sk",
+        "ua"
+      ],
+      "streak": 37
+    }
+  }
+}

@@ -1,4 +1,28 @@
 {
+  "backup": {
+    "title": "Backup & restore",
+    "description": "Download your progress as a JSON file to keep it safe or move it to another device. No account is needed.",
+    "warning": "Restoring replaces this device's game and training progress. Export your current progress first. Other open tabs are not synchronized.",
+    "export": "Download backup",
+    "select": "Choose a backup file",
+    "downloadStarted": "Backup download started. Keep the file somewhere safe.",
+    "exportError": "Could not create a backup from saved progress. Check storage and browser support.",
+    "locksRequired": "Backup and restore require Web Locks. Use a supported browser.",
+    "invalid": "This file is invalid or from an unsupported version. Your progress has not changed.",
+    "preview": "Backup preview",
+    "current_one": "Currently on this device: {{count}} collected country.",
+    "current_other": "Currently on this device: {{count}} collected countries.",
+    "date": "Exported: {{date}}",
+    "collected_one": "{{count}} collected country",
+    "collected_other": "{{count}} collected countries",
+    "challengeYes": "Contains an in-progress challenge.",
+    "challengeNo": "No in-progress challenge.",
+    "trainingYes": "Contains Continent Training progress.",
+    "trainingNo": "No Continent Training progress.",
+    "restore": "Restore backup",
+    "confirm": "Replace this device's game and training progress with this backup?",
+    "restoreError": "Restore failed. Previous progress is preserved or recovery will be attempted on reload."
+  },
   "capital": {
     "homeTitle": "Capital discovery",
     "homeTeaser": "Find the capitals of your Explorer countries.",
@@ -55,6 +79,12 @@
       "7": "Try up and left"
     }
   },
+  "settings": {
+    "title": "Settings",
+    "intro": "Make your atlas feel at home. Your field guide is just below.",
+    "languageHint": "Choose the language for your atlas.",
+    "backupHint": "Download or restore your progress."
+  },
   "releases": {
     "link": "Notes",
     "title": "What's new",
@@ -74,7 +104,7 @@
     "home": "Atlas",
     "collection": "Collection",
     "achievements": "Achievements",
-    "about": "Help & FAQ"
+    "about": "Settings"
   },
   "achievements": {
     "eyebrow": "Little victories, great adventures",
@@ -93,6 +123,7 @@
     "goldCelebration": "A golden milestone. What a journey!",
     "view": "View badges",
     "storageError": "Progress could not be updated. Reload before continuing.",
+    "unsupportedSave": "This progress was created by a newer version of TerraDeck and has been preserved. Update the app before continuing.",
     "singleTab": "This browser cannot coordinate saves across tabs. Please play in one tab only.",
     "categories": {
       "traveller": "World traveller",
@@ -218,8 +249,8 @@
     "more": "More",
     "collectionTitle": "Your collection",
     "achievementsSub": "Little victories, collected.",
-    "aboutTitle": "How to play & FAQ",
-    "aboutSub": "Your field guide, curious questions and project notes"
+    "aboutTitle": "Settings",
+    "aboutSub": "Language, backups & field guide"
   },
   "pack": {
     "kicker": "Expedition Pack",
@@ -549,7 +580,7 @@
     },
     "saving": {
       "title": "Is my progress saved?",
-      "body": "Yes, in this browser only: reloading resumes your progress, but there is no cross-device sync. Collection → Learn again lets you reset all countries or one selected continent while keeping achievements and their progress. This does not limit future packs to that continent. Clearing site data erases everything; private browsing or blocked/full storage may prevent saving."
+      "body": "Yes, in this browser only: reloading resumes your progress, but there is no cross-device sync. Settings → Backup & restore lets you download or restore a progress file. Collection → Learn again resets countries while keeping achievements. Clearing site data erases local data; private browsing or blocked/full storage may prevent saving."
     },
     "rarity": {
       "title": "Where does rarity come from?",
@@ -594,7 +625,7 @@
       "hostLink": "GitHub's privacy statement",
       "retention": "Local saves and preferences remain in this browser until you clear site data or the browser removes them; resets remove only the data described in the game. GitHub determines retention of hosting request data under its own policies; TerraDeck does not set that retention period.",
       "external": "External links send requests to their operators. GitHub handles account information and issue reports under its own policies; submitted reports are public.",
-      "clear": "Clearing site data removes all local saves, backups and preferences; no server copy exists. Resetting game progress leaves language and notice acknowledgement intact.",
+      "clear": "Clearing site data removes local saves, recovery copies and preferences; separately downloaded backup files remain wherever you saved them. No server copy exists. Resetting game progress leaves language and notice acknowledgement intact.",
       "rights": "Operator information is linked below. Depending on applicable law, you may request access to, correction or deletion of personal data and raise concerns with the Swiss Federal Data Protection and Information Commissioner (FDPIC). The app does not upload your local save. For data processed independently by GitHub, use the privacy contact and request options in its statement. GitHub Issues are public, not a private channel."
     },
     "sources": {

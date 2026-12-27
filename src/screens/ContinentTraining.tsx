@@ -12,7 +12,8 @@ import type { Game } from '../game/useGame'
 import { useContent } from '../i18n/useContent'
 import { ContinentMap, type MarkTone } from '../map/ContinentMap'
 import { useWorld } from '../map/useWorld'
-import { trainingDirection } from '../map/trainingDirection'
+import { TRAINING_DIRECTIONS, trainingDirection } from '../map/trainingDirection'
+import { DirectionArrow } from '../components/DirectionArrow'
 
 interface Props {
   game: Game
@@ -229,10 +230,11 @@ export function ContinentTrainingScreen({ game, training }: Props) {
                 onSelect={setMapSelection}
               />
             ) : <div className="map-frame"><div className="map-loading">{t('common.loadingMap')}</div></div>}
-            <div className={`training-feedback${feedback ? ` training-feedback--${feedback}` : ''}`} role="status" aria-atomic="true">
+            <div className={`training-feedback${feedback ? ` training-feedback--${feedback}` : ''}${direction ? ' direction-indicator' : ''}`} role="status" aria-atomic="true">
               {feedback && (
                 <>
-                  <span aria-hidden="true">{feedback === 'correct' ? '✓' : direction?.arrow ?? '✕'}</span>
+                  {direction ? <DirectionArrow direction={TRAINING_DIRECTIONS.indexOf(direction)} /> :
+                    <span aria-hidden="true">{feedback === 'correct' ? '✓' : '✕'}</span>}
                   <span className="training-feedback-copy">{feedback === 'correct' ? t('training.correct') : direction ? t(`training.wrongDirection.${direction.name}`) : t('training.wrong')}</span>
                 </>
               )}

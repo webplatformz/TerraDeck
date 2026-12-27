@@ -1,0 +1,26 @@
+{
+  "format": "terradeck-backup",
+  "version": 1,
+  "appVersion": "v1.20261226",
+  "exportedAt": "2026-12-27T12:00:00.000Z",
+  "main": {
+    "schemaVersion": 1,
+    "packs": 9,
+    "refillAt": 1798373700000,
+    "progress": { "fr": { "stamps": 1, "encounters": 1, "unlockedAt": null } },
+    "recentIds": ["fr"],
+    "activeChallenge": {
+      "countryId": "fr",
+      "startedAt": 1798372800000,
+      "step": "country",
+      "continentAnswer": "europe",
+      "countryAnswer": null,
+      "outcome": null,
+      "unlocked": false
+    }
+  },
+  "training": {
+    "version": 1,
+    "session": { "continent": "europe", "placedIds": ["fr", "de"], "streak": 2 }
+  }
+}

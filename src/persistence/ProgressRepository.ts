@@ -5,6 +5,7 @@ import type { GameState } from '../domain/types'
  * the local one without touching game rules or UI.
  */
 export interface ProgressRepository {
+  hasUnavailableStorage(): boolean
   load(): Promise<GameState | null>
   save(state: GameState): Promise<void>
   clear(): Promise<void>

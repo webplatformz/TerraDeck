@@ -8,10 +8,10 @@ import { loadWorld, type WorldData } from '../data/world'
 import { CAPITAL_WATER } from '../data/capitalWater'
 import { capitalDirection, isCapitalPin, type CapitalPin } from '../domain/capitalDiscovery'
 import { capitalMapFeature, capitalMapProjection } from './capitalProjection'
+import { DirectionArrow } from '../components/DirectionArrow'
 
 const WIDTH = 600
 const HEIGHT = 480
-const ARROWS = ['↑', '↗', '→', '↘', '↓', '↙', '←', '↖']
 const DIRECTION_KEYS = ['capital.directions.0', 'capital.directions.1', 'capital.directions.2', 'capital.directions.3',
   'capital.directions.4', 'capital.directions.5', 'capital.directions.6', 'capital.directions.7'] as const
 
@@ -124,8 +124,8 @@ export function CapitalMap({ country, pin, miss, target, onSelect, disabled = fa
           <button type="button" aria-label={t('map.zoomOut')} onClick={() => { if (svg.current) select(svg.current).call(behavior.scaleBy, 1 / 1.5) }}>−</button>
           <button type="button" aria-label={t('capital.resetMap')} onClick={() => { if (svg.current) select(svg.current).call(behavior.transform, zoomIdentity) }}>↺</button>
         </div>
-        {directionKey && <div className="capital-direction" role="status" aria-label={`${t('capital.miss')} ${t(directionKey)}`}>
-          <span aria-hidden="true">{direction === undefined ? '' : ARROWS[direction]}</span>
+        {directionKey && direction !== undefined && <div className="capital-direction direction-indicator" role="status" aria-label={`${t('capital.miss')} ${t(directionKey)}`}>
+          <span className="capital-direction-pulse"><DirectionArrow direction={direction} /></span>
         </div>}
       </>}
     </div>

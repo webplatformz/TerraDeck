@@ -1,0 +1,15 @@
+{
+  "format": "terradeck-backup",
+  "version": 1,
+  "appVersion": "v1.20261226",
+  "exportedAt": "2026-12-27T12:00:00.000Z",
+  "main": {
+    "schemaVersion": 1,
+    "packs": 10,
+    "refillAt": null,
+    "progress": {},
+    "recentIds": [],
+    "activeChallenge": null
+  },
+  "training": null
+}

@@ -1,4 +1,28 @@
 {
+  "backup": {
+    "title": "Sichern & wiederherstellen",
+    "description": "Lade deinen Fortschritt als JSON-Datei herunter, um ihn zu sichern oder auf ein anderes Gerät zu übertragen. Du brauchst kein Konto.",
+    "warning": "Beim Wiederherstellen werden Spiel- und Trainingsfortschritt auf diesem Gerät ersetzt. Sichere deinen aktuellen Fortschritt zuerst. Andere offene Tabs werden nicht synchronisiert.",
+    "export": "Sicherung herunterladen",
+    "select": "Sicherungsdatei auswählen",
+    "downloadStarted": "Der Download der Sicherung wurde gestartet. Bewahre die Datei sicher auf.",
+    "exportError": "Der gespeicherte Fortschritt konnte nicht gesichert werden. Prüfe Speicher und Browser-Unterstützung.",
+    "locksRequired": "Sichern und Wiederherstellen benötigen Web Locks. Verwende einen unterstützten Browser.",
+    "invalid": "Diese Datei ist ungültig oder stammt aus einer nicht unterstützten Version. Dein Fortschritt wurde nicht verändert.",
+    "preview": "Vorschau der Sicherung",
+    "current_one": "Aktuell auf diesem Gerät: {{count}} gesammeltes Land.",
+    "current_other": "Aktuell auf diesem Gerät: {{count}} gesammelte Länder.",
+    "date": "Exportiert: {{date}}",
+    "collected_one": "{{count}} gesammeltes Land",
+    "collected_other": "{{count}} gesammelte Länder",
+    "challengeYes": "Enthält eine laufende Herausforderung.",
+    "challengeNo": "Keine laufende Herausforderung.",
+    "trainingYes": "Enthält Kontinenttraining-Fortschritt.",
+    "trainingNo": "Kein Kontinenttraining-Fortschritt.",
+    "restore": "Sicherung wiederherstellen",
+    "confirm": "Spiel- und Trainingsfortschritt auf diesem Gerät durch diese Sicherung ersetzen?",
+    "restoreError": "Die Wiederherstellung ist fehlgeschlagen. Der vorherige Fortschritt bleibt erhalten oder wird beim Neuladen wiederhergestellt."
+  },
   "capital": {
     "homeTitle": "Hauptstadt-Entdeckung",
     "homeTeaser": "Finde die Hauptstädte deiner Entdecker-Länder.",
@@ -55,6 +79,12 @@
       "7": "Versuche es oben links"
     }
   },
+  "settings": {
+    "title": "Einstellungen",
+    "intro": "Richte deinen Atlas ein. Dein Reiseführer wartet gleich darunter.",
+    "languageHint": "Wähle die Sprache für deinen Atlas.",
+    "backupHint": "Lade deinen Fortschritt herunter oder stelle ihn wieder her."
+  },
   "releases": {
     "link": "Neuerungen",
     "title": "Was gibt's Neues?",
@@ -74,7 +104,7 @@
     "home": "Atlas",
     "collection": "Sammlung",
     "achievements": "Erfolge",
-    "about": "Hilfe & FAQ"
+    "about": "Einstellungen"
   },
   "achievements": {
     "eyebrow": "Kleine Erfolge, große Abenteuer",
@@ -93,6 +123,7 @@
     "goldCelebration": "Ein goldener Meilenstein. Was für eine Reise!",
     "view": "Abzeichen ansehen",
     "storageError": "Der Fortschritt konnte nicht aktualisiert werden. Bitte lade die Seite neu, bevor du weiterspielst.",
+    "unsupportedSave": "Dieser Fortschritt wurde mit einer neueren Version von TerraDeck erstellt und unverändert erhalten. Bitte aktualisiere die App, bevor du weiterspielst.",
     "singleTab": "Dieser Browser kann Spielstände nicht zwischen Tabs koordinieren. Bitte spiele nur in einem Tab.",
     "categories": {
       "traveller": "Weltenbummler",
@@ -218,8 +249,8 @@
     "more": "Mehr",
     "collectionTitle": "Deine Sammlung",
     "achievementsSub": "Kleine Erfolge zum Sammeln.",
-    "aboutTitle": "Spielanleitung & FAQ",
-    "aboutSub": "Dein Reiseführer, neugierige Fragen und Projekthinweise"
+    "aboutTitle": "Einstellungen",
+    "aboutSub": "Sprache, Sicherung & Reiseführer"
   },
   "pack": {
     "kicker": "Expeditionspäckchen",
@@ -549,7 +580,7 @@
     },
     "saving": {
       "title": "Wird mein Fortschritt gespeichert?",
-      "body": "Ja, nur in diesem Browser: Neuladen setzt deinen Fortschritt fort, aber es gibt keine geräteübergreifende Synchronisierung. Unter Sammlung → Noch einmal lernen kannst du alle Länder oder einen gewählten Kontinent zurücksetzen. Erfolge und ihr Fortschritt bleiben erhalten. Künftige Päckchen werden dadurch nicht auf diesen Kontinent begrenzt. Das Löschen der Websitedaten entfernt alles; privates Surfen oder gesperrter/voller Speicher können das Speichern verhindern."
+      "body": "Ja, nur in diesem Browser: Neuladen setzt deinen Fortschritt fort, aber es gibt keine geräteübergreifende Synchronisierung. Unter Einstellungen → Sichern & wiederherstellen kannst du eine Fortschrittsdatei herunterladen oder wiederherstellen. Unter Sammlung → Noch einmal lernen setzt du Länder zurück, ohne Erfolge zu verlieren. Das Löschen der Websitedaten entfernt lokale Daten; privates Surfen oder gesperrter/voller Speicher können das Speichern verhindern."
     },
     "rarity": {
       "title": "Woher kommt die Seltenheit?",
@@ -594,7 +625,7 @@
       "hostLink": "Datenschutzerklärung von GitHub",
       "retention": "Lokale Spielstände und Einstellungen bleiben in diesem Browser, bis du Websitedaten löschst oder der Browser sie entfernt; ein Reset entfernt nur die im Spiel beschriebenen Daten. GitHub bestimmt die Aufbewahrung technischer Hosting-Anfragedaten nach eigenen Regeln; TerraDeck legt diese Frist nicht fest.",
       "external": "Externe Links senden Anfragen an deren Betreiber. GitHub verarbeitet Kontoinformationen und Fehlermeldungen nach eigenen Regeln; eingereichte Meldungen sind öffentlich.",
-      "clear": "Das Löschen der Websitedaten entfernt alle lokalen Spielstände, Sicherungen und Einstellungen; eine Serverkopie gibt es nicht. Ein Spielstand-Reset lässt Sprache und Hinweisbestätigung bestehen.",
+      "clear": "Das Löschen der Websitedaten entfernt lokale Spielstände, Wiederherstellungskopien und Einstellungen; separat heruntergeladene Sicherungsdateien bleiben am gewählten Speicherort. Eine Serverkopie gibt es nicht. Ein Spielstand-Reset lässt Sprache und Hinweisbestätigung bestehen.",
       "rights": "Angaben zum Betreiber sind unten verlinkt. Je nach anwendbarem Recht kannst du Auskunft, Berichtigung oder Löschung personenbezogener Daten verlangen und dich an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) wenden. Die App lädt deinen lokalen Spielstand nicht hoch. Für eigenständig durch GitHub verarbeitete Daten nutze die Kontakt- und Anfragemöglichkeiten in dessen Datenschutzerklärung. GitHub Issues sind öffentlich und kein privater Kanal."
     },
     "sources": {

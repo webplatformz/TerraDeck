@@ -38,7 +38,11 @@ export function useContinentTraining() {
       if (event.key === null || event.key === CONTINENT_TRAINING_STORAGE_KEY) refresh()
     }
     window.addEventListener('storage', onStorage)
-    return () => window.removeEventListener('storage', onStorage)
+    window.addEventListener('terradeck:backup-recovered', refresh)
+    return () => {
+      window.removeEventListener('storage', onStorage)
+      window.removeEventListener('terradeck:backup-recovered', refresh)
+    }
   }, [refresh])
 
   const save = useCallback((next: ContinentTrainingSession): boolean => {

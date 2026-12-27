@@ -369,7 +369,10 @@ test('miss direction is an accessible, evenly inset pulsing arrow', async ({ pag
   await expect(direction).toBeVisible()
   await expect(direction).toHaveAttribute('role', 'status')
   await expect(direction).toHaveAttribute('aria-label', /^Not quite\. Try /)
-  await expect(direction).toHaveText(/^[↑↗→↘↓↙←↖]$/)
+  const icon = direction.locator('svg.direction-arrow')
+  await expect(icon).toHaveAttribute('aria-hidden', 'true')
+  await expect(icon.locator('path')).toHaveAttribute('transform', 'rotate(270 16 16)')
+  await expect(icon.locator('path')).toHaveAttribute('fill', 'currentColor')
   const offsets = await direction.evaluate(el => {
     const indicator = el.getBoundingClientRect()
     const map = el.parentElement!.getBoundingClientRect()
@@ -382,8 +385,9 @@ test('miss direction is an accessible, evenly inset pulsing arrow', async ({ pag
   })
   expect(offsets.top).toBeCloseTo(8, 1)
   expect(offsets.right).toBeCloseTo(8, 1)
-  const arrow = direction.locator('span')
-  await expect(arrow).toHaveCSS('color', 'rgb(207, 90, 64)')
+  const arrow = direction.locator('.capital-direction-pulse')
+  await expect(icon).toHaveCSS('color', 'rgb(207, 90, 64)')
+  await expect(icon).toHaveCSS('width', '26px')
   const scales = await arrow.evaluate(el => {
     const animation = el.getAnimations()[0]
     if (!animation) throw new Error('Direction pulse animation is missing')

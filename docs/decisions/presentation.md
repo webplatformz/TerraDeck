@@ -63,7 +63,8 @@ Eligibility, thresholds and stable IDs live in [gameplay](gameplay.md#achievemen
 
 ## Help, project notice and credits
 
-- **One Help & FAQ page**, grouped into gameplay, included places and project information.
+- **Settings** groups language and manual backup controls above the Help & FAQ,
+  which is grouped into gameplay, included places and project information.
   Each topic has one home: play/mastery and roster/deferrals are combined,
   data limitations live under accuracy, inspiration under Project, storage details under Privacy,
   and Sources is an attribution list. The first-visit notice stays self-contained.
@@ -128,7 +129,7 @@ Eligibility, thresholds and stable IDs live in [gameplay](gameplay.md#achievemen
 
 - `i18next` + `react-i18next`, one JSON file per language in `src/i18n/locales/` (`en.json`, `de.json`). Keys are typed from `en.json`; `de.json` must match it or the build fails.
 - English is the default. The language is stored under `terradeck:lang` only after the player picks one
-  on Home, Help or the first-visit notice; it is separate from the game save. `<html lang>` follows
+  in Settings or the first-visit notice; it is separate from the game save. `<html lang>` follows
   the active language.
 - Country names, capitals, fallback facts and continent labels live in the locale
   files; authored bilingual stories are bundled separately as described in
@@ -143,9 +144,9 @@ Eligibility, thresholds and stable IDs live in [gameplay](gameplay.md#achievemen
   `/`. An active Training tile names its continent and shows only that continent's
   progress; an inactive tile shows an invitation instead of an empty progress bar.
 - On small screens Progress and Training each occupy a row; on wider screens they
-  share the first tile row, followed by Achievements and FAQ. Training is no longer
+  share the first tile row, followed by Achievements and Settings. Training is no longer
   labelled Beta; older Beta release entries remain historical.
-- Help includes a small QR code with the TerraDeck logo for the canonical public URL
+- Settings displays a small QR code beside its title with the TerraDeck logo for the canonical public URL
   from `src/data/project.ts`, with "Like it? Share it!" in both languages.
 
 ## Implementation references

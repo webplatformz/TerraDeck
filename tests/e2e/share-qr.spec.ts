@@ -16,7 +16,15 @@ for (const language of ['en', 'de']) {
     const card = page.locator('.help-share')
     await expect(card).toBeVisible()
     await expect(card.locator('a')).toHaveAttribute('href', 'https://webplatformz.github.io/TerraDeck')
-    await expect(page.locator('.help-title-row h1')).toHaveText(language === 'de' ? 'Spielanleitung & FAQ' : 'How to play & FAQ')
+    await expect(page.locator('.settings-title-row h1')).toHaveText(language === 'de' ? 'Einstellungen' : 'Settings')
+    await expect(page.locator('.help-introduction h2')).toHaveText(language === 'de' ? 'Spielanleitung & FAQ' : 'How to play & FAQ')
+    const position = await page.locator('.settings-title-row').evaluate(row => {
+      const title = row.querySelector('h1')!.getBoundingClientRect()
+      const qr = row.querySelector('.help-share')!.getBoundingClientRect()
+      return { titleRight: title.right, qrLeft: qr.left, titleTop: title.top, qrTop: qr.top }
+    })
+    expect(position.qrLeft).toBeGreaterThanOrEqual(position.titleRight)
+    expect(Math.abs(position.qrTop - position.titleTop)).toBeLessThan(8)
     await expect(card.locator('svg image')).toHaveAttribute('href', '/favicon.svg')
     const raster = await card.locator('svg').evaluate(async svg => {
       // Inline the actual bundled logo so the serialized SVG renders identically.

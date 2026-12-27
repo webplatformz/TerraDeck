@@ -7,7 +7,9 @@ import { COUNTRIES } from '../data/countries'
 import { EXCLUDED_COUNTRIES } from '../data/excludedCountries'
 import { PROJECT, SOURCE_LINKS } from '../data/project'
 import { LanguageSelect } from '../components/LanguageSelect'
+import { BackupControls } from '../components/BackupControls'
 import { HelpLink } from '../components/InfoFooter'
+import { isDemo } from '../game/useGame'
 import { QRCodeSVG } from 'qrcode.react'
 
 function Entry({ id, title, children }: { id: HelpSection; title: string; children: ReactNode }) {
@@ -25,6 +27,7 @@ export function About({ game }: { game: Game }) {
   const excludedCountries = [...EXCLUDED_COUNTRIES].sort((a, b) => a[language].name.localeCompare(b[language].name, language))
   const page = useRef<HTMLDivElement>(null)
   const { cooldownMs, maxPacks } = game.config
+  const collected = COUNTRIES.filter(country => (game.state.progress[country.id]?.stamps ?? 0) >= game.config.stampsToUnlock).length
   const cooldown = cooldownMs < 60000 ? t('about.seconds', { count: cooldownMs / 1000 }) : t('about.minutes', { count: Math.round(cooldownMs / 60000) })
 
   useEffect(() => {
@@ -44,11 +47,10 @@ export function About({ game }: { game: Game }) {
   return (
     <div className="about help-page" ref={page}>
       <header className="page-header">
-        <LanguageSelect />
-        <p className="eyebrow">{t('about.eyebrow')}</p>
-        <div className="help-title-row">
-          <h1>{t('help.title')}</h1>
-          <p className="help-title-intro">{t('help.intro')}</p>
+        <p className="eyebrow">TerraDeck</p>
+        <div className="settings-title-row">
+          <h1>{t('settings.title')}</h1>
+          <p className="settings-title-intro">{t('settings.intro')}</p>
           <div className="help-share">
             <a href={PROJECT.publicUrl} aria-label={t('help.share.qrLabel')} title={t('help.share.body')}>
               <QRCodeSVG
@@ -73,6 +75,20 @@ export function About({ game }: { game: Game }) {
         </div>
       </header>
       {game.state.activeChallenge && <button type="button" className="btn btn--ghost" onClick={game.goToExpedition}>{t('home.resumeExpedition')}</button>}
+      <section className="settings-options" aria-label={t('settings.title')}>
+        <div className="settings-language panel">
+          <div>
+            <h2>{t('common.language')}</h2>
+            <p>{t('settings.languageHint')}</p>
+          </div>
+          <LanguageSelect />
+        </div>
+        {!isDemo() && <BackupControls storageUnavailable={game.storageUnavailable} currentCollected={collected} stampsToUnlock={game.config.stampsToUnlock} />}
+      </section>
+      <section className="help-introduction" aria-labelledby="help-title">
+        <h2 id="help-title">{t('help.title')}</h2>
+        <p className="help-title-intro">{t('help.intro')}</p>
+      </section>
       <section className="help-group" aria-labelledby="help-playing">
         <h2 id="help-playing">{t('help.playing')}</h2>
         <Entry id="play" title={t('help.play.title')}>

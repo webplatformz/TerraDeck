@@ -5,6 +5,7 @@ import {
   validateContinentTraining,
   type ContinentTrainingSession,
 } from '../domain/continentTraining'
+import { BACKUP_RECOVERY_KEY } from './backupRecovery'
 
 export interface ContinentTrainingRead {
   session: ContinentTrainingSession | null
@@ -29,10 +30,11 @@ export class ContinentTrainingStore {
   }
 
   write(session: ContinentTrainingSession): void {
+    const storage = this.storage ?? window.localStorage
+    if (storage.getItem(BACKUP_RECOVERY_KEY) !== null) throw new Error('Backup recovery must finish before saving training data')
     const validated = validateContinentTraining(session)
     if (!validated) throw new Error('Refusing to save invalid continent training data')
     if (this.read().error) throw new Error('Refusing to overwrite unreadable continent training data')
-    const storage = this.storage ?? window.localStorage
     const raw = storage.getItem(CONTINENT_TRAINING_STORAGE_KEY)
     storage.setItem(CONTINENT_TRAINING_STORAGE_KEY, JSON.stringify({
       ...(raw === null ? {} : JSON.parse(raw)),
@@ -42,7 +44,9 @@ export class ContinentTrainingStore {
   }
 
   clear(): void {
+    const storage = this.storage ?? window.localStorage
+    if (storage.getItem(BACKUP_RECOVERY_KEY) !== null) throw new Error('Backup recovery must finish before clearing training data')
     if (this.read().error) throw new Error('Refusing to clear unreadable continent training data')
-    ;(this.storage ?? window.localStorage).removeItem(CONTINENT_TRAINING_STORAGE_KEY)
+    storage.removeItem(CONTINENT_TRAINING_STORAGE_KEY)
   }
 }

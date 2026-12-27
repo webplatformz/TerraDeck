@@ -12,6 +12,41 @@ interface Release {
 export const RELEASES = [
   {
     major: 1,
+    date: '2026-12-27',
+    title: { en: 'Keep your atlas close', de: 'Dein Atlas bleibt bei dir' },
+    notes: {
+      en: [
+        {
+          label: 'Backup & restore',
+          description: 'Download your game and Continent Training progress as a file, or restore a previous backup. No account needed.',
+        },
+        {
+          label: 'Settings',
+          description: 'Language, backups and the field guide now have a shared home.',
+        },
+        {
+          label: 'Direction hints',
+          description: 'Capital discovery and Continent Training now use matching, clearer arrows.',
+        },
+      ],
+      de: [
+        {
+          label: 'Sichern & wiederherstellen',
+          description: 'Lade deinen Spiel- und Kontinenttrainingsfortschritt als Datei herunter oder stelle eine frühere Sicherung wieder her. Ohne Konto.',
+        },
+        {
+          label: 'Einstellungen',
+          description: 'Sprache, Sicherungen und Reiseführer haben jetzt einen gemeinsamen Platz.',
+        },
+        {
+          label: 'Richtungshinweise',
+          description: 'Hauptstadt-Entdeckung und Kontinenttraining verwenden jetzt einheitliche, deutlichere Pfeile.',
+        },
+      ],
+    },
+  },
+  {
+    major: 1,
     date: '2026-12-26',
     title: { en: 'Find the capital', de: 'Finde die Hauptstadt' },
     notes: {

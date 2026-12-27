@@ -63,7 +63,9 @@ test('remaining countries sort by localized name and preserve resumed progress',
   const before = await trainingSave(page)
   const ids = continentTrainingCountryIds('europe').filter(id => id !== 'fr')
   for (const language of ['en', 'de'] as const) {
+    await page.locator('.link-about').click()
     await page.locator('.lang-select-input').selectOption(language)
+    await page.locator('.tabbar-brand').click()
     await page.locator('.training-home').click()
     const countries = language === 'de' ? de.countries : en.countries
     const expected = ids.map(id => countries[id as keyof typeof countries].name)
